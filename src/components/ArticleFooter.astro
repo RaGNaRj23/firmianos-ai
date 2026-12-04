@@ -1,0 +1,40 @@
+---
+interface Related { href: string; title: string; cat: string }
+interface Props { url: string; title: string; related: Related[] }
+const { url, title, related } = Astro.props;
+const wa = `https://wa.me/?text=${encodeURIComponent(title + ' — ' + url)}`;
+---
+
+<footer class="article-footer">
+  <div class="share">
+    <span>Gostou? Compartilhe:</span>
+    <a href={wa} target="_blank" rel="noopener">WhatsApp</a>
+    <button type="button" class="copy-link" data-url={url}>Copiar link</button>
+  </div>
+  <nav class="related" aria-label="Leia também">
+    <h2>Leia também</h2>
+    <ul>
+      {related.map((r) => (
+        <li>
+          <a href={r.href}><span class="related-cat">{r.cat}</span> {r.title}</a>
+        </li>
+      ))}
+    </ul>
+  </nav>
+  <p><a href="/artigos/">← Voltar para todos os artigos</a></p>
+</footer>
+
+<script>
+  document.querySelectorAll('.copy-link').forEach((btn) => {
+    btn.addEventListener('click', async () => {
+      const url = btn.getAttribute('data-url') || '';
+      try {
+        await navigator.clipboard.writeText(url);
+        btn.textContent = 'Link copiado!';
+      } catch {
+        btn.textContent = url;
+      }
+      setTimeout(() => { btn.textContent = 'Copiar link'; }, 2500);
+    });
+  });
+</script>
