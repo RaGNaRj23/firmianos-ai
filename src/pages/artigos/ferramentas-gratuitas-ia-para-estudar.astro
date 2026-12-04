@@ -1,0 +1,99 @@
+---
+import BaseLayout from '../../layouts/BaseLayout.astro';
+const schema = JSON.stringify({
+  '@context': 'https://schema.org',
+  '@type': 'Article',
+  headline: 'Ferramentas gratuitas de IA para estudar (com rotina)',
+  description: 'Um roteiro simples para estudar com IA grátis: resumir, fazer perguntas, testar o que aprendeu e revisar — sem pagar nada no começo.',
+  author: { '@type': 'Organization', name: "Firmiano's AI" },
+  datePublished: '2026-12-03',
+});
+---
+
+<BaseLayout
+  title="Ferramentas gratuitas de IA para estudar (com rotina) — Firmiano's AI"
+  description="Um roteiro simples para estudar com IA grátis: resumir, fazer perguntas, testar o que aprendeu e revisar — sem pagar nada no começo."
+  schema={schema}
+  current="/artigos/"
+>
+  <div class="wrap narrow">
+    <article class="article">
+      <p class="meta">Estudo · 3 de dezembro de 2026 · Por Breno Firmiano, apresentado por Abigail</p>
+      <h1>Ferramentas gratuitas de IA para estudar (com rotina)</h1>
+      <p class="lead">
+        Estudar com IA não é copiar resposta. É resumir, perguntar, testar
+        e revisar, numa rotina curta e repetível.
+      </p>
+      <p>
+        Muita gente acha que precisa pagar um plano para estudar com IA.
+        Não precisa — pelo menos não no começo. As versões gratuitas dos
+        chats de IA já fazem o básico muito bem: explicar um assunto com
+        palavras simples, resumir um texto longo, criar perguntas de teste
+        e corrigir uma resposta. O que falta, na maioria das vezes, não é
+        ferramenta paga. É rotina.
+      </p>
+      <h2>O ciclo de estudo que funciona</h2>
+      <p>
+        Um ciclo curto, que cabe em 30 minutos, funciona melhor do que três
+        horas seguidas sem pausa. Primeiro, leia ou assista ao material
+        original — um capítulo, uma aula, um artigo. Depois, peça à IA um
+        resumo em tópicos, e compare com o que você entendeu. O que ficou
+        fora do resumo, ou o que você não entendeu no resumo, é o que
+        precisa de mais atenção.
+      </p>
+      <p>
+        Em seguida, faça perguntas. Não pergunte só "o que é isso?". Pergunte
+        como se fosse explicar para alguém: "por que isso acontece?", "me dá
+        um exemplo do dia a dia?", "qual é a diferença entre isso e aquilo?".
+        Se a resposta vier confusa, peça uma versão mais simples — e se
+        ainda assim ficar confuso, volte ao material original.
+      </p>
+      <h2>Teste, não só releia</h2>
+      <p>
+        Reler dá a sensação de que você aprendeu, mas testar mostra a
+        verdade. Peça à IA para criar dez perguntas sobre o assunto, responda
+        sem olhar, e só depois confira. Anote as que errou e peça uma
+        explicação só delas. No dia seguinte, refaça só as que errou. Esse
+        vai e volta é o que fixa o conteúdo, e a IA faz isso em segundos.
+      </p>
+      <h2>O que não fazer</h2>
+      <ul>
+        <li>Não peça para a IA fazer o trabalho, a prova ou o resumo final por você.</li>
+        <li>Não copie a resposta sem ler: a IA pode errar, e o erro vira seu.</li>
+        <li>Não estude só perguntando. Leia a fonte, faça anotação sua, e use a IA para conferir.</li>
+        <li>Não acredite em tudo: confira data, nome e número na fonte original.</li>
+      </ul>
+      <h2>Como pedir explicação sem ficar perdido</h2>
+      <p>
+        Pedir "explique isso" quase sempre devolve um texto longo e genérico.
+        Peça com limite: "explique em 5 linhas", "explique como se eu tivesse
+        15 anos", "explique com um exemplo de mercado, de escola ou de casa".
+        Quando a resposta vier com uma palavra que você não conhece, pare e
+        pergunte só ela, antes de continuar. Estudar é assim: um termo de
+        cada vez, até o assunto inteiro fazer sentido.
+      </p>
+      <p>
+        Também vale pedir para a IA comparar o assunto com algo que você já
+        sabe. Se você entende de futebol, peça uma comparação com futebol.
+        Se entende de cozinha, peça com cozinha. A comparação não precisa
+        ser perfeita — ela só precisa ligar o assunto novo a uma ideia que
+        já está na sua cabeça. Depois, quando o assunto estiver firme, você
+        larga a comparação e fica só com o conteúdo.
+      </p>
+      <h2>Uma rotina de 30 minutos</h2>
+      <ol>
+        <li>10 minutos: leia o material e anote o que entendeu.</li>
+        <li>10 minutos: peça resumo e perguntas à IA, responda sem olhar.</li>
+        <li>10 minutos: corrija, anote os erros e marque o que revisar amanhã.</li>
+      </ol>
+      <p>
+        Repita no dia seguinte, começando pela revisão. Em duas semanas,
+        você já sabe se a rotina funciona para você — e, se funcionar, aí
+        sim vale pensar se algum plano pago ajudaria. Começar grátis não é
+        ser pão-duro. É testar antes de pagar, e aprender com o que já
+        existe de graça.
+      </p>
+      <p><a href="/artigos/">← Voltar para todos os artigos</a></p>
+    </article>
+  </div>
+</BaseLayout>

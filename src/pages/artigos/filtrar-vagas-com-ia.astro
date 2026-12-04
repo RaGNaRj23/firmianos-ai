@@ -1,0 +1,105 @@
+---
+import BaseLayout from '../../layouts/BaseLayout.astro';
+const schema = JSON.stringify({
+  '@context': 'https://schema.org',
+  '@type': 'Article',
+  headline: 'Como filtrar vagas com IA e parar de perder tempo',
+  description: 'Crie seus filtros antes de abrir qualquer site de vagas: salário, local, rotina e tipo de trabalho. Depois deixe a IA comparar as vagas com eles.',
+  author: { '@type': 'Organization', name: "Firmiano's AI" },
+  datePublished: '2026-12-03',
+});
+---
+
+<BaseLayout
+  title="Como filtrar vagas com IA e parar de perder tempo — Firmiano's AI"
+  description="Crie seus filtros antes de abrir qualquer site de vagas: salário, local, rotina e tipo de trabalho. Depois deixe a IA comparar as vagas com eles."
+  schema={schema}
+  current="/artigos/"
+>
+  <div class="wrap narrow">
+    <article class="article">
+      <p class="meta">Emprego · 3 de dezembro de 2026 · Por Breno Firmiano, apresentado por Abigail</p>
+      <h1>Como filtrar vagas com IA e parar de perder tempo</h1>
+      <p class="lead">
+        O filtro vem antes da ferramenta. Defina o que você aceita e o que
+        não aceita, e use a IA para comparar cada vaga com essa lista.
+      </p>
+      <p>
+        Abrir um site de vagas sem filtro é como entrar num mercado sem
+        lista de compras: você sai com um monte de coisa que não precisava
+        e esquece o que precisava. Na busca por emprego, isso significa
+        horas lendo vagas que não pagam o que você precisa, ficam longe
+        demais ou pedem uma rotina que não cabe na sua vida.
+      </p>
+      <h2>Monte o seu filtro antes de tudo</h2>
+      <p>
+        Escreva, em poucas linhas, o que é inegociável para você. Salário
+        mínimo, cidade ou remoto, horário, tipo de contrato, área e o que
+        você não aceita de jeito nenhum. Não precisa ser perfeito, e pode
+        mudar com o tempo — mas precisa existir, escrito, antes de você
+        abrir o primeiro site. Sem filtro escrito, qualquer vaga parece boa.
+      </p>
+      <p>
+        Um filtro simples pode ser assim: salário a partir de um valor,
+        remoto ou na sua cidade, horário comercial, e nada de vaga que exija
+        algo que você não tem nem quer aprender agora. O resto é detalhe.
+      </p>
+      <h2>Como a IA entra nisso</h2>
+      <p>
+        Com o filtro pronto, cole a descrição de uma vaga e peça uma
+        comparação direta: o que bate com o seu filtro, o que não bate e o
+        que está faltando na descrição. Peça uma nota simples — por exemplo,
+        de 0 a 10 — e um motivo curto. Faça isso com cinco vagas e você já
+        vê o padrão: quais valem a candidatura e quais são só distração.
+      </p>
+      <p>
+        A IA também ajuda a achar vagas com outro nome. O mesmo trabalho
+        pode se chamar analista, assistente, operador, especialista ou
+        coordenador, dependendo da empresa. Peça uma lista de cargos com
+        nomes diferentes que fazem o mesmo que você faz, e busque por todos
+        eles.
+      </p>
+      <h2>Não deixe a IA decidir por você</h2>
+      <p>
+        A comparação da IA é um atalho, não uma decisão. Ela não sabe se
+        você aguenta mais um ano numa rotina puxada por um salário maior,
+        nem se prefere ganhar menos perto de casa. Leia a comparação, olhe
+        a vaga com os seus olhos e decida. Se a vaga passar no filtro e
+        fizer sentido, candidate-se. Se não passar, feche e passe para a
+        próxima, sem culpa.
+      </p>
+      <h2>O que fazer quando nenhuma vaga passa no filtro</h2>
+      <p>
+        Se nenhuma vaga passar no seu filtro por vários dias, não é sinal
+        de que o filtro está errado. Pode ser sinal de que a busca está
+        estreita demais, ou de que o mercado está devagar naquela semana.
+        Antes de abrir mão do filtro, mude uma coisa de cada vez: amplie
+        a cidade para cidades vizinhas, inclua um cargo com outro nome, ou
+        aceite um tipo de contrato diferente por um tempo. Anote o que você
+        mudou e por quê, para não ir abrindo mão de tudo sem perceber.
+      </p>
+      <p>
+        Outra saída é olhar para vagas que pedem um pouco a mais do que
+        você tem hoje, mas que você pode aprender em poucas semanas. Peça
+        à IA para comparar a vaga com o seu currículo e listar o que falta,
+        em ordem de importância. Se faltar só uma ferramenta ou um curso
+        curto, talvez valha a pena se candidatar mesmo assim, dizendo com
+        clareza o que você já sabe e o que está aprendendo. Muita vaga pede
+        o ideal, não o mínimo — e quem espera ter tudo nunca se candidata.
+      </p>
+      <h2>Uma rotina de filtro por dia</h2>
+      <ol>
+        <li>Revise o seu filtro em um minuto, antes de começar.</li>
+        <li>Olhe poucas vagas, mas compare cada uma com o filtro.</li>
+        <li>Anote as que valem a pena, com data e site, numa lista só.</li>
+        <li>No fim da semana, veja quantas passaram no filtro e ajuste o que for preciso.</li>
+      </ol>
+      <p>
+        Filtrar bem não é ser exigente demais. É respeitar o seu tempo.
+        Quem filtra antes perde menos tempo, se candidata melhor e chega na
+        entrevista sabendo por que quer aquela vaga — e isso aparece.
+      </p>
+      <p><a href="/artigos/">← Voltar para todos os artigos</a></p>
+    </article>
+  </div>
+</BaseLayout>

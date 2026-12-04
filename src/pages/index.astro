@@ -1,0 +1,109 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+import ArticleCard from '../components/ArticleCard.astro';
+import { articles } from '../data/articles.js';
+
+const schema = JSON.stringify({
+  '@context': 'https://schema.org',
+  '@type': 'WebSite',
+  name: "Firmiano's AI",
+  url: 'https://firmianos-ai.pages.dev/',
+  description: 'IA para a vida real: notícias, ferramentas e guias de IA para o dia a dia.',
+});
+const faqSchema = JSON.stringify({
+  '@context': 'https://schema.org',
+  '@type': 'FAQPage',
+  mainEntity: [
+    {
+      '@type': 'Question',
+      name: 'A IA vai substituir meu trabalho?',
+      acceptedAnswer: { '@type': 'Answer', text: 'Não do jeito que muita gente fala. A IA tira o trabalho repetitivo e deixa o julgamento, o relacionamento e a decisão com você.' },
+    },
+    {
+      '@type': 'Question',
+      name: 'Preciso pagar para começar a usar IA?',
+      acceptedAnswer: { '@type': 'Answer', text: 'Não. Dá para começar com ferramentas gratuitas, aprender o básico e só depois decidir se vale pagar por alguma coisa.' },
+    },
+    {
+      '@type': 'Question',
+      name: 'Posso confiar em tudo que a IA responde?',
+      acceptedAnswer: { '@type': 'Answer', text: 'Não. A IA pode errar, inventar e estar desatualizada. Confira número, data, nome e fonte antes de usar a resposta.' },
+    },
+  ],
+});
+---
+
+<BaseLayout
+  title="Firmiano's AI — IA para a vida real"
+  description="Cinco textos curtos sobre usar IA no trabalho, na busca por emprego e nos estudos, com o que funciona, o que erra e o que fazer primeiro."
+  schema={schema}
+  current="/"
+>
+  <div class="opening hero-anim">
+    <div class="wrap">
+      <p class="dateline">Firmiano's AI — dezembro de 2026</p>
+      <h1>IA para a vida real</h1>
+      <p class="standfirst">Cinco textos curtos sobre usar IA no trabalho, na busca por emprego e nos estudos — com o que funciona, o que erra e o que fazer primeiro.</p>
+      <p class="byline">Por Breno Firmiano, apresentado por Abigail</p>
+      <a class="btn" href="/artigos/">Ler os artigos</a>
+    </div>
+  </div>
+
+  <section>
+    <div class="wrap">
+      <h2 class="section-title">Os artigos</h2>
+      <p class="section-sub">Um assunto de cada vez, na ordem em que foram escritos.</p>
+      <ol class="ruled-list">
+        {articles.map((a) => (
+          <ArticleCard slug={a.slug} title={a.title} description={a.description} date={a.date} category={a.category} />
+        ))}
+      </ol>
+    </div>
+  </section>
+
+  <section>
+    <div class="wrap narrow">
+      <h2 class="section-title">O que é a Firmiano's AI</h2>
+      <p>
+        A Firmiano's AI é um projeto do Breno Firmiano para ajudar pessoas
+        comuns a usar IA no dia a dia. Quem apresenta é a Abigail, uma persona
+        virtual carioca, criada a partir dele. O Breno não mostra o rosto —
+        quem fala, anda e interage com o público é ela.
+      </p>
+      <p><a href="/sobre/">Conhecer o projeto e a Abigail →</a></p>
+    </div>
+  </section>
+
+  <section>
+    <div class="wrap narrow faq">
+      <h2 class="section-title">Perguntas frequentes</h2>
+      <details>
+        <summary>A IA vai substituir meu trabalho?</summary>
+        <p>Não do jeito que muita gente fala. A IA tira o trabalho repetitivo e deixa o julgamento, o relacionamento e a decisão com você.</p>
+      </details>
+      <details>
+        <summary>Preciso pagar para começar a usar IA?</summary>
+        <p>Não. Dá para começar com ferramentas gratuitas, aprender o básico e só depois decidir se vale pagar por alguma coisa.</p>
+      </details>
+      <details>
+        <summary>Posso confiar em tudo que a IA responde?</summary>
+        <p>Não. A IA pode errar, inventar e estar desatualizada. Confira número, data, nome e fonte antes de usar a resposta.</p>
+      </details>
+    </div>
+    <script type="application/ld+json" set:html={faqSchema} />
+  </section>
+
+  <section>
+    <div class="wrap narrow">
+      <div class="newsletter">
+        <h2>Receba um guia por semana</h2>
+        <p>Um e-mail curto, com uma ferramenta ou um jeito novo de usar IA no dia a dia. Sem spam.</p>
+        <form onsubmit="event.preventDefault(); this.querySelector('p').textContent = 'Obrigado! A lista de e-mails ainda está sendo montada — volte em breve.';">
+          <input type="email" name="email" placeholder="Seu melhor e-mail" required aria-label="Seu melhor e-mail" />
+          <button class="btn" type="submit">Quero receber</button>
+          <p style="width:100%; margin: 8px 0 0;"></p>
+        </form>
+      </div>
+    </div>
+  </section>
+</BaseLayout>

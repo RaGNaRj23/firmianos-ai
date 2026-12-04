@@ -1,0 +1,1 @@
+{"dependencies":{"astro":"^7.4.14"},"engines":{"node":">=20"},"name":"firmianos-ai","private":true,"scripts":{"build":"astro build","dev":"astro dev","preview":"astro preview"},"type":"module","version":"0.1.0"}

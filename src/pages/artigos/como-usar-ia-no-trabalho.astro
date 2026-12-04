@@ -1,0 +1,112 @@
+---
+import BaseLayout from '../../layouts/BaseLayout.astro';
+const schema = JSON.stringify({
+  '@context': 'https://schema.org',
+  '@type': 'Article',
+  headline: 'Como usar IA no trabalho sem medo e sem exagero',
+  description: 'Um jeito prático de usar IA no trabalho: resumir, rascunhar, revisar e organizar, sem entregar tudo para a máquina.',
+  author: { '@type': 'Organization', name: "Firmiano's AI" },
+  datePublished: '2026-12-03',
+});
+---
+
+<BaseLayout
+  title="Como usar IA no trabalho sem medo e sem exagero — Firmiano's AI"
+  description="Um jeito prático de usar IA no trabalho: resumir, rascunhar, revisar e organizar, sem entregar tudo para a máquina e sem quebrar regra nenhuma."
+  schema={schema}
+  current="/artigos/"
+>
+  <div class="wrap narrow">
+    <article class="article">
+      <p class="meta">Trabalho · 3 de dezembro de 2026 · Por Breno Firmiano, apresentado por Abigail</p>
+      <h1>Como usar IA no trabalho sem medo e sem exagero</h1>
+      <p class="lead">
+        IA no trabalho não é mágica nem ameaça. É uma ferramenta para tirar
+        o peso do repetitivo e deixar o julgamento com você.
+      </p>
+      <p>
+        Muita gente trava na primeira vez que abre um chat de IA no trabalho.
+        Tem medo de fazer feio, de quebrar alguma regra ou de parecer que está
+        trapaceando. Do outro lado, tem quem joga tudo na IA e depois assina
+        um texto que nunca leu. Os dois extremos dão problema. O meio do
+        caminho é mais simples: use a IA para rascunhar, resumir e organizar,
+        e use você para decidir, revisar e responder.
+      </p>
+      <h2>Comece pelo repetitivo, não pelo importante</h2>
+      <p>
+        O melhor lugar para começar é a tarefa chata que se repete toda semana:
+        resumir uma reunião longa, transformar anotações soltas num e-mail
+        claro, organizar uma lista de pendências ou tirar a primeira versão
+        de um documento. Peça um rascunho, leia com calma e ajuste com as
+        suas palavras. Se o rascunho vier errado, você corrige — e aprende
+        como pedir melhor da próxima vez.
+      </p>
+      <p>
+        Deixe as decisões, as negociações e as respostas sensíveis para você.
+        A IA pode sugerir um tom, listar argumentos e simular uma conversa,
+        mas quem conhece o contexto, a pessoa do outro lado e o risco da
+        decisão é você.
+      </p>
+      <h2>Como pedir bem, sem virar prompt de curso</h2>
+      <p>Um bom pedido tem quatro coisas: o que você quer, para quem é, em que formato e o que não pode faltar. Por exemplo:</p>
+      <blockquote>
+        Resuma esta ata em 5 tópicos, em português, para enviar por e-mail
+        à equipe. Mantenha datas, responsáveis e prazos. Não invente nada
+        que não esteja no texto.
+      </blockquote>
+      <p>
+        Essa última frase importa muito. A IA pode completar lacunas com
+        algo que parece certo e não é. Peça para ela dizer quando não souber,
+        e confira número, data, nome e prazo antes de enviar qualquer coisa.
+      </p>
+      <h2>O que nunca colocar na IA</h2>
+      <p>
+        Não coloque senha, dado de cliente, documento interno, informação de
+        saúde ou qualquer coisa que a sua empresa proíba compartilhar. Se o
+        seu trabalho tem regra sobre isso, siga a regra — ela vale mais do que
+        qualquer dica deste artigo. Quando estiver em dúvida, pergunte ao seu
+        gestor ou use só informação pública e genérica.
+      </p>
+      <h2>Uma rotina de 15 minutos para testar</h2>
+      <ol>
+        <li>Escolha uma tarefa repetitiva de hoje e peça um rascunho à IA.</li>
+        <li>Leia o rascunho e marque o que está certo, errado e faltando.</li>
+        <li>Reescreva com as suas palavras e envie a versão final.</li>
+        <li>Anote o que funcionou no pedido, para repetir amanhã.</li>
+      </ol>
+      <h2>E quando a IA erra no trabalho?</h2>
+      <p>
+        Ela vai errar. Vai trocar um nome, inventar um prazo, resumir errado
+        uma reunião ou sugerir um tom que não combina com a sua empresa.
+        Isso não é motivo para abandonar a ferramenta, e também não é motivo
+        para confiar cegamente. É motivo para revisar. Pense na IA como um
+        colega novo, que escreve rápido, mas ainda não conhece o contexto.
+        Você é a pessoa que conhece o cliente, a equipe e o histórico — e
+        é essa revisão que faz do rascunho um trabalho seu.
+      </p>
+      <p>
+        Crie um hábito simples: antes de enviar qualquer coisa feita com IA,
+        leia em voz alta. Se alguma frase soar estranha, se um número parecer
+        fora do lugar ou se faltar um detalhe que só você sabe, ajuste. Com
+        o tempo, você percebe os erros típicos da ferramenta e passa a pedir
+        de um jeito que evita a maioria deles.
+      </p>
+      <h2>Como falar disso com a sua equipe</h2>
+      <p>
+        Se você começou a usar IA e deu certo, conte para alguém do trabalho.
+        Mostre um exemplo real: um resumo que ficou bom, um e-mail que ficou
+        mais claro, uma planilha que ficou organizada. Muita gente só começa
+        a usar quando vê um colega usando, sem medo e sem esconder. Foi
+        assim que, em vários lugares, três ou quatro pessoas passaram a usar
+        IA depois de uma demonstração simples — não por causa de um curso,
+        mas por ver que funciona na vida real.
+      </p>
+      <p>
+        Em uma semana, você já sabe para que a IA serve no seu trabalho e
+        para que ela não serve. E isso vale mais do que qualquer lista de
+        ferramentas: é o seu jeito de trabalhar, com uma ferramenta a mais.
+      </p>
+      <p><a href="/artigos/">← Voltar para todos os artigos</a></p>
+    </article>
+  </div>
+</BaseLayout>

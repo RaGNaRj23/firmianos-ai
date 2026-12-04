@@ -1,0 +1,24 @@
+---
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import ArticleCard from '../../components/ArticleCard.astro';
+import { articles } from '../../data/articles.js';
+---
+
+<BaseLayout
+  title="Artigos — Firmiano's AI"
+  description="Todos os artigos da Firmiano's AI: IA no trabalho, emprego, estudo e ferramentas, em português, com o que funciona e o que erra."
+  current="/artigos/"
+>
+  <section>
+    <div class="wrap">
+      <p class="dateline">Firmiano's AI — dezembro de 2026</p>
+      <h1>Artigos</h1>
+      <p class="standfirst">IA para a vida real, um assunto de cada vez. Por Breno Firmiano, apresentado por Abigail.</p>
+      <ol class="ruled-list">
+        {articles.map((a) => (
+          <ArticleCard slug={a.slug} title={a.title} description={a.description} date={a.date} category={a.category} />
+        ))}
+      </ol>
+    </div>
+  </section>
+</BaseLayout>
