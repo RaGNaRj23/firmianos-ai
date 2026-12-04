@@ -14,7 +14,10 @@ const links = [
     <a class="brand" href="/">Firmiano<span>'s AI</span></a>
     <nav class="nav" aria-label="Navegação principal">
       {links.map((l) => (
-        <a href={l.href} aria-current={current === l.href ? 'page' : undefined}>{l.label}</a>
+        <a
+          href={l.href}
+          aria-current={current === l.href ? 'page' : undefined}
+        >{l.label}</a>
       ))}
     </nav>
   </div>
