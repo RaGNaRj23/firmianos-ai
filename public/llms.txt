@@ -1,0 +1,16 @@
+# Firmiano's AI — IA para a vida real
+
+> Textos curtos em português sobre usar IA no trabalho, na busca por emprego e nos estudos — com o que funciona, o que erra e o que fazer primeiro. Apresentado por Abigail, persona virtual.
+
+## Sobre
+
+- [Sobre a Firmiano's AI](https://firmianos-ai.pages.dev/sobre/): o projeto existe para explicar IA de um jeito prático, em português e sem jargão.
+- [Todos os artigos](https://firmianos-ai.pages.dev/artigos/): um assunto de cada vez, na ordem em que foram escritos.
+
+## Artigos
+
+- [Como usar IA no trabalho sem medo e sem exagero](https://firmianos-ai.pages.dev/artigos/como-usar-ia-no-trabalho/): resumir, rascunhar, revisar e organizar, sem entregar tudo para a máquina e sem quebrar regra nenhuma.
+- [Como procurar emprego com IA: currículo, vaga e entrevista](https://firmianos-ai.pages.dev/artigos/como-procurar-emprego-com-ia/): adaptar o currículo para cada vaga, preparar respostas e treinar entrevista, sem mentir no currículo.
+- [ChatGPT no modo voz ao vivo: quando ajuda e quando atrapalha](https://firmianos-ai.pages.dev/artigos/chatgpt-modo-voz-ao-vivo/): quando o modo voz ao vivo ajuda de verdade e quando é melhor escrever.
+- [Como filtrar vagas com IA e parar de perder tempo](https://firmianos-ai.pages.dev/artigos/filtrar-vagas-com-ia/): criar filtros antes de abrir qualquer site de vagas e deixar a IA comparar as vagas com eles.
+- [Ferramentas gratuitas de IA para estudar (com rotina)](https://firmianos-ai.pages.dev/artigos/ferramentas-gratuitas-ia-para-estudar/): resumir, fazer perguntas, testar o que aprendeu e revisar, sem pagar nada no começo.
