@@ -1,5 +1,6 @@
 ---
 import BaseLayout from '../../layouts/BaseLayout.astro';
+import ArticleFooter from '../../components/ArticleFooter.astro';
 const schema = JSON.stringify({
   '@context': 'https://schema.org',
   '@type': 'Article',
@@ -22,7 +23,7 @@ const schema = JSON.stringify({
 >
   <div class="wrap narrow">
     <article class="article">
-      <p class="meta">Estudo · 3 de dezembro de 2026 · Por Breno Firmiano, apresentado por Abigail</p>
+      <p class="meta">Estudo · 3 de dezembro de 2026 · Por Breno Firmiano, apresentado por Abigail · 3 min de leitura · Atualizado em 3 de dezembro de 2026</p>
       <h1>Ferramentas gratuitas de IA para estudar (com rotina)</h1>
       <p class="lead">
         Estudar com IA não é copiar resposta. É resumir, perguntar, testar
@@ -97,7 +98,10 @@ const schema = JSON.stringify({
         ser pão-duro. É testar antes de pagar, e aprender com o que já
         existe de graça.
       </p>
-      <p><a href="/artigos/">← Voltar para todos os artigos</a></p>
+      <ArticleFooter url="https://firmianos-ai.pages.dev/artigos/ferramentas-gratuitas-ia-para-estudar/" title="Ferramentas gratuitas de IA para estudar (com rotina)" related={[
+            { href: "/artigos/chatgpt-modo-voz-ao-vivo/", title: "ChatGPT no modo voz ao vivo: quando ajuda e quando atrapalha", cat: "Ferramentas" },
+            { href: "/artigos/como-usar-ia-no-trabalho/", title: "Como usar IA no trabalho sem medo e sem exagero", cat: "Trabalho" },
+          ]} />
     </article>
   </div>
 </BaseLayout>

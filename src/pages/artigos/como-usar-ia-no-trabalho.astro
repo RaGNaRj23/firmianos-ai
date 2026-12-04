@@ -1,5 +1,6 @@
 ---
 import BaseLayout from '../../layouts/BaseLayout.astro';
+import ArticleFooter from '../../components/ArticleFooter.astro';
 const schema = JSON.stringify({
   '@context': 'https://schema.org',
   '@type': 'Article',
@@ -22,7 +23,7 @@ const schema = JSON.stringify({
 >
   <div class="wrap narrow">
     <article class="article">
-      <p class="meta">Trabalho · 3 de dezembro de 2026 · Por Breno Firmiano, apresentado por Abigail</p>
+      <p class="meta">Trabalho · 3 de dezembro de 2026 · Por Breno Firmiano, apresentado por Abigail · 4 min de leitura · Atualizado em 3 de dezembro de 2026</p>
       <h1>Como usar IA no trabalho sem medo e sem exagero</h1>
       <p class="lead">
         IA no trabalho não é mágica nem ameaça. É uma ferramenta para tirar
@@ -110,7 +111,10 @@ const schema = JSON.stringify({
         para que ela não serve. E isso vale mais do que qualquer lista de
         ferramentas: é o seu jeito de trabalhar, com uma ferramenta a mais.
       </p>
-      <p><a href="/artigos/">← Voltar para todos os artigos</a></p>
+      <ArticleFooter url="https://firmianos-ai.pages.dev/artigos/como-usar-ia-no-trabalho/" title="Como usar IA no trabalho sem medo e sem exagero" related={[
+            { href: "/artigos/como-procurar-emprego-com-ia/", title: "Como procurar emprego com IA: currículo, vaga e entrevista", cat: "Emprego" },
+            { href: "/artigos/filtrar-vagas-com-ia/", title: "Como filtrar vagas com IA e parar de perder tempo", cat: "Emprego" },
+          ]} />
     </article>
   </div>
 </BaseLayout>

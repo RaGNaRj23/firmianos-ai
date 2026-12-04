@@ -1,5 +1,6 @@
 ---
 import BaseLayout from '../../layouts/BaseLayout.astro';
+import ArticleFooter from '../../components/ArticleFooter.astro';
 const schema = JSON.stringify({
   '@context': 'https://schema.org',
   '@type': 'Article',
@@ -22,7 +23,7 @@ const schema = JSON.stringify({
 >
   <div class="wrap narrow">
     <article class="article">
-      <p class="meta">Emprego · 3 de dezembro de 2026 · Por Breno Firmiano, apresentado por Abigail</p>
+      <p class="meta">Emprego · 3 de dezembro de 2026 · Por Breno Firmiano, apresentado por Abigail · 3 min de leitura · Atualizado em 3 de dezembro de 2026</p>
       <h1>Como procurar emprego com IA: currículo, vaga e entrevista</h1>
       <p class="lead">
         A IA não arruma emprego por você, mas organiza a busca: currículo
@@ -104,7 +105,10 @@ const schema = JSON.stringify({
         tempo pensando se a vaga faz sentido para você. A decisão de se
         candidatar continua sendo sua — e é ela que mais importa.
       </p>
-      <p><a href="/artigos/">← Voltar para todos os artigos</a></p>
+      <ArticleFooter url="https://firmianos-ai.pages.dev/artigos/como-procurar-emprego-com-ia/" title="Como procurar emprego com IA: currículo, vaga e entrevista" related={[
+            { href: "/artigos/filtrar-vagas-com-ia/", title: "Como filtrar vagas com IA e parar de perder tempo", cat: "Emprego" },
+            { href: "/artigos/como-usar-ia-no-trabalho/", title: "Como usar IA no trabalho sem medo e sem exagero", cat: "Trabalho" },
+          ]} />
     </article>
   </div>
 </BaseLayout>

@@ -1,5 +1,6 @@
 ---
 import BaseLayout from '../../layouts/BaseLayout.astro';
+import ArticleFooter from '../../components/ArticleFooter.astro';
 const schema = JSON.stringify({
   '@context': 'https://schema.org',
   '@type': 'Article',
@@ -22,7 +23,7 @@ const schema = JSON.stringify({
 >
   <div class="wrap narrow">
     <article class="article">
-      <p class="meta">Ferramentas · 3 de dezembro de 2026 · Por Breno Firmiano, apresentado por Abigail</p>
+      <p class="meta">Ferramentas · 3 de dezembro de 2026 · Por Breno Firmiano, apresentado por Abigail · 4 min de leitura · Atualizado em 3 de dezembro de 2026</p>
       <h1>ChatGPT no modo voz ao vivo: quando ajuda e quando atrapalha</h1>
       <p class="lead">
         Falar com a IA em voz alta ajuda a pensar, treinar e tirar dúvida
@@ -106,7 +107,10 @@ const schema = JSON.stringify({
         hoje com uma dúvida pequena, depois com um treino curto, e veja o
         que funciona para você — sem pressa e sem medo de falar com uma máquina.
       </p>
-      <p><a href="/artigos/">← Voltar para todos os artigos</a></p>
+      <ArticleFooter url="https://firmianos-ai.pages.dev/artigos/chatgpt-modo-voz-ao-vivo/" title="ChatGPT no modo voz ao vivo: quando ajuda e quando atrapalha" related={[
+            { href: "/artigos/ferramentas-gratuitas-ia-para-estudar/", title: "Ferramentas gratuitas de IA para estudar (com rotina)", cat: "Estudo" },
+            { href: "/artigos/como-usar-ia-no-trabalho/", title: "Como usar IA no trabalho sem medo e sem exagero", cat: "Trabalho" },
+          ]} />
     </article>
   </div>
 </BaseLayout>
