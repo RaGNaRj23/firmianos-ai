@@ -1,0 +1,95 @@
+/* Firmiano's AI — DESIGN SYSTEM TOKENS v3
+   Tokens centralizados: cores, tipografia, espaço, motion, z-index.
+   Importado por global.css. Não editar valores diretamente no global.css. */
+
+:root {
+  /* === Cores (semânticas: uma base, 3 neutros, UM acento) === */
+  --color-paper: #faf6ef;       /* papel quente */
+  --color-ink: #1c1a16;         /* tinta quente */
+  --color-muted: #6b645a;       /* texto secundário — cor real, não opacity */
+  --color-rule: #e3ddd0;        /* linhas, hairlines */
+  --color-accent: #a04a25;      /* ferrugem — AJUSTADO para AA 4.5:1 (era #b4552d) */
+  --color-accent-dark: #7d3a1c; /* hover do acento — correspondente */
+
+  /* Estados (derivados do acento) */
+  --color-focus: var(--color-accent);
+  --color-focus-offset: 3px;    /* era 2px — mais visível */
+  --color-selection-bg: var(--color-accent);
+  --color-selection-fg: #fff;
+
+  /* Superfícies (sem glass, sem sombra, só hairline) */
+  --surface-bg: var(--color-paper);
+  --surface-border: var(--color-rule);
+  --surface-radius: 4px;
+
+  /* === Tipografia (duas famílias, escala 1.333) === */
+  --font-serif: "Source Serif 4", "Newsreader", Georgia, "Times New Roman", serif;
+  --font-sans: "Public Sans", system-ui, -apple-system, "Segoe UI", Roboto, Arial, sans-serif;
+  --font-mono: "IBM Plex Mono", "JetBrains Mono", monospace; /* para code snippets futuros */
+
+  --font-body: var(--font-sans);
+  --font-heading: var(--font-serif);
+  --font-ui: var(--font-sans);
+
+  --text-base: 17px;
+  --text-sm: 13px;      /* dateline, meta, labels */
+  --text-lg: 19px;      /* lead, blockquote */
+  --text-xl: 23px;      /* standfirst, section-title, summary */
+  --text-2xl: 30px;     /* section-title, article h2 */
+  --text-3xl: 40px;     /* article h1 mobile, opening h1 mobile */
+  --text-4xl: 54px;     /* article h1 desktop, opening h1 desktop */
+
+  --leading-tight: 1.05;
+  --leading-snug: 1.15;
+  --leading-normal: 1.4;
+  --leading-relaxed: 1.65;
+  --leading-loose: 1.75;
+
+  --tracking-tight: -0.02em;
+  --tracking-normal: 0;
+  --tracking-wide: 0.08em;
+
+  /* Escala 1.333 a partir de 17px: 17, 23, 30, 40, 54, 72 */
+  --scale-ratio: 1.333;
+
+  /* === Espaço (unidade 8px) === */
+  --space-1: 8px;   /* dentro de componentes */
+  --space-2: 12px;
+  --space-3: 16px;
+  --space-4: 24px;
+  --space-5: 32px;  /* entre componentes */
+  --space-6: 48px;  /* entre componentes */
+  --space-7: 64px;  /* seções */
+  --space-8: 96px;
+  --space-9: 128px;
+
+  --gutter-mobile: 20px;
+  --gutter-desktop: 48px;
+  --measure-max: 65ch;
+
+  /* === Movimento (uma curva, respeita reduced-motion) === */
+  --ease: cubic-bezier(0.22, 1, 0.36, 1);
+  --duration-hero: 560ms;
+
+  /* === Borda & Raio (uma curva) === */
+  --radius: 4px;
+  --radius-img: 0;
+
+  /* === Z-index (ordem declarada) === */
+  --z-header: 100;
+  --z-overlay: 200;
+  --z-modal: 300;
+  --z-toast: 400;
+}
+
+/* Dark mode (futuro — só ativar se necessário) */
+@media (prefers-color-scheme: dark) {
+  :root {
+    --color-paper: #1a1815;
+    --color-ink: #f5f0e8;
+    --color-muted: #9a9082;
+    --color-rule: #3d3830;
+    --color-accent: #c9704a;
+    --color-accent-dark: #e08c5e;
+  }
+}

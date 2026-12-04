@@ -45,8 +45,10 @@ const url = new URL(Astro.url.pathname, site).toString();
     {schema && <script type="application/ld+json" set:html={schema} />}
   </head>
   <body>
+    <!-- Skip link — acessibilidade teclado -->
+    <a href="#main-content" class="skip-link">Pular para o conteúdo principal</a>
     <Header current={current} />
-    <main>
+    <main id="main-content">
       <slot />
     </main>
     <Footer />
