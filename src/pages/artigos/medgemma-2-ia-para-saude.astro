@@ -1,0 +1,119 @@
+---
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import ArticleFooter from '../../components/ArticleFooter.astro';
+
+const schema = JSON.stringify({
+  '@context': 'https://schema.org',
+  '@type': 'Article',
+  headline: 'MedGemma 2: a IA do Google para saúde que roda até no celular',
+  description: 'O MedGemma 2 é o modelo aberto do Google para desenvolvedores de saúde: consulta prontuário, faz cálculo clínico e cita a diretriz usada. É ferramenta para profissional, não conselho médico.',
+  author: { '@type': 'Organization', name: "Firmiano's AI" },
+  datePublished: '2026-12-06',
+  dateModified: '2026-12-06',
+  mainEntityOfPage: { '@type': 'WebPage', '@id': 'https://firmianos-ai.pages.dev/artigos/medgemma-2-ia-para-saude/' },
+  image: 'https://firmianos-ai.pages.dev/og-image.png',
+  publisher: { '@type': 'Organization', name: "Firmiano's AI", logo: { '@type': 'ImageObject', url: 'https://firmianos-ai.pages.dev/favicon.svg' } },
+});
+---
+
+<BaseLayout
+  title="MedGemma 2: a IA do Google para saúde que roda até no celular — Firmiano's AI"
+  description="O MedGemma 2 é o modelo aberto do Google para desenvolvedores de saúde: consulta prontuário, faz cálculo clínico e cita a diretriz usada. É ferramenta para profissional, não conselho médico."
+  schema={schema}
+  current="/artigos/"
+>
+  <div class="wrap narrow">
+    <article class="article">
+      <p class="meta">Saúde · 6 de dezembro de 2026 · Por Breno Firmiano, apresentado por Abigail · 4 min de leitura · Atualizado em 6 de dezembro de 2026</p>
+      <h1>MedGemma 2: a IA do Google para saúde que roda até no celular</h1>
+      <p class="lead">
+        O Google lançou o MedGemma 2, seu modelo aberto mais avançado para
+        quem desenvolve tecnologia de saúde. Ele vai além de responder
+        pergunta: ele consulta prontuário, faz cálculo clínico e cita a
+        diretriz que usou — e a versão pequena roda até no celular, sem
+        internet.
+      </p>
+      <p>
+        O lançamento foi anunciado no dia 3 de dezembro de 2026, construído
+        sobre o Gemma 4, a família de modelos abertos do Google. O MedGemma
+        2 vem em dois tamanhos, para dois trabalhos bem diferentes. O
+        maior, o MedGemma 2 26B, é um modelo de mistura de especialistas
+        com 26 bilhões de parâmetros, dos quais só 4 bilhões trabalham em
+        cada resposta — feito para rodar em servidores de hospital, nuvem
+        privada ou dentro da própria empresa. O menor, o MedGemma 2 E4B,
+        foi feito para celular, tablet e laptop, e funciona até sem
+        internet, no lugar do atendimento. Na versão compactada, ele
+        precisa de cerca de 4 a 5 GB de memória, e o Google cita aparelhos
+        como o Pixel 11 Pro e o Galaxy S26 entre os capazes de rodá-lo.
+      </p>
+      <h2>A novidade é que ele faz coisas, não só responde</h2>
+      <p>
+        A geração anterior de modelos de saúde era, no fundo, um
+        respondedor de perguntas: você perguntava, ele respondia. O
+        MedGemma 2 foi feito para trabalhar dentro de um sistema. Ele
+        consegue perceber quando precisa de mais informação, chamar a
+        ferramenta certa e raciocinar sobre o resultado — o que os
+        desenvolvedores chamam de "chamada de ferramentas". Na prática,
+        um aplicativo construído com ele pode gerar consultas em SQL e
+        FHIR, o padrão usado para trocar dados de saúde, e buscar o
+        histórico de um paciente no prontuário eletrônico. Pode fazer
+        cálculos clínicos, gerando código em Python para rodar num
+        ambiente isolado, e citar a diretriz hospitalar em que a resposta
+        se apoia. É a diferença entre um modelo que fala sobre medicina e
+        um modelo que ajuda a trabalhar com medicina.
+      </p>
+      <p>
+        E já existe uso real acontecendo. O Google cita a Jacaranda
+        Health, que adaptou o MedGemma para o seu serviço de mensagens
+        sobre saúde materna na Tanzânia, e o AIIMS, em Nova Délhi, que
+        está adaptando o modelo para triagem de pacientes e rastreamento
+        de dermatologia. Os modelos MedGemma já foram baixados mais de 10
+        milhões de vezes desde 2025, e desenvolvedores criaram mais de
+        1.000 modelos derivados a partir deles. Num teste de uso de
+        ferramentas chamado MedAgentBench, o MedGemma 2 26B marcou 86,3%,
+        contra 81,3% do Gemma 4 — números publicados pelo próprio Google,
+        que ainda não divulgou as notas do modelo nas provas médicas mais
+        conhecidas. Ou seja: a capacidade de usar ferramentas está
+        medida; a capacidade geral, ainda não por completo.
+      </p>
+      <h2>O cuidado essencial: não é médico, nem conselho médico</h2>
+      <p>
+        Aqui vai a parte mais importante deste artigo, sem rodeio. O
+        MedGemma 2 é uma ferramenta para desenvolvedores e profissionais
+        de saúde, com supervisão clínica. O próprio Google avisa que o
+        modelo não foi validado para tomar decisões clínicas sozinho. Ele
+        não é um aplicativo para você se diagnosticar, não substitui
+        médico, exame ou consulta, e não deve ser usado para decidir
+        tratamento, dose ou urgência. Se você está com um sintoma ou uma
+        dúvida sobre a sua saúde, procure um profissional de saúde.
+      </p>
+      <p>
+        Os termos de uso também merecem atenção de quem vai desenvolver
+        com ele. Os pesos do modelo seguem os termos HAI-DEF, do Google
+        para fundações de IA em saúde — não é uma licença aberta comum
+        como a Apache 2.0, que vale só para o código que acompanha o
+        modelo. Entre outras restrições, os termos limitam usos que fariam
+        o Google ser classificado como fabricante de dispositivo médico.
+        Quem for construir um produto em cima do MedGemma 2 precisa ler
+        esses termos antes de escrever a primeira linha de código.
+      </p>
+      <h2>Por que isso importa para quem está fora do hospital</h2>
+      <p>
+        Mesmo que você nunca desenvolva nada para saúde, o MedGemma 2
+        mostra para onde a IA está indo. Primeiro, para dentro do trabalho
+        real, com acesso a sistemas e dados, e não só para a conversa na
+        tela. Segundo, para o bolso: um modelo capaz rodando offline num
+        celular significa atendimento em lugar sem internet, sem mandar
+        dado sensível de paciente para servidor nenhum. E terceiro, para a
+        responsabilidade: quanto mais a IA faz, mais importa quem valida,
+        quem supervisiona e quem responde quando ela erra. A tecnologia
+        avançou; o cuidado tem que avançar junto.
+      </p>
+      <ArticleFooter url="https://firmianos-ai.pages.dev/artigos/medgemma-2-ia-para-saude/" title="MedGemma 2: a IA do Google para saúde que roda até no celular"
+        related={[
+          { href: "/artigos/ferramentas-gratuitas-ia-para-estudar/", title: "Ferramentas gratuitas de IA para estudar (com rotina)", cat: "Estudo" },
+          { href: "/artigos/como-usar-ia-no-trabalho/", title: "Como usar IA no trabalho sem medo e sem exagero", cat: "Trabalho" },
+        ]} />
+    </article>
+  </div>
+</BaseLayout>

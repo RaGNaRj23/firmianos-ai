@@ -50,6 +50,36 @@ export const articles = [
     excerpt:
       'Estudar com IA não é copiar resposta. É resumir, perguntar, testar e revisar, numa rotina curta e repetível.',
   },
+  {
+    slug: 'qwen4-modelo-aberto-gratuito',
+    title: 'Qwen4 da Alibaba: um modelo forte, aberto e grátis para usar do seu jeito',
+    description:
+      'O Qwen4-35B-A3B é o primeiro modelo aberto da nova família Qwen4: dá para baixar de graça, rodar no seu computador e até usar em produto pago.',
+    date: '2026-12-06',
+    category: 'Ferramentas',
+    excerpt:
+      'Um modelo forte que você baixa de graça e roda na sua máquina: 35 bilhões de parâmetros, só 3 bilhões por palavra, e contexto de 1 milhão de tokens.',
+  },
+  {
+    slug: 'medgemma-2-ia-para-saude',
+    title: 'MedGemma 2: a IA do Google para saúde que roda até no celular',
+    description:
+      'O MedGemma 2 é o modelo aberto do Google para desenvolvedores de saúde: consulta prontuário, faz cálculo clínico e cita a diretriz usada. É ferramenta para profissional, não conselho médico.',
+    date: '2026-12-06',
+    category: 'Saúde',
+    excerpt:
+      'A IA do Google para saúde vai além de responder pergunta: ela usa ferramentas, consulta prontuário e roda offline no celular. E não substitui o médico.',
+  },
+  {
+    slug: 'devin-cognition-78-bilhoes',
+    title: 'Devin vale 78 bilhões de dólares: o que o mercado está pagando — e por quê',
+    description:
+      'A Cognition, empresa do agente de programação Devin, captou mais de 3 bilhões de dólares a 78 bilhões de valuation. Entenda o que é o Devin e o que esse valor sinaliza.',
+    date: '2026-12-06',
+    category: 'Notícias',
+    excerpt:
+      'O Devin triplicou de valor em sete meses. O motivo, segundo a empresa, não é promessa: é receita — e código que entra de verdade nos projetos.',
+  },
 ];
 
 export const categories = [...new Set(articles.map((a) => a.category))];
