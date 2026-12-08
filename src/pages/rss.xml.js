@@ -57,6 +57,20 @@ const items = [
     cat: 'Notícias',
     date: '2026-12-06',
   },
+  {
+    slug: 'muse-meta-chegou-ao-brasil',
+    title: 'Muse da Meta chegou ao Brasil: o que esse agente faz por você no WhatsApp',
+    description: 'O Muse é o agente pessoal de IA da Meta e chegou ao Brasil em 3 de dezembro. Ele não só responde: ele executa tarefas, compara preços e trabalha no WhatsApp. Veja o que ele faz de verdade, quanto custa e onde ele trava.',
+    cat: 'Ferramentas',
+    date: '2026-12-08',
+  },
+  {
+    slug: 'ia-criar-aplicativo-sem-saber-programar',
+    title: 'Pedi para a IA criar um aplicativo sem saber programar — funcionou?',
+    description: 'Três canais testaram na mesma semana IAs que criam aplicativos a partir de um pedido em texto — e a Abigail testou no Google AI Studio: um app de controle de gastos, de graça, em cerca de 7 minutos. Veja o que funciona, onde quebra e o limite na hora de publicar.',
+    cat: 'Ferramentas',
+    date: '2026-12-08',
+  },
 ];
 
 const esc = (s) => s.replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;');

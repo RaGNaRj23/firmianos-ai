@@ -80,6 +80,26 @@ export const articles = [
     excerpt:
       'O Devin triplicou de valor em sete meses. O motivo, segundo a empresa, não é promessa: é receita — e código que entra de verdade nos projetos.',
   },
+  {
+    slug: 'muse-meta-chegou-ao-brasil',
+    title: 'Muse da Meta chegou ao Brasil: o que esse agente faz por você no WhatsApp',
+    description:
+      'O Muse é o agente pessoal de IA da Meta e chegou ao Brasil em 3 de dezembro. Ele não só responde: ele executa tarefas, compara preços e trabalha no WhatsApp. Veja o que ele faz de verdade, quanto custa e onde ele trava.',
+    date: '2026-12-08',
+    category: 'Ferramentas',
+    excerpt:
+      'Um agente que executa tarefas em vez de só responder: compara preço, acompanha pedido e trabalha no WhatsApp. Grátis com limite, com planos pagos em dólar.',
+  },
+  {
+    slug: 'ia-criar-aplicativo-sem-saber-programar',
+    title: 'Pedi para a IA criar um aplicativo sem saber programar — funcionou?',
+    description:
+      'Três canais testaram na mesma semana IAs que criam aplicativos a partir de um pedido em texto — e a Abigail testou no Google AI Studio: um app de controle de gastos, de graça, em cerca de 7 minutos. Veja o que funciona, onde quebra e o limite na hora de publicar.',
+    date: '2026-12-08',
+    category: 'Ferramentas',
+    excerpt:
+      'Testei de verdade: um app de controle de gastos, de graça, em 7 minutos. Funciona — com um limite honesto na hora de publicar.',
+  },
 ];
 
 export const categories = [...new Set(articles.map((a) => a.category))];
