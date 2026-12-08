@@ -117,6 +117,16 @@ img { max-width: 100%; height: auto; border-radius: var(--radius-img); }
   line-height: 1;
 }
 .brand span { color: var(--color-accent); }
+/* "AI" do topo com o pôr-do-sol da logo (degradê só na marca) */
+@supports ((background-clip: text) or (-webkit-background-clip: text)) {
+  .brand span {
+    background: linear-gradient(180deg, var(--sunset-top), var(--sunset-bottom));
+    -webkit-background-clip: text;
+    background-clip: text;
+    -webkit-text-fill-color: transparent;
+    color: transparent;
+  }
+}
 
 .nav {
   display: flex;
