@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 560" role="img" aria-label="Firmiano's AI — IA para a vida real">
+  <defs>
+    <linearGradient id="sunset" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#FF8395"/>
+      <stop offset="1" stop-color="#FF914D"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="560" fill="#FAF6EF"/>
+  <text x="400" y="330" font-family="Georgia, 'Times New Roman', serif" font-size="300" font-weight="700" fill="url(#sunset)" text-anchor="middle">F</text>
+  <text x="400" y="450" font-family="Georgia, 'Times New Roman', serif" font-size="64" font-weight="700" fill="#1C1A16" text-anchor="middle">Firmiano&#8217;s AI</text>
+  <text x="400" y="505" font-family="Georgia, 'Times New Roman', serif" font-size="28" fill="#4A463E" text-anchor="middle">IA para a vida real</text>
+</svg>

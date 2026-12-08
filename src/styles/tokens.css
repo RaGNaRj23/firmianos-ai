@@ -11,6 +11,10 @@
   --color-accent: #a04a25;      /* ferrugem — AJUSTADO para AA 4.5:1 (era #b4552d) */
   --color-accent-dark: #7d3a1c; /* hover do acento — correspondente */
 
+  /* Pôr-do-sol — SÓ dentro da marca v3 (logo). Nunca como fundo, nunca em glow. */
+  --sunset-top: #FF8395;
+  --sunset-bottom: #FF914D;
+
   /* Estados (derivados do acento) */
   --color-focus: var(--color-accent);
   --color-focus-offset: 3px;    /* era 2px — mais visível */
@@ -69,7 +73,7 @@
 
   /* === Movimento (uma curva, respeita reduced-motion) === */
   --ease: cubic-bezier(0.22, 1, 0.36, 1);
-  --duration-hero: 560ms;
+  --duration-hero: 250ms;  /* redesign C+B dez/2026: fade mais curto, só no hero */
 
   /* === Borda & Raio (uma curva) === */
   --radius: 4px;
