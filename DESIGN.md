@@ -17,10 +17,12 @@ tipografia, voz, autor assinado.
 --ink:   #1c1a16        /* tinta quente, não preto puro */
 --muted: #6b645a        /* texto secundário — cor real, não opacity */
 --rule:  #e3ddd0        /* linhas, hairlines */
---accent:#b4552d        /* ferrugem / tijolo — UMA cor, com motivo: caderno,
+--accent:#a04a25        /* ferrugem / tijolo — UMA cor, com motivo: caderno,
                            tijolo, café. Só em links, uma regra, um marcador.
-                           Nunca em fundo, nunca em glow. */
-Sem gradiente. Sem roxo/azul. Sem glass. Sem sombra — superfícies
+                           Nunca em fundo, nunca em glow. (AJUSTADO para AA 4.5:1, era #b4552d) */
+--sunset:#FF8395→#FF914D /* pôr-do-sol — SÓ dentro da marca v3 (logo). Nunca
+                           no resto do site: sem gradiente de fundo, sem glow. */
+Sem gradiente fora da logo. Sem roxo/azul. Sem glass. Sem sombra — superfícies
 separadas por 1px de --rule, não por sombra. Sem neon, sem orbe.
 
 ## Tipo (duas famílias, uma escala)
@@ -39,7 +41,7 @@ nunca em todas as seções.
 Dentro: 8, 12, 16, 24. Entre componentes: 32, 48. Seções: 64, 96, 128.
 Título → 1º parágrafo: 16. Parágrafo → próximo título: 48.
 Gutter: 20px (celular), 48px (a partir de 900px). Raio: 4px em tudo,
-0 em imagens. Uma curva: 560ms cubic-bezier(0.22, 1, 0.36, 1), só no hero.
+0 em imagens. Uma curva: 250ms cubic-bezier(0.22, 1, 0.36, 1), só no hero. (redesign C+B dez/2026: era 560ms)
 
 ## Layout
 Primitivo único: lista de posts = data + título + 1 linha, separados
@@ -47,6 +49,8 @@ por hairline. Artigo = coluna única 65ch. Sem cards, sem bento, sem
 hero gigante centrado, sem 2 CTAs, sem selo/pill acima do H1.
 A home mostra a abertura editorial (linha de data, título, standfirst,
 um link) e depois a lista. E só.
+Masthead (redesign C+B, dez/2026): F grande com pôr-do-sol só dentro da
+marca no topo da home; o resto quieto. Única exceção ao "sem hero gigante".
 
 ## Voz (PT-BR)
 Frases curtas, uma ideia cada. Explicar todo termo de IA na 1ª vez,
