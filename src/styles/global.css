@@ -381,8 +381,11 @@ section { padding: var(--space-7) 0; }
      fechado (marca + botão Menu); aberto, o menu desce em coluna com
      fade de 200ms. O fade é transition de opacity/visibility — o
      kill-switch global de prefers-reduced-motion zera e o menu abre
-     na hora. */
-  .site-header .wrap { position: relative; }
+     na hora.
+     overflow: visible aqui é obrigatório: o .wrap geral tem
+     overflow-x: hidden, que corta o menu absoluto (top: 100%) mesmo
+     aberto — foi por isso que o botão parecia não fazer nada. */
+  .site-header .wrap { position: relative; overflow: visible; }
   .nav-toggle {
     display: inline-flex;
     align-items: center;
