@@ -117,7 +117,6 @@ img { max-width: 100%; height: auto; border-radius: var(--radius-img); }
   line-height: 1;
 }
 .brand span { color: var(--color-accent); }
-.brand img { display: block; height: 30px; width: auto; }
 
 .nav {
   display: flex;

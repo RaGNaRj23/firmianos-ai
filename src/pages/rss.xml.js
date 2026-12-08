@@ -89,7 +89,7 @@ export async function GET() {
 
     <language>pt-BR</language>
 
-${items.map((i) => `    <item>
+${[...items].reverse().map((i) => `    <item>
 
       <title>${esc(i.title)}</title>
 
