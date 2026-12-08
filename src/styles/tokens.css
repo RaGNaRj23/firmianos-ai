@@ -74,6 +74,7 @@
   /* === Movimento (uma curva, respeita reduced-motion) === */
   --ease: cubic-bezier(0.22, 1, 0.36, 1);
   --duration-hero: 250ms;  /* redesign C+B dez/2026: fade mais curto, só no hero */
+  --duration-nav: 200ms;   /* menu mobile + sublinhado deslizante (dez/2026) */
 
   /* === Borda & Raio (uma curva) === */
   --radius: 4px;

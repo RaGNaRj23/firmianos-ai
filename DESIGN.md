@@ -64,3 +64,31 @@ Gradiente roxo/azul, texto com gradiente, Inter, emoji como ícone,
 cards iguais, borda colorida à esquerda, glass/glow, fade-up em
 toda seção, travessão em excesso, negrito no meio da frase,
 selo pill, 2 CTAs, banner de estatísticas, números inventados.
+
+## Navegação (checklist demolab, dez/2026)
+Fonte: skill `gemini-frontend-design` (google-gemini/demolab), via
+compilação dos 20 vídeos do Gustavo Campelo
+(`~/workspace/research_notes/colecao-gustavo-campelo-20-videos-2026-12-08.md`,
+§6, item 1). Regras adotadas como decisão, não como sugestão:
+- Header de uma linha só, marca forte, sem hero grande: o artigo vai
+  direto ao conteúdo. (Já era assim; registrado aqui como regra para
+  não regredir.)
+- Máx. 2 famílias de fonte. Auditoria dez/2026 (tokens.css + global.css):
+  em uso, 2 — Source Serif 4 (títulos, --font-heading) e Public Sans
+  (corpo/UI, --font-body/--font-ui). --font-mono (IBM Plex Mono /
+  JetBrains Mono) está declarada em tokens.css para snippets futuros,
+  sem uso em global.css.
+- Tamanhos de corpo em uso (tokens): 13, 17, 19, 23, 30, 40, 54px
+  (--text-sm/base/lg/xl/2xl/3xl/4xl), escala 1.333 a partir de 17px.
+  O 72px citado no comentário da escala não tem token. Fora dos tokens
+  (hardcoded em global.css): 15px (byline, rodapé) e 16px (links do nav,
+  botões, input da newsletter, corpo no celular ≤640px); .brand usa 23px
+  fixo. Nada disso muda agora — registrado para a próxima revisão.
+- Auto-verificação visual antes de cada publicação: abrir a página em
+  desktop, tablet e celular e conferir header de uma linha, links com
+  alvo de 44px e artigo começando sem hero grande.
+- Menu mobile (dez/2026): checkbox + label com botão "Menu", sem
+  JavaScript; abre com fade de 200ms (--duration-nav, var(--ease));
+  link da seção atual e hover com sublinhado que desliza (::after,
+  scaleX 0→1, 200ms var(--ease)), mantendo a cor de acento no ativo.
+  Tudo coberto pelo kill-switch global de prefers-reduced-motion.
