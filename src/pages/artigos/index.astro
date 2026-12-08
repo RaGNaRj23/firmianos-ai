@@ -15,7 +15,7 @@ import { articles } from '../../data/articles.js';
       <h1>Artigos</h1>
       <p class="standfirst">IA para a vida real, um assunto de cada vez. Por Breno Firmiano, apresentado por Abigail.</p>
       <ol class="ruled-list">
-        {articles.map((a) => (
+        {[...articles].sort((a, b) => b.date.localeCompare(a.date)).map((a) => (
           <ArticleCard slug={a.slug} title={a.title} description={a.description} date={a.date} category={a.category} />
         ))}
       </ol>
