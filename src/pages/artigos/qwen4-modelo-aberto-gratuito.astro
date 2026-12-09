@@ -22,7 +22,16 @@ const schema = JSON.stringify({
   schema={schema}
   current="/artigos/"
 >
-  <div class="wrap narrow">
+  <div class="wrap artigo-com-sumario">
+    <nav class="toc" aria-label="Neste artigo">
+      <p class="toc-titulo">Neste artigo</p>
+      <ol class="toc-lista">
+        <li><a href="#por-que-ele-e-forte-sem-ser-pesado">Por que ele é forte sem ser pesado</a></li>
+        <li><a href="#o-que-da-para-fazer-com-ele-de-graca">O que dá para fazer com ele de graça</a></li>
+        <li><a href="#como-comecar-na-pratica">Como começar, na prática</a></li>
+        <li><a href="#os-limites-que-voce-precisa-conhecer">Os limites que você precisa conhecer</a></li>
+      </ol>
+    </nav>
     <article class="article">
       <p class="meta">Ferramentas · 6 de dezembro de 2026 · Por Breno Firmiano, apresentado por Abigail · 5 min de leitura · Atualizado em 6 de dezembro de 2026</p>
       <h1>Qwen4 da Alibaba: um modelo forte, aberto e grátis para usar do seu jeito</h1>
@@ -43,7 +52,7 @@ const schema = JSON.stringify({
         e sem pagar licença. O que a licença pede é só manter o aviso de
         licença e marcar os arquivos que você alterar.
       </p>
-      <h2>Por que ele é forte sem ser pesado</h2>
+      <h2 id="por-que-ele-e-forte-sem-ser-pesado">Por que ele é forte sem ser pesado</h2>
       <p>
         O nome técnico já conta a história: são 35 bilhões de parâmetros
         no total, mas só cerca de 3 bilhões trabalham em cada palavra que
@@ -66,7 +75,7 @@ const schema = JSON.stringify({
         desde o nascimento: entende texto, imagem e vídeo, e responde em
         texto.
       </p>
-      <h2>O que dá para fazer com ele de graça</h2>
+      <h2 id="o-que-da-para-fazer-com-ele-de-graca">O que dá para fazer com ele de graça</h2>
       <p>
         A primeira coisa é testar sem compromisso. Dá para baixar o modelo
         e conversar com ele no seu computador, sem conta e sem internet
@@ -89,14 +98,14 @@ const schema = JSON.stringify({
         o OpenRouter, na casa dos centavos de dólar por milhão de tokens,
         sem precisar de placa de vídeo.
       </p>
-      <h2>Como começar, na prática</h2>
-      <ol>
+      <h2 id="como-comecar-na-pratica">Como começar, na prática</h2>
+      <ol class="passos">
         <li>Baixe os pesos do modelo no Hugging Face, na página Qwen/Qwen4-35B-A3B, e escolha a versão certa para a sua máquina: a compactada, em 4 bits, é a mais leve.</li>
         <li>Instale uma ferramenta para rodar o modelo — o llama.cpp é a mais comum para rodar no computador, e o Ollama é o caminho mais simples para quem está começando.</li>
         <li>Teste com uma tarefa real sua, não com pergunta de exemplo: um texto para resumir, um e-mail para reescrever, um código para revisar.</li>
         <li>Compare com o que você já usa hoje e anote onde ele ajuda e onde ele erra, antes de decidir se vale colocar no seu dia a dia.</li>
       </ol>
-      <h2>Os limites que você precisa conhecer</h2>
+      <h2 id="os-limites-que-voce-precisa-conhecer">Os limites que você precisa conhecer</h2>
       <p>
         Grátis não quer dizer sem custo e sem esforço. O download é
         grande, mesmo na versão compactada, e rodar o modelo no computador

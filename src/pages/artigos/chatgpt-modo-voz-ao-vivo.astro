@@ -21,7 +21,17 @@ const schema = JSON.stringify({
   schema={schema}
   current="/artigos/"
 >
-  <div class="wrap narrow">
+  <div class="wrap artigo-com-sumario">
+    <nav class="toc" aria-label="Neste artigo">
+      <p class="toc-titulo">Neste artigo</p>
+      <ol class="toc-lista">
+        <li><a href="#quando-o-modo-voz-ajuda-de-verdade">Quando o modo voz ajuda de verdade</a></li>
+        <li><a href="#quando-e-melhor-escrever">Quando é melhor escrever</a></li>
+        <li><a href="#como-usar-bem-na-pratica">Como usar bem, na prática</a></li>
+        <li><a href="#como-treinar-uma-apresentacao-por-voz">Como treinar uma apresentação por voz</a></li>
+        <li><a href="#o-que-fica-depois-da-novidade">O que fica depois da novidade</a></li>
+      </ol>
+    </nav>
     <article class="article">
       <p class="meta">Ferramentas · 3 de dezembro de 2026 · Por Breno Firmiano, apresentado por Abigail · 4 min de leitura · Atualizado em 3 de dezembro de 2026</p>
       <h1>ChatGPT no modo voz ao vivo: quando ajuda e quando atrapalha</h1>
@@ -36,7 +46,7 @@ const schema = JSON.stringify({
         quando viu pela primeira vez: a resposta chega falando, e dá para
         interromper no meio da frase. E conversar é o jeito mais natural de pensar em voz alta.
       </p>
-      <h2>Quando o modo voz ajuda de verdade</h2>
+      <h2 id="quando-o-modo-voz-ajuda-de-verdade">Quando o modo voz ajuda de verdade</h2>
       <p>
         O modo voz é ótimo para três coisas. Primeiro, para tirar uma dúvida
         rápida quando você está com a mão ocupada ou andando: uma receita,
@@ -53,7 +63,7 @@ const schema = JSON.stringify({
         coisa, ela sugere a palavra, e a conversa continua. É o tipo de
         ajuda que texto, sozinho, não dá.
       </p>
-      <h2>Quando é melhor escrever</h2>
+      <h2 id="quando-e-melhor-escrever">Quando é melhor escrever</h2>
       <p>
         Por voz, tudo some. Não fica registro, não dá para copiar um número
         com segurança, e é fácil perder um detalhe no meio da conversa. Por
@@ -67,8 +77,8 @@ const schema = JSON.stringify({
         que você não consegue revisar. Nesse caso, peça um resumo escrito
         depois da conversa, com os pontos principais em tópicos.
       </p>
-      <h2>Como usar bem, na prática</h2>
-      <ol>
+      <h2 id="como-usar-bem-na-pratica">Como usar bem, na prática</h2>
+      <ol class="passos">
         <li>Use a voz para começar: explique o problema falando, sem se preocupar com a forma.</li>
         <li>Peça para a IA resumir o que vocês conversaram, em tópicos, por escrito.</li>
         <li>Confira o resumo, corrija o que estiver errado e salve a versão final.</li>
@@ -80,7 +90,7 @@ const schema = JSON.stringify({
         por voz é prática, mas o cuidado é o mesmo de qualquer outra forma
         de usar IA.
       </p>
-      <h2>Como treinar uma apresentação por voz</h2>
+      <h2 id="como-treinar-uma-apresentacao-por-voz">Como treinar uma apresentação por voz</h2>
       <p>
         Falar sozinho para treinar uma apresentação é estranho, e por isso
         quase ninguém faz. Por voz, fica menos estranho: você fala, a IA
@@ -99,7 +109,7 @@ const schema = JSON.stringify({
         mais soltas. É treino, não decoreba — e treino por voz é o mais
         próximo da situação real que existe sem outra pessoa na sala.
       </p>
-      <h2>O que fica depois da novidade</h2>
+      <h2 id="o-que-fica-depois-da-novidade">O que fica depois da novidade</h2>
       <p>
         A novidade do modo voz passa rápido. O que fica é o hábito: falar
         para pensar, escrever para registrar. Quem aprende a alternar os

@@ -21,7 +21,18 @@ const schema = JSON.stringify({
   schema={schema}
   current="/artigos/"
 >
-  <div class="wrap narrow">
+  <div class="wrap artigo-com-sumario">
+    <nav class="toc" aria-label="Neste artigo">
+      <p class="toc-titulo">Neste artigo</p>
+      <ol class="toc-lista">
+        <li><a href="#o-que-e-o-muse-afinal">O que é o Muse, afinal</a></li>
+        <li><a href="#o-que-ele-faz-de-verdade">O que ele faz de verdade</a></li>
+        <li><a href="#e-no-whatsapp-como-funciona">E no WhatsApp, como funciona</a></li>
+        <li><a href="#quanto-custa">Quanto custa</a></li>
+        <li><a href="#onde-ele-trava">Onde ele trava</a></li>
+        <li><a href="#como-comecar-na-pratica">Como começar, na prática</a></li>
+      </ol>
+    </nav>
     <article class="article">
       <p class="meta">Ferramentas · 8 de dezembro de 2026 · Por Breno Firmiano, apresentado por Abigail · 6 min de leitura</p>
       <h1>Muse da Meta chegou ao Brasil: o que esse agente faz por você no WhatsApp</h1>
@@ -39,7 +50,7 @@ const schema = JSON.stringify({
         públicos diferentes apontam para o mesmo lugar, vale parar e
         entender o que mudou de verdade — e o que ainda é promessa.
       </p>
-      <h2>O que é o Muse, afinal</h2>
+      <h2 id="o-que-e-o-muse-afinal">O que é o Muse, afinal</h2>
       <p>
         A diferença entre o Muse e a Meta AI que já aparece no WhatsApp é
         simples: a Meta AI responde perguntas. O Muse executa tarefas. Você
@@ -56,7 +67,7 @@ const schema = JSON.stringify({
         navegador pelo site muse.ai e dentro do WhatsApp. Uma conta só vale
         para todos os lugares.
       </p>
-      <h2>O que ele faz de verdade</h2>
+      <h2 id="o-que-ele-faz-de-verdade">O que ele faz de verdade</h2>
       <p>
         Segundo a Meta, o Muse compara preços entre lojas, acompanha
         pedidos, consulta voos, compra ingresso de cinema, organiza
@@ -72,7 +83,7 @@ const schema = JSON.stringify({
         que as integrações estão sendo liberadas aos poucos: nem todo
         parceiro funciona por completo desde o primeiro dia.
       </p>
-      <h2>E no WhatsApp, como funciona</h2>
+      <h2 id="e-no-whatsapp-como-funciona">E no WhatsApp, como funciona</h2>
       <p>
         No WhatsApp, você conversa com o Muse numa conversa só com ele —
         e é o mesmo agente do aplicativo, com a mesma memória e o mesmo
@@ -92,27 +103,40 @@ const schema = JSON.stringify({
         um só valor. E existe uma camada chamada Sentinel que verifica as
         permissões antes de o agente agir num serviço conectado.
       </p>
-      <h2>Quanto custa</h2>
+      <h2 id="quanto-custa">Quanto custa</h2>
+      <div class="tabela-scroll">
+        <table class="tabela">
+          <caption>Quanto custa o Muse</caption>
+          <thead>
+            <tr><th>Plano</th><th>Preço</th><th>Limite</th></tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>Grátis</td>
+              <td>R$ 0</td>
+              <td>Para a maioria das necessidades do dia a dia, com limite semanal medido em tokens. A Meta não divulgou o limite no Brasil. Nos Estados Unidos, fontes de terceiros falam em cerca de 100 milhões de tokens por semana — mas esse é o número americano, não o brasileiro.</td>
+            </tr>
+            <tr>
+              <td>Power</td>
+              <td>US$ 20 por mês</td>
+              <td>Até 500 milhões de tokens por semana e até 10 ligações por dia. Modelo Muse Wonder, o mais avançado da Meta.</td>
+            </tr>
+            <tr>
+              <td>Máximo</td>
+              <td>US$ 100 por mês</td>
+              <td>Até 3 bilhões de tokens por semana e até 20 ligações por dia. Modelo Muse Wonder, o mais avançado da Meta.</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
       <p>
-        O uso é gratuito para a maioria das necessidades do dia a dia, com
-        um limite semanal medido em tokens. A Meta não divulgou qual é o
-        limite do plano gratuito no Brasil. Nos Estados Unidos, fontes de
-        terceiros falam em cerca de 100 milhões de tokens por semana — mas
-        esse é o número americano, não o brasileiro.
-      </p>
-      <p>
-        Para quem precisa de mais, há dois planos pagos, os dois com o
-        modelo Muse Wonder, o mais avançado da Meta. O preço oficial é em
-        dólares: Power, US$ 20 por mês, com até 500 milhões de tokens por
-        semana e até 10 ligações por dia; Máximo, US$ 100 por mês, com até
-        3 bilhões de tokens por semana e até 20 ligações por dia. Em reais
-        não há tabela oficial — e os valores vistos no aplicativo
+        Em reais não há tabela oficial — e os valores vistos no aplicativo
         divergem: o Tecnoblog, que checou no app no dia do lançamento
         (03/12), viu R$ 86 e R$ 429 por mês; o Times Brasil, em 05/12,
         viu R$ 109 e R$ 539. Não dá para cravar um único valor em reais.
         Antes de assinar, confira o valor que aparece no seu aplicativo.
       </p>
-      <h2>Onde ele trava</h2>
+      <h2 id="onde-ele-trava">Onde ele trava</h2>
       <p>
         Primeiro, nem tudo está pronto: os conectores dos parceiros estão
         sendo liberados aos poucos, então uma loja anunciada pode ainda não
@@ -140,8 +164,8 @@ const schema = JSON.stringify({
         conta. Para usar todo dia, com tarefas longas rodando em segundo
         plano, é provável que você esbarre no limite.
       </p>
-      <h2>Como começar, na prática</h2>
-      <ol>
+      <h2 id="como-comecar-na-pratica">Como começar, na prática</h2>
+      <ol class="passos">
         <li>Baixe o aplicativo Muse na loja do celular ou acesse muse.ai no navegador. Também dá para começar pelo WhatsApp, sem instalar nada novo.</li>
         <li>Entre com a sua conta Meta e crie o seu agente. Ele vai te fazer algumas perguntas para conhecer suas preferências.</li>
         <li>Antes de conectar qualquer serviço, revise as permissões: conecte só o que a tarefa precisa. Gmail e Google Agenda são opcionais.</li>

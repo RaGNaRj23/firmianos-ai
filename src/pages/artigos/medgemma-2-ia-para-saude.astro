@@ -22,7 +22,15 @@ const schema = JSON.stringify({
   schema={schema}
   current="/artigos/"
 >
-  <div class="wrap narrow">
+  <div class="wrap artigo-com-sumario">
+    <nav class="toc" aria-label="Neste artigo">
+      <p class="toc-titulo">Neste artigo</p>
+      <ol class="toc-lista">
+        <li><a href="#a-novidade-e-que-ele-faz-coisas-nao-so-responde">A novidade é que ele faz coisas, não só responde</a></li>
+        <li><a href="#o-cuidado-essencial-nao-e-medico-nem-conselho-medico">O cuidado essencial: não é médico, nem conselho médico</a></li>
+        <li><a href="#por-que-isso-importa-para-quem-esta-fora-do-hospital">Por que isso importa para quem está fora do hospital</a></li>
+      </ol>
+    </nav>
     <article class="article">
       <p class="meta">Saúde · 6 de dezembro de 2026 · Por Breno Firmiano, apresentado por Abigail · 4 min de leitura · Atualizado em 6 de dezembro de 2026</p>
       <h1>MedGemma 2: a IA do Google para saúde que roda até no celular</h1>
@@ -46,7 +54,7 @@ const schema = JSON.stringify({
         precisa de cerca de 4 a 5 GB de memória, e o Google cita aparelhos
         como o Pixel 11 Pro e o Galaxy S26 entre os capazes de rodá-lo.
       </p>
-      <h2>A novidade é que ele faz coisas, não só responde</h2>
+      <h2 id="a-novidade-e-que-ele-faz-coisas-nao-so-responde">A novidade é que ele faz coisas, não só responde</h2>
       <p>
         A geração anterior de modelos de saúde era, no fundo, um
         respondedor de perguntas: você perguntava, ele respondia. O
@@ -76,7 +84,7 @@ const schema = JSON.stringify({
         conhecidas. Ou seja: a capacidade de usar ferramentas está
         medida; a capacidade geral, ainda não por completo.
       </p>
-      <h2>O cuidado essencial: não é médico, nem conselho médico</h2>
+      <h2 id="o-cuidado-essencial-nao-e-medico-nem-conselho-medico">O cuidado essencial: não é médico, nem conselho médico</h2>
       <p>
         Aqui vai a parte mais importante deste artigo, sem rodeio. O
         MedGemma 2 é uma ferramenta para desenvolvedores e profissionais
@@ -97,7 +105,7 @@ const schema = JSON.stringify({
         Quem for construir um produto em cima do MedGemma 2 precisa ler
         esses termos antes de escrever a primeira linha de código.
       </p>
-      <h2>Por que isso importa para quem está fora do hospital</h2>
+      <h2 id="por-que-isso-importa-para-quem-esta-fora-do-hospital">Por que isso importa para quem está fora do hospital</h2>
       <p>
         Mesmo que você nunca desenvolva nada para saúde, o MedGemma 2
         mostra para onde a IA está indo. Primeiro, para dentro do trabalho
