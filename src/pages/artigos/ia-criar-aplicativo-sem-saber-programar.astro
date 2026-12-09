@@ -21,7 +21,17 @@ const schema = JSON.stringify({
   schema={schema}
   current="/artigos/"
 >
-  <div class="wrap narrow">
+  <div class="wrap artigo-com-sumario">
+    <nav class="toc" aria-label="Neste artigo">
+      <p class="toc-titulo">Neste artigo</p>
+      <ol class="toc-lista">
+        <li><a href="#como-funciona">Como funciona</a></li>
+        <li><a href="#o-que-funciona-de-verdade">O que funciona de verdade</a></li>
+        <li><a href="#onde-quebra">Onde quebra</a></li>
+        <li><a href="#como-testar-sem-se-frustrar">Como testar sem se frustrar</a></li>
+        <li><a href="#o-teste-pratico-um-app-de-controle-de-gastos-de-graca-em-7-minutos">O teste prático: um app de controle de gastos, de graça, em 7 minutos</a></li>
+      </ol>
+    </nav>
     <article class="article">
       <p class="meta">Ferramentas · 8 de dezembro de 2026 · Por Breno Firmiano, apresentado por Abigail · 7 min de leitura</p>
       <h1>Pedi para a IA criar um aplicativo sem saber programar — funcionou?</h1>
@@ -44,13 +54,19 @@ const schema = JSON.stringify({
         conclusão: pedir um app à IA e ver o que sai deixou de ser
         demonstração e virou coisa que qualquer pessoa consegue testar.
       </p>
-      <h2>Como funciona</h2>
+      <h2 id="como-funciona">Como funciona</h2>
       <p>
         A lógica é a mesma em todas essas ferramentas, e tem até um nome:
-        vibe coding. Você descreve o que quer em linguagem natural — "um
-        app de controle de gastos com login e um painel simples" — e a IA
-        monta as telas, as funções e o banco de dados. Depois você pede
-        ajustes conversando: muda cor, adiciona um botão, corrige um
+        vibe coding. Você descreve o que quer em linguagem natural, por
+        exemplo:
+      </p>
+      <div class="prompt">
+        <div class="prompt-bar"><span class="prompt-dot"></span><span class="prompt-dot"></span><span class="prompt-dot"></span><span class="prompt-title">Pedido de exemplo</span></div>
+        <pre>um app de controle de gastos com login e um painel simples</pre>
+      </div>
+      <p>
+        A IA monta as telas, as funções e o banco de dados. Depois você
+        pede ajustes conversando: muda cor, adiciona um botão, corrige um
         campo. Não precisa abrir editor de código em nenhum momento.
       </p>
       <p>
@@ -63,7 +79,7 @@ const schema = JSON.stringify({
         recurso em beta, liberado desde 24 de novembro, em todos os planos
         do Claude.
       </p>
-      <h2>O que funciona de verdade</h2>
+      <h2 id="o-que-funciona-de-verdade">O que funciona de verdade</h2>
       <p>
         Funciona bem para aplicativos simples e de uso claro: controle de
         gastos, lista de tarefas, catálogo de produtos, agendamento,
@@ -78,7 +94,7 @@ const schema = JSON.stringify({
         mais antes de gastar dinheiro de verdade. Para validar ideia, é
         provavelmente o melhor uso dessas ferramentas hoje.
       </p>
-      <h2>Onde quebra</h2>
+      <h2 id="onde-quebra">Onde quebra</h2>
       <p>
         Primeiro, o que sai da IA é um aplicativo web — um app que roda no
         navegador. Não é um aplicativo da Play Store. Lovable e Bolt
@@ -111,15 +127,15 @@ const schema = JSON.stringify({
         conta nos limites do plano. Teste gratuito existe em quase todas,
         mas com limite.
       </p>
-      <h2>Como testar sem se frustrar</h2>
-      <ol>
+      <h2 id="como-testar-sem-se-frustrar">Como testar sem se frustrar</h2>
+      <ol class="passos">
         <li>Escolha uma ideia pequena e útil, de preferência uma que você usaria toda semana — um controle de gastos, por exemplo.</li>
         <li>Escreva o pedido com três informações: o que o app faz, para quem é e o que ele precisa ter. Quanto mais específico, melhor o resultado.</li>
         <li>Peça a primeira versão e teste como usuário: cadastre, apague, erre de propósito e veja o que acontece.</li>
         <li>Peça ajustes um de cada vez, em vez de mandar uma lista enorme. A IA acerta mais quando o pedido é curto.</li>
         <li>Só publique ou compartilhe depois de testar tudo com dados de mentira. Se for cobrar por ele, peça revisão de um desenvolvedor antes.</li>
       </ol>
-      <h2>O teste prático: um app de controle de gastos, de graça, em 7 minutos</h2>
+      <h2 id="o-teste-pratico-um-app-de-controle-de-gastos-de-graca-em-7-minutos">O teste prático: um app de controle de gastos, de graça, em 7 minutos</h2>
       <p>
         A gente testou de verdade, no Google AI Studio — gratuito, sem
         cartão, com a conta Google já conectada. O pedido foi simples, em

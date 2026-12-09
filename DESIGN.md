@@ -92,3 +92,28 @@ compilação dos 20 vídeos do Gustavo Campelo
   link da seção atual e hover com sublinhado que desliza (::after,
   scaleX 0→1, 200ms var(--ease)), mantendo a cor de acento no ativo.
   Tudo coberto pelo kill-switch global de prefers-reduced-motion.
+
+## Padrões Alison (dez/2026 — PR alison-patterns)
+Fonte: estudo de alisonbuilds.com/br/
+(`~/workspace/research_notes/estudo-alisonbuilds-2026-12-09.md`).
+Aprovado pelo Breno 09/12/2026. Tudo CSS puro, sem JavaScript novo.
+- Cartão de material (home e /artigos/): a lista com linhas continua,
+  mas cada item ganha miniatura da marca (F, sem foto inventada), selo
+  da categoria, título com seta e descrição cortada em 3 linhas.
+  Exceção deliberada ao "sem cards" acima: o thumb é a marca, não foto;
+  o conteúdo difere por artigo. Não copiar o flare do hero nem o
+  portão de e-mail do Alison.
+- Filtros por tema em /artigos/: radio + :checked + :has + contador
+  CSS ("Mostrando N textos"). Sem JS. Nova categoria = novo radio +
+  nova regra em global.css. Sem :has(), tudo aparece.
+- Sumário do artigo: nav "Neste artigo" gerada dos h2 reais, sticky
+  na lateral (≥900px), pílulas roláveis no celular. h2 com id +
+  scroll-margin-top.
+- Passos numerados (.passos): círculo com número em ferrugem nos <ol>
+  de procedimento existentes.
+- Bloco de prompt (.prompt): escuro, texto selecionável, sem botão de
+  copiar (sem JS).
+- Tabela de custos (.tabela): linhas, sem caixa.
+- Fontes (.fontes): estilo pronto; nenhum artigo tem lista de fontes
+  ainda — não inventar.
+- FAQ: "+" que gira ao abrir (o <details> já existia).

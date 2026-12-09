@@ -10,15 +10,36 @@ import { articles } from '../../data/articles.js';
   current="/artigos/"
 >
   <section>
-    <div class="wrap">
+    <div class="wrap filtros">
       <p class="dateline">Firmiano's AI — dezembro de 2026</p>
       <h1>Artigos</h1>
       <p class="standfirst">IA para a vida real, um assunto de cada vez. Por Breno Firmiano, apresentado por Abigail.</p>
+      <!-- Filtros por tema: só CSS (radio + :checked + :has + contador).
+           A contagem vem por último no HTML e sobe por flex order — o
+           contador só fecha depois da lista. Nova categoria = novo radio
+           aqui + nova regra em global.css. Sem :has(), tudo aparece. -->
+      <div class="barra-filtros" role="group" aria-label="Filtrar artigos por tema">
+        <input class="filtro-input" type="radio" name="tema" id="f-todos" checked />
+        <label for="f-todos">Todos</label>
+        <input class="filtro-input" type="radio" name="tema" id="f-trabalho" />
+        <label for="f-trabalho">Trabalho</label>
+        <input class="filtro-input" type="radio" name="tema" id="f-emprego" />
+        <label for="f-emprego">Emprego</label>
+        <input class="filtro-input" type="radio" name="tema" id="f-ferramentas" />
+        <label for="f-ferramentas">Ferramentas</label>
+        <input class="filtro-input" type="radio" name="tema" id="f-estudo" />
+        <label for="f-estudo">Estudo</label>
+        <input class="filtro-input" type="radio" name="tema" id="f-saude" />
+        <label for="f-saude">Saúde</label>
+        <input class="filtro-input" type="radio" name="tema" id="f-noticias" />
+        <label for="f-noticias">Notícias</label>
+      </div>
       <ol class="ruled-list">
         {[...articles].sort((a, b) => b.date.localeCompare(a.date)).map((a) => (
           <ArticleCard slug={a.slug} title={a.title} description={a.description} date={a.date} category={a.category} />
         ))}
       </ol>
+      <p class="contagem" aria-live="polite">Mostrando <span class="contagem-num"></span> textos</p>
     </div>
   </section>
 </BaseLayout>

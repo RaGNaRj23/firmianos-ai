@@ -12,8 +12,13 @@ const formatted = new Date(date + 'T12:00:00').toLocaleDateString('pt-BR', {
 });
 ---
 
-<li class="ruled-item">
-  <p class="meta">{category} — {formatted}</p>
-  <h3><a href={`/artigos/${slug}/`}>{title}</a></h3>
-  <p>{description}</p>
+<li class="ruled-item card-material" data-categoria={category}>
+  <span class="card-thumb" aria-hidden="true">
+    <img src="/logo-mark.svg" alt="" width="44" height="44" loading="lazy" />
+  </span>
+  <div class="card-corpo">
+    <p class="meta"><span class="selo">{category}</span> — {formatted}</p>
+    <h3><a href={`/artigos/${slug}/`}>{title} <span class="seta" aria-hidden="true">→</span></a></h3>
+    <p class="card-desc">{description}</p>
+  </div>
 </li>

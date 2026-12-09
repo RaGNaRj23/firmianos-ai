@@ -21,7 +21,17 @@ const schema = JSON.stringify({
   schema={schema}
   current="/artigos/"
 >
-  <div class="wrap narrow">
+  <div class="wrap artigo-com-sumario">
+    <nav class="toc" aria-label="Neste artigo">
+      <p class="toc-titulo">Neste artigo</p>
+      <ol class="toc-lista">
+        <li><a href="#monte-o-seu-filtro-antes-de-tudo">Monte o seu filtro antes de tudo</a></li>
+        <li><a href="#como-a-ia-entra-nisso">Como a IA entra nisso</a></li>
+        <li><a href="#nao-deixe-a-ia-decidir-por-voce">Não deixe a IA decidir por você</a></li>
+        <li><a href="#o-que-fazer-quando-nenhuma-vaga-passa-no-filtro">O que fazer quando nenhuma vaga passa no filtro</a></li>
+        <li><a href="#uma-rotina-de-filtro-por-dia">Uma rotina de filtro por dia</a></li>
+      </ol>
+    </nav>
     <article class="article">
       <p class="meta">Emprego · 3 de dezembro de 2026 · Por Breno Firmiano, apresentado por Abigail · 3 min de leitura · Atualizado em 3 de dezembro de 2026</p>
       <h1>Como filtrar vagas com IA e parar de perder tempo</h1>
@@ -36,7 +46,7 @@ const schema = JSON.stringify({
         horas lendo vagas que não pagam o que você precisa, ficam longe
         demais ou pedem uma rotina que não cabe na sua vida.
       </p>
-      <h2>Monte o seu filtro antes de tudo</h2>
+      <h2 id="monte-o-seu-filtro-antes-de-tudo">Monte o seu filtro antes de tudo</h2>
       <p>
         Escreva, em poucas linhas, o que é inegociável para você. Salário
         mínimo, cidade ou remoto, horário, tipo de contrato, área e o que
@@ -49,7 +59,7 @@ const schema = JSON.stringify({
         remoto ou na sua cidade, horário comercial, e nada de vaga que exija
         algo que você não tem nem quer aprender agora. O resto é detalhe.
       </p>
-      <h2>Como a IA entra nisso</h2>
+      <h2 id="como-a-ia-entra-nisso">Como a IA entra nisso</h2>
       <p>
         Com o filtro pronto, cole a descrição de uma vaga e peça uma
         comparação direta: o que bate com o seu filtro, o que não bate e o
@@ -64,7 +74,7 @@ const schema = JSON.stringify({
         nomes diferentes que fazem o mesmo que você faz, e busque por todos
         eles.
       </p>
-      <h2>Não deixe a IA decidir por você</h2>
+      <h2 id="nao-deixe-a-ia-decidir-por-voce">Não deixe a IA decidir por você</h2>
       <p>
         A comparação da IA é um atalho, não uma decisão. Ela não sabe se
         você aguenta mais um ano numa rotina puxada por um salário maior,
@@ -73,7 +83,7 @@ const schema = JSON.stringify({
         fizer sentido, candidate-se. Se não passar, feche e passe para a
         próxima, sem culpa.
       </p>
-      <h2>O que fazer quando nenhuma vaga passa no filtro</h2>
+      <h2 id="o-que-fazer-quando-nenhuma-vaga-passa-no-filtro">O que fazer quando nenhuma vaga passa no filtro</h2>
       <p>
         Se nenhuma vaga passar no seu filtro por vários dias, não é sinal
         de que o filtro está errado. Pode ser sinal de que a busca está
@@ -92,8 +102,8 @@ const schema = JSON.stringify({
         clareza o que você já sabe e o que está aprendendo. Muita vaga pede
         o ideal, não o mínimo — e quem espera ter tudo nunca se candidata.
       </p>
-      <h2>Uma rotina de filtro por dia</h2>
-      <ol>
+      <h2 id="uma-rotina-de-filtro-por-dia">Uma rotina de filtro por dia</h2>
+      <ol class="passos">
         <li>Revise o seu filtro em um minuto, antes de começar.</li>
         <li>Olhe poucas vagas, mas compare cada uma com o filtro.</li>
         <li>Anote as que valem a pena, com data e site, numa lista só.</li>

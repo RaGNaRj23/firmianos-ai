@@ -21,7 +21,17 @@ const schema = JSON.stringify({
   schema={schema}
   current="/artigos/"
 >
-  <div class="wrap narrow">
+  <div class="wrap artigo-com-sumario">
+    <nav class="toc" aria-label="Neste artigo">
+      <p class="toc-titulo">Neste artigo</p>
+      <ol class="toc-lista">
+        <li><a href="#o-ciclo-de-estudo-que-funciona">O ciclo de estudo que funciona</a></li>
+        <li><a href="#teste-nao-so-releia">Teste, não só releia</a></li>
+        <li><a href="#o-que-nao-fazer">O que não fazer</a></li>
+        <li><a href="#como-pedir-explicacao-sem-ficar-perdido">Como pedir explicação sem ficar perdido</a></li>
+        <li><a href="#uma-rotina-de-30-minutos">Uma rotina de 30 minutos</a></li>
+      </ol>
+    </nav>
     <article class="article">
       <p class="meta">Estudo · 3 de dezembro de 2026 · Por Breno Firmiano, apresentado por Abigail · 3 min de leitura · Atualizado em 3 de dezembro de 2026</p>
       <h1>Ferramentas gratuitas de IA para estudar (com rotina)</h1>
@@ -37,7 +47,7 @@ const schema = JSON.stringify({
         e corrigir uma resposta. O que falta, na maioria das vezes, não é
         ferramenta paga. É rotina.
       </p>
-      <h2>O ciclo de estudo que funciona</h2>
+      <h2 id="o-ciclo-de-estudo-que-funciona">O ciclo de estudo que funciona</h2>
       <p>
         Um ciclo curto, que cabe em 30 minutos, funciona melhor do que três
         horas seguidas sem pausa. Primeiro, leia ou assista ao material
@@ -53,7 +63,7 @@ const schema = JSON.stringify({
         Se a resposta vier confusa, peça uma versão mais simples — e se
         ainda assim ficar confuso, volte ao material original.
       </p>
-      <h2>Teste, não só releia</h2>
+      <h2 id="teste-nao-so-releia">Teste, não só releia</h2>
       <p>
         Reler dá a sensação de que você aprendeu, mas testar mostra a
         verdade. Peça à IA para criar dez perguntas sobre o assunto, responda
@@ -61,14 +71,14 @@ const schema = JSON.stringify({
         explicação só delas. No dia seguinte, refaça só as que errou. Esse
         vai e volta é o que fixa o conteúdo, e a IA faz isso em segundos.
       </p>
-      <h2>O que não fazer</h2>
+      <h2 id="o-que-nao-fazer">O que não fazer</h2>
       <ul>
         <li>Não peça para a IA fazer o trabalho, a prova ou o resumo final por você.</li>
         <li>Não copie a resposta sem ler: a IA pode errar, e o erro vira seu.</li>
         <li>Não estude só perguntando. Leia a fonte, faça anotação sua, e use a IA para conferir.</li>
         <li>Não acredite em tudo: confira data, nome e número na fonte original.</li>
       </ul>
-      <h2>Como pedir explicação sem ficar perdido</h2>
+      <h2 id="como-pedir-explicacao-sem-ficar-perdido">Como pedir explicação sem ficar perdido</h2>
       <p>
         Pedir "explique isso" quase sempre devolve um texto longo e genérico.
         Peça com limite: "explique em 5 linhas", "explique como se eu tivesse
@@ -85,8 +95,8 @@ const schema = JSON.stringify({
         já está na sua cabeça. Depois, quando o assunto estiver firme, você
         larga a comparação e fica só com o conteúdo.
       </p>
-      <h2>Uma rotina de 30 minutos</h2>
-      <ol>
+      <h2 id="uma-rotina-de-30-minutos">Uma rotina de 30 minutos</h2>
+      <ol class="passos">
         <li>10 minutos: leia o material e anote o que entendeu.</li>
         <li>10 minutos: peça resumo e perguntas à IA, responda sem olhar.</li>
         <li>10 minutos: corrija, anote os erros e marque o que revisar amanhã.</li>
