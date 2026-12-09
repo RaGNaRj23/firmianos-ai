@@ -104,11 +104,37 @@ const faqSchema = JSON.stringify({
       <div class="newsletter">
         <h2>Receba um guia por semana</h2>
         <p>Um e-mail curto, com uma ferramenta ou um jeito novo de usar IA no dia a dia. Sem spam.</p>
-        <form onsubmit="event.preventDefault(); this.querySelector('p').textContent = 'Obrigado! A lista de e-mails ainda está sendo montada — volte em breve.';">
+        <form id="newsletter-form" action="https://firmianos-ai-newsletter.breno-f2305.workers.dev/subscribe" method="post">
           <input type="email" name="email" placeholder="Seu melhor e-mail" required aria-label="Seu melhor e-mail" />
           <button class="btn" type="submit">Quero receber</button>
-          <p style="width:100%; margin: 8px 0 0;"></p>
+          <p id="newsletter-msg" role="status" style="width:100%; margin: 8px 0 0;"></p>
+          <p style="width:100%; margin: 8px 0 0; font-size: 0.875rem;">Usamos seu e-mail só para enviar o guia semanal. Não compartilhamos com ninguém. Você pode pedir a exclusão a qualquer momento respondendo a um e-mail nosso.</p>
         </form>
+        <script>
+          (function () {
+            var form = document.getElementById('newsletter-form');
+            var msg = document.getElementById('newsletter-msg');
+            if (!form || !msg) return;
+            form.addEventListener('submit', function (ev) {
+              ev.preventDefault();
+              var email = form.email.value.trim();
+              msg.textContent = 'Enviando…';
+              fetch(form.action, {
+                method: 'POST',
+                headers: { 'Content-Type': 'application/json', 'Accept': 'application/json' },
+                body: JSON.stringify({ email: email, source: 'home' })
+              })
+                .then(function (res) { return res.json().then(function (data) { return { ok: res.ok, data: data }; }); })
+                .then(function (r) {
+                  msg.textContent = (r.data && r.data.message) || 'Inscrição confirmada! O primeiro guia chega na próxima semana.';
+                  if (r.ok) form.email.value = '';
+                })
+                .catch(function () {
+                  msg.textContent = 'Não consegui registrar agora. Tente de novo em instantes.';
+                });
+            });
+          })();
+        </script>
       </div>
     </div>
   </section>
