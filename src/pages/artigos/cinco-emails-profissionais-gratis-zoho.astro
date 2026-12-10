@@ -1,0 +1,174 @@
+---
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import ArticleFooter from '../../components/ArticleFooter.astro';
+const schema = JSON.stringify({
+  '@context': 'https://schema.org',
+  '@type': 'Article',
+  headline: '5 e-mails profissionais de graça, com o seu domínio: o Zoho Mail gratuito funciona — mas tem um porém',
+  description: 'Bruno Medeiros ensina a criar até 5 e-mails profissionais grátis com o seu domínio, usando o plano gratuito do Zoho Mail e o DNS da Cloudflare. Conferimos o vídeo inteiro e o plano no site oficial da Zoho: funciona, mas só vale para quem já tem domínio.',
+  author: { '@type': 'Organization', name: "Firmiano's AI" },
+  datePublished: '2026-12-10',
+  dateModified: '2026-12-10',
+  mainEntityOfPage: { '@type': 'WebPage', '@id': 'https://firmianos-ai.pages.dev/artigos/cinco-emails-profissionais-gratis-zoho/' },
+  image: 'https://firmianos-ai.pages.dev/og-image.png',
+  publisher: { '@type': 'Organization', name: "Firmiano's AI", logo: { '@type': 'ImageObject', url: 'https://firmianos-ai.pages.dev/favicon.svg' } },
+});
+---
+
+<BaseLayout
+  title="5 e-mails profissionais de graça, com o seu domínio: o Zoho Mail gratuito funciona — mas tem um porém — Firmiano's AI"
+  description="Bruno Medeiros ensina a criar até 5 e-mails profissionais grátis com o seu domínio, usando o plano gratuito do Zoho Mail e o DNS da Cloudflare. Conferimos o vídeo inteiro e o plano no site oficial da Zoho: funciona, mas só vale para quem já tem domínio."
+  schema={schema}
+  current="/artigos/"
+>
+  <div class="wrap artigo-com-sumario">
+    <nav class="toc" aria-label="Neste artigo">
+      <p class="toc-titulo">Neste artigo</p>
+      <ol class="toc-lista">
+        <li><a href="#o-que-o-video-ensina">O que o vídeo ensina</a></li>
+        <li><a href="#o-que-a-gente-conferiu-no-site-da-zoho">O que a gente conferiu no site da Zoho</a></li>
+        <li><a href="#o-porem-que-o-video-nao-destaca">O porém que o vídeo não destaca</a></li>
+        <li><a href="#vale-a-pena-agora">Vale a pena agora?</a></li>
+        <li><a href="#o-que-voce-nao-precisa-comprar">O que você não precisa comprar</a></li>
+      </ol>
+    </nav>
+    <article class="article">
+      <p class="meta">Ferramentas · 10 de dezembro de 2026 · Por Breno Firmiano, apresentado por Abigail · 6 min de leitura</p>
+      <h1>5 e-mails profissionais de graça, com o seu domínio: o Zoho Mail gratuito funciona — mas tem um porém</h1>
+      <p class="lead">
+        Dá para ter um e-mail com o seu nome e o seu domínio — tipo
+        contato@seudominio.com.br — sem pagar mensalidade nenhuma. É o
+        que o Bruno Medeiros ensina no vídeo "EU criei 5 EMAILS
+        profissionais de graça", usando o plano gratuito do Zoho Mail e
+        o DNS da Cloudflare. A gente assistiu ao vídeo inteiro,
+        transcreveu tudo e conferiu o plano no site oficial da Zoho. O
+        veredito: é verdade, funciona. Mas tem um porém que o vídeo não
+        destaca — e ele decide se vale para você agora ou depois.
+      </p>
+      <h2 id="o-que-o-video-ensina">O que o vídeo ensina</h2>
+      <p>
+        O passo a passo do Bruno é curto. Primeiro, criar uma conta
+        gratuita no Zoho Mail, no plano chamado Mail Free. Depois, na
+        Cloudflare — a mesma que ele usa para colocar sites no ar sem
+        hospedagem — apontar o DNS do seu domínio para os servidores da
+        Zoho, com os registros MX, SPF e DKIM que a própria Zoho indica
+        na configuração. Pronto: o domínio passa a receber e-mail dentro
+        da caixa da Zoho, e dá para criar endereços como
+        contato@seudominio.com.br, do jeito que você quiser.
+      </p>
+      <p>
+        O plano gratuito permite até 5 usuários num único domínio, com
+        5 GB de caixa por usuário, webmail e aplicativo de celular,
+        calendário e tarefas. Nas palavras dele, no vídeo: "As limitações
+        para o plano free são extremamente generosas e você consegue ter
+        várias contas profissionais sem pagar nenhum centavo."
+      </p>
+      <p>
+        O contexto do vídeo é a briga dele com quem vende hospedagem. O
+        Bruno diz que migrou os próprios 167 sites para fora das
+        hospedagens e que tudo que elas vendem por baixo usa serviços
+        gratuitos — o e-mail é só um exemplo. Ele resume a tese assim:
+        "Você não precisa de uma hospedagem para ter um e-mail
+        profissional com o seu domínio, e eu vou te provar isso agora."
+        E avisa que vai continuar desmentindo quem disser o contrário:
+        "Todas as vezes que estes oportunistas aparecerem nos meus vídeos
+        falando que não dá para ter um site profissional com máximo de
+        otimização de forma 100% gratuita, eu vou desmentir."
+      </p>
+      <h2 id="o-que-a-gente-conferiu-no-site-da-zoho">O que a gente conferiu no site da Zoho</h2>
+      <p>
+        A página oficial de preços do Zoho Mail confirma o plano "Mail
+        Free / Forever Free": até 5 usuários, 1 domínio, 5 GB por
+        usuário, webmail e app, sem pedir cartão de crédito. Não é
+        período de teste, é gratuito de verdade. Os números batem com o
+        que o vídeo promete.
+      </p>
+      <p>
+        Dois detalhes do vídeo também se confirmam na prática. Primeiro:
+        o e-mail não depende de hospedagem mesmo — o que ele precisa é
+        de um domínio e de um DNS que você controle, e a Cloudflare
+        gratuita já resolve o DNS. Segundo: o sistema que as
+        hospedagens vendem como "e-mail profissional incluso" usa, por
+        baixo, exatamente esse tipo de serviço. A diferença é que na
+        hospedagem você paga a mensalidade, e aqui você configura
+        direto na fonte.
+      </p>
+      <h2 id="o-porem-que-o-video-nao-destaca">O porém que o vídeo não destaca</h2>
+      <p>
+        O plano é grátis, mas ele só serve para quem já tem um domínio.
+        Sem domínio próprio não há onde apontar o DNS, e o custo real
+        vira o domínio: um .com.br no Registro.br sai por R$ 40 por ano,
+        e um .com no Cloudflare Registrar sai por volta de US$ 11 por
+        ano. É barato, mas é um custo que o título "sem pagar nada" não
+        mostra.
+      </p>
+      <p>
+        O segundo porém é onde você lê o e-mail. O plano gratuito só
+        funciona dentro do webmail e do app da Zoho — sem IMAP, POP ou
+        ActiveSync. Ou seja: não dá para ler esses e-mails dentro do
+        aplicativo do Gmail nem no Outlook. Vira um aplicativo separado
+        no seu dia a dia, fora do fluxo que você já usa.
+      </p>
+      <p>
+        E tem mais dois limites para conhecer antes de decidir. A partir
+        do sexto usuário, todos entram no plano pago, então o "grátis"
+        vale para até 5 contas. E o plano gratuito existe só em alguns
+        data centers da Zoho — o cadastro brasileiro normalmente cai no
+        dos Estados Unidos, onde o plano existe, mas isso só se confirma
+        na hora do cadastro.
+      </p>
+      <h2 id="vale-a-pena-agora">Vale a pena agora?</h2>
+      <p>
+        Se você já tem um domínio, sim: são 30 a 60 minutos de
+        configuração única, R$ 0 por mês depois disso, e o e-mail
+        profissional fica pronto. Se você ainda não tem domínio, a
+        decisão que destrava tudo é comprar o domínio — e aí o Zoho
+        gratuito é a escolha certa para acompanhar, porque ele também
+        tira o site do endereço provisório e dá o endereço profissional
+        de verdade.
+      </p>
+      <p>
+        Para quem está começando do zero, como é o nosso caso aqui no
+        Firmiano's AI, a ordem certa é essa: primeiro o domínio, depois
+        o e-mail. Hoje o e-mail da empresa já funciona de graça no
+        Gmail, o site ainda tem pouco tráfego e nenhum cliente — trocar
+        de e-mail agora seria trocar de aplicativo sem ganhar nada em
+        troca. Quando o domínio chegar, o Zoho gratuito entra no lugar.
+      </p>
+      <p>
+        Uma ressalva importante: não use o Zoho gratuito para disparar
+        newsletter em massa. Ele tem limites de envio e risco de
+        bloqueio — a newsletter do site continua no backend próprio,
+        separada disso.
+      </p>
+      <h2 id="o-que-voce-nao-precisa-comprar">O que você não precisa comprar</h2>
+      <p>
+        Na descrição do vídeo, o Bruno oferece o sistema dele de site
+        com um clique e outros produtos pagos. Nada disso é necessário
+        para o e-mail funcionar. O caminho é só Zoho gratuito mais
+        Cloudflare gratuita mais o seu domínio — e o domínio é o único
+        custo. O funil dele é dele; a técnica é pública e verificável.
+      </p>
+      <p>
+        Resumo em uma frase: e-mail profissional com o seu domínio, de
+        graça para sempre, é real — mas o preço de entrada é o domínio,
+        e o preço da rotina é ler o e-mail num aplicativo separado.
+      </p>
+      <p class="note">
+        Como foi verificado: assistimos ao vídeo inteiro a partir da
+        transcrição completa do áudio, feita com o modelo aberto Cohere
+        Transcribe 2 Nano, e conferimos o plano gratuito na página
+        oficial de preços do Zoho Mail. As falas entre aspas são do
+        próprio vídeo. "167 sites" e "25 anos de mercado" são
+        afirmações do Bruno, não verificadas por nós. Vídeo:
+        Bruno Medeiros, "EU criei 5 EMAILS profissionais de graça – sem
+        pagar nada", youtube.com/watch?v=9bvlMO-B7iY.
+      </p>
+      <ArticleFooter url="https://firmianos-ai.pages.dev/artigos/cinco-emails-profissionais-gratis-zoho/" title="5 e-mails profissionais de graça, com o seu domínio: o Zoho Mail gratuito funciona — mas tem um porém"
+        related={[
+          { href: "/artigos/ferramentas-gratuitas-ia-para-estudar/", title: "Ferramentas gratuitas de IA para estudar (com rotina)", cat: "Ferramentas" },
+          { href: "/artigos/chatgpt-modo-voz-ao-vivo/", title: "ChatGPT no modo voz ao vivo: quando ajuda e quando atrapalha", cat: "Ferramentas" },
+        ]} />
+    </article>
+  </div>
+</BaseLayout>

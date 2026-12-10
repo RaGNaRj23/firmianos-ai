@@ -100,6 +100,16 @@ export const articles = [
     excerpt:
       'Testei de verdade: um app de controle de gastos, de graça, em 7 minutos. Funciona — com um limite honesto na hora de publicar.',
   },
+  {
+    slug: 'cinco-emails-profissionais-gratis-zoho',
+    title: '5 e-mails profissionais de graça, com o seu domínio: o Zoho Mail gratuito funciona — mas tem um porém',
+    description:
+      'Bruno Medeiros ensina a criar até 5 e-mails profissionais grátis com o seu domínio, usando o plano gratuito do Zoho Mail e o DNS da Cloudflare. Conferimos o vídeo inteiro e o plano no site oficial da Zoho: funciona, mas só vale para quem já tem domínio.',
+    date: '2026-12-10',
+    category: 'Ferramentas',
+    excerpt:
+      'E-mail profissional com o seu domínio, de graça para sempre, é real — mas o preço de entrada é o domínio, e o preço da rotina é ler o e-mail num aplicativo separado.',
+  },
 ];
 
 export const categories = [...new Set(articles.map((a) => a.category))];
