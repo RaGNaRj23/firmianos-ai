@@ -71,6 +71,13 @@ const items = [
     cat: 'Ferramentas',
     date: '2026-12-08',
   },
+  {
+    slug: 'cinco-emails-profissionais-gratis-zoho',
+    title: '5 e-mails profissionais de graça, com o seu domínio: o Zoho Mail gratuito funciona — mas tem um porém',
+    description: 'Bruno Medeiros ensina a criar até 5 e-mails profissionais grátis com o seu domínio, usando o plano gratuito do Zoho Mail e o DNS da Cloudflare. Conferimos o vídeo inteiro e o plano no site oficial da Zoho: funciona, mas só vale para quem já tem domínio.',
+    cat: 'Ferramentas',
+    date: '2026-12-10',
+  },
 ];
 
 const esc = (s) => s.replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;');
