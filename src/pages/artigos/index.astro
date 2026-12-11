@@ -36,7 +36,7 @@ import { articles } from '../../data/articles.js';
       </div>
       <ol class="ruled-list">
         {[...articles].sort((a, b) => b.date.localeCompare(a.date)).map((a) => (
-          <ArticleCard slug={a.slug} title={a.title} description={a.description} date={a.date} category={a.category} />
+          <ArticleCard slug={a.slug} title={a.title} description={a.description} date={a.date} category={a.category} updated={a.updated} minutes={a.minutes} />
         ))}
       </ol>
       <p class="contagem" aria-live="polite">Mostrando <span class="contagem-num"></span> textos</p>
