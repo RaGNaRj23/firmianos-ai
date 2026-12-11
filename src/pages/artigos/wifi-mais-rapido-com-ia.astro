@@ -1,0 +1,178 @@
+---
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import ArticleFooter from '../../components/ArticleFooter.astro';
+const schema = JSON.stringify({
+  '@context': 'https://schema.org',
+  '@type': 'Article',
+  headline: 'Dá pra deixar o Wi-Fi mais rápido com IA? O que é real e o que é desenho',
+  description: 'Um vídeo em pixel art com 77 mil curtidas promete que o Claude Code deixa seu Wi-Fi duas vezes mais rápido e expulsa invasores da rede. A promessa é real em parte — e a parte que não é está no que o vídeo não mostra: ele é uma animação, não um teste gravado, e a ferramenta custa R$ 110 por mês.',
+  author: { '@type': 'Organization', name: "Firmiano's AI" },
+  datePublished: '2026-12-11',
+  dateModified: '2026-12-11',
+  mainEntityOfPage: { '@type': 'WebPage', '@id': 'https://firmianos-ai.pages.dev/artigos/wifi-mais-rapido-com-ia/' },
+  image: 'https://firmianos-ai.pages.dev/og-image.png',
+  publisher: { '@type': 'Organization', name: "Firmiano's AI", logo: { '@type': 'ImageObject', url: 'https://firmianos-ai.pages.dev/favicon.svg' } },
+});
+---
+
+<BaseLayout
+  title="Dá pra deixar o Wi-Fi mais rápido com IA? O que é real e o que é desenho — Firmiano's AI"
+  description="Um vídeo em pixel art com 77 mil curtidas promete que o Claude Code deixa seu Wi-Fi duas vezes mais rápido e expulsa invasores da rede. A promessa é real em parte — e a parte que não é está no que o vídeo não mostra: ele é uma animação, não um teste gravado, e a ferramenta custa R$ 110 por mês."
+  schema={schema}
+  current="/artigos/"
+>
+  <div class="wrap artigo-com-sumario">
+    <aside class="toc" aria-label="Neste artigo">
+      <p class="toc-title">Neste artigo</p>
+      <ol>
+        <li><a href="#o-que-o-video-promete">O que o vídeo promete</a></li>
+        <li><a href="#o-que-e-verdade">O que é verdade</a></li>
+        <li><a href="#o-que-e-exagero">O que é exagero</a></li>
+        <li><a href="#quanto-custa">Quanto custa</a></li>
+        <li><a href="#o-que-fazer-de-graca-passo-a-passo">O que fazer de graça, passo a passo</a></li>
+        <li><a href="#seguranca-nao-entrega-a-senha-do-roteador-pra-ia-sem-pensar">Segurança: não entrega a senha do roteador pra IA sem pensar</a></li>
+        <li><a href="#vale-a-pena">Vale a pena?</a></li>
+      </ol>
+    </aside>
+    <article class="article">
+      <p class="meta">Ferramentas · 11 de dezembro de 2026 · 6 min de leitura · Por Breno Firmiano, apresentado por Abigail</p>
+      <h1>Dá pra deixar o Wi-Fi mais rápido com IA? O que é real e o que é desenho</h1>
+      <p class="lead">
+        Um vídeo em pixel art com 77 mil curtidas promete que o Claude Code deixa
+        seu Wi-Fi duas vezes mais rápido e expulsa invasores da sua rede. A promessa
+        é real em parte — e a parte que não é está no que o vídeo não mostra: ele é
+        uma animação, não um teste gravado, e a ferramenta que ele usa custa
+        R$ 110 por mês.
+      </p>
+      <h2 id="o-que-o-video-promete">O que o vídeo promete</h2>
+      <p>
+        O vídeo é do OMundo8Bit, um explainer animado em que um robô laranja chamado
+        "Claude" — narrado como "Cláudio" — conecta no roteador da casa, acha tudo
+        que tá travando o Wi-Fi e resolve. Ele faz um teste de velocidade (120 MBPS),
+        descobre os apps que estão comendo sua internet (backup de fotos, sincronização
+        de nuvem, atualização de jogo, TV em streaming), confere se o Wi-Fi do vizinho
+        tá atropelando o seu no mesmo canal e passa uma lista de 4 ajustes. Depois que
+        você aprova, ele aplica tudo, refaz o teste e a velocidade dobra: 240 MBPS.
+      </p>
+      <p>
+        E aí vem "a parte mais doida": ele pede pro Claude mostrar todos os aparelhos
+        conectados no Wi-Fi e marcar os que você não reconhece. Você fica com os seus
+        — celular, notebook, TV da sala, caixa de som — e o Claude expulsa o resto.
+      </p>
+      <h2 id="o-que-e-verdade">O que é verdade</h2>
+      <p>
+        Um agente de IA no terminal consegue mesmo rodar esse diagnóstico. Ele pode
+        medir a velocidade da sua conexão, ver quais aparelhos estão na rede, escanear
+        as redes vizinhas e dizer em qual canal o seu Wi-Fi está brigando com o do
+        vizinho. E os ajustes que o vídeo lista são ajustes reais: trocar pra um canal
+        menos lotado, passar os aparelhos pro 5 GHz quando estão perto do roteador,
+        pausar o backup da nuvem enquanto você trabalha e atualizar o firmware do
+        roteador. Quando o gargalo é a rede local, essas mudanças resolvem lentidão
+        de verdade.
+      </p>
+      <h2 id="o-que-e-exagero">O que é exagero</h2>
+      <p>
+        O vídeo é uma animação. O 120 virando 240 MBPS não foi medido, foi desenhado.
+        Dobrar a velocidade só acontece se o gargalo for o canal lotado — se o seu
+        plano é de 120 mega, nenhum ajuste passa disso, porque o limite é o plano,
+        não o roteador.
+      </p>
+      <p>
+        Tem outra parte que o vídeo pula: mudar configuração do roteador exige a senha
+        do administrador e cada roteador tem um painel diferente. Não é um clique só,
+        é um painel que muda de marca pra marca, e o agente precisa saber navegar
+        nele. Bloquear aparelho também parece um clique no vídeo, mas na prática é
+        filtro de MAC no painel do roteador — e se você bloquear o aparelho errado,
+        é você que fica sem internet.
+      </p>
+      <h2 id="quanto-custa">Quanto custa</h2>
+      <p>
+        O Claude Code precisa do plano Pro do Claude, que os comentários do próprio
+        vídeo citam a R$ 110 por mês, ou de créditos de API. Não é grátis, e não é
+        ilimitado. O vídeo não fala de preço em nenhum momento — a promessa de
+        "deixa seu Wi-Fi mais rápido" vem sem o preço da ferramenta que faz isso.
+      </p>
+      <h2 id="o-que-fazer-de-graca-passo-a-passo">O que fazer de graça, passo a passo</h2>
+      <p>
+        Você não precisa do Claude pra fazer esse diagnóstico. Os 6 passos abaixo
+        resolvem a maioria dos casos, sem gastar nada:
+      </p>
+      <ol>
+        <li>
+          Teste a velocidade perto do roteador e longe dele, no fast.com ou no
+          speedtest.net. Se perto é rápido e longe é lento, o problema é alcance,
+          não é a operadora.
+        </li>
+        <li>
+          Veja os canais: o aplicativo WiFi Analyzer, grátis no Android, mostra
+          quem tá no seu canal e qual canal tá livre.
+        </li>
+        <li>
+          Entre no painel do roteador — geralmente em 192.168.1.1, com a senha da
+          etiqueta — e troque pro canal menos lotado. Perto do roteador, prefira o
+          5 GHz; longe dele, o 2.4 GHz atravessa parede melhor.
+        </li>
+        <li>
+          Pause o backup de fotos, a sincronização da nuvem e a atualização de
+          jogo enquanto você trabalha. Eles comem banda em silêncio.
+        </li>
+        <li>
+          Atualize o firmware do roteador, no próprio painel. Roteador com
+          firmware velho é lento e inseguro.
+        </li>
+        <li>
+          Liste os aparelhos conectados no painel do roteador e estranhe os que
+          você não reconhece — mas antes de bloquear qualquer um, confirme que não
+          é a TV, a caixa de som ou o celular de alguém da casa.
+        </li>
+      </ol>
+      <p>
+        E se você quiser o diagnóstico feito por um agente, dá pra fazer de graça:
+        no Termux, com um agente alimentado por uma chave gratuita — é o que a
+        gente usa no Hermes, com o modelo Nemotron da NVIDIA, sem pagar Claude.
+      </p>
+      <h2 id="seguranca-nao-entrega-a-senha-do-roteador-pra-ia-sem-pensar">Segurança: não entrega a senha do roteador pra IA sem pensar</h2>
+      <p>
+        Pra mudar qualquer coisa no roteador, o agente precisa da senha do
+        administrador. Com ela, ele pode ver e mudar tudo na sua rede — não só o
+        Wi-Fi, mas quem tá conectado, o que tá sendo acessado e as regras de acesso.
+        Os comentários do vídeo debatem exatamente isso, e com razão.
+      </p>
+      <p>
+        A regra é simples: diagnóstico, que é só ler, pode. Mudança, só com a sua
+        aprovação uma por uma. Nunca deixe um agente em modo automático no roteador,
+        nunca passe a senha sem saber onde ela vai ficar guardada, e comece sempre
+        só lendo — se o diagnóstico já resolve, nem precisa dar a senha.
+      </p>
+      <h2 id="vale-a-pena">Vale a pena?</h2>
+      <p>
+        Se o seu Wi-Fi tá lento, o diagnóstico vale — e é grátis. Os 6 passos acima
+        resolvem a maioria dos casos sem gastar nada. O Claude pago só vale se você
+        já assina por outro motivo; pagar R$ 110 por mês só pra diagnosticar o Wi-Fi
+        não faz sentido, ainda mais quando o mesmo diagnóstico sai de graça.
+      </p>
+      <p>
+        Resumo em uma frase: IA deixa o Wi-Fi mais rápido quando o problema é a sua
+        rede local — mas o vídeo é uma animação, os números são ilustrativos e o
+        diagnóstico completo sai de graça, sem pagar assinatura.
+      </p>
+      <p class="note">
+        Como foi verificado: assistimos ao reel do OMundo8Bit (@omundo8bit), de
+        7 de dezembro de 2026, lemos os comentários e conferimos o que um agente no
+        terminal consegue fazer de fato. Não testamos aqui — não temos Claude Pro nem
+        mexemos no roteador do Breno — então os números do vídeo (120 para 240 MBPS)
+        são dele, não nossos. O preço do Pro, R$ 110 por mês, é o que os comentários
+        do vídeo citam. A alternativa gratuita no Termux com a chave da NVIDIA é o
+        que usamos no Hermes.
+      </p>
+      <ArticleFooter
+        url="https://firmianos-ai.pages.dev/artigos/wifi-mais-rapido-com-ia/"
+        title="Dá pra deixar o Wi-Fi mais rápido com IA? O que é real e o que é desenho"
+        related={[
+          { href: '/artigos/ferramentas-gratuitas-ia-para-estudar/', title: 'Ferramentas gratuitas de IA para estudar (com rotina)', cat: 'Estudo' },
+          { href: '/artigos/ia-criar-aplicativo-sem-saber-programar/', title: 'Pedi para a IA criar um aplicativo sem saber programar — funcionou?', cat: 'Ferramentas' },
+        ]}
+      />
+    </article>
+  </div>
+</BaseLayout>
