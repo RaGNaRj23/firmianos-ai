@@ -1,0 +1,185 @@
+---
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import ArticleFooter from '../../components/ArticleFooter.astro';
+const schema = JSON.stringify({
+  '@context': 'https://schema.org',
+  '@type': 'Article',
+  headline: 'Livro de colorir com IA na Amazon: dá dinheiro mesmo?',
+  description: 'Um vídeo com 29 mil curtidas promete mais de US$ 125 mil vendendo livros de colorir feitos com IA na Amazon. A promessa tem uma parte real — o KDP existe, é de graça e a IA faz o livro — e uma parte que não fecha na conta: o número de vendas do vídeo não é de vendas, e o autor não fica com o preço cheio.',
+  author: { '@type': 'Organization', name: "Firmiano's AI" },
+  datePublished: '2026-12-11',
+  dateModified: '2026-12-11',
+  mainEntityOfPage: { '@type': 'WebPage', '@id': 'https://firmianos-ai.pages.dev/artigos/livro-de-colorir-ia-amazon/' },
+  image: 'https://firmianos-ai.pages.dev/og-image.png',
+  publisher: { '@type': 'Organization', name: "Firmiano's AI", logo: { '@type': 'ImageObject', url: 'https://firmianos-ai.pages.dev/favicon.svg' } },
+});
+---
+
+<BaseLayout
+  title="Livro de colorir com IA na Amazon: dá dinheiro mesmo? — Firmiano's AI"
+  description="Um vídeo com 29 mil curtidas promete mais de US$ 125 mil vendendo livros de colorir feitos com IA na Amazon. A promessa tem uma parte real — o KDP existe, é de graça e a IA faz o livro — e uma parte que não fecha na conta: o número de vendas do vídeo não é de vendas, e o autor não fica com o preço cheio."
+  schema={schema}
+  current="/artigos/"
+>
+  <div class="wrap artigo-com-sumario">
+    <aside class="toc" aria-label="Neste artigo">
+      <p class="toc-title">Neste artigo</p>
+      <ol>
+        <li><a href="#o-que-o-video-promete">O que o vídeo promete</a></li>
+        <li><a href="#o-que-e-verdade">O que é verdade</a></li>
+        <li><a href="#a-conta-que-o-video-nao-faz">A conta que o vídeo não faz</a></li>
+        <li><a href="#rota-1-paga-e-guiada-capafy-color-koala">Rota 1: paga e guiada — Capafy Color Koala</a></li>
+        <li><a href="#rota-2-gratis-bookarc-e-kdp-builder">Rota 2: grátis — BookArc e KDP Builder</a></li>
+        <li><a href="#as-regras-do-kdp-para-publicar">As regras do KDP para publicar</a></li>
+        <li><a href="#e-vende-mesmo-a-realidade">E vende mesmo? A realidade</a></li>
+        <li><a href="#vale-a-pena">Vale a pena?</a></li>
+      </ol>
+    </aside>
+    <article class="article">
+      <p class="meta">Ferramentas · 11 de dezembro de 2026 · 8 min de leitura · Por Breno Firmiano, apresentado por Abigail</p>
+      <h1>Livro de colorir com IA na Amazon: dá dinheiro mesmo?</h1>
+      <p class="lead">
+        Um vídeo com 29 mil curtidas promete que dá pra ganhar mais de US$ 125 mil
+        vendendo livros de colorir feitos com IA na Amazon. A promessa tem uma parte
+        real — o KDP existe, é de graça pra publicar e a IA faz o livro — e uma
+        parte que não fecha na conta: o número de vendas do vídeo não é de vendas,
+        e o autor não fica com o preço cheio do livro.
+      </p>
+      <h2 id="o-que-o-video-promete">O que o vídeo promete</h2>
+      <p>
+        O vídeo é do Caio, do Descomplicando a IA, um ranking de rendas extras de
+        2026: OnlyFans no tier F, day trade no D, dropshipping no Shopify no C e
+        livro de colorir na Amazon no S, o melhor. A demonstração é simples: o
+        ChatGPT escreve um conto infantil, o agente Color Koala da Capafy cria as
+        ilustrações, e o KDP, a plataforma de publicação da Amazon, imprime e envia
+        o livro para o mundo todo, com até 60% de royalty por venda. O exemplo é um
+        livro a US$ 9,99 com 12.612 avaliações — "mais de US$ 125 mil". E a promessa
+        final: "é só fazer um livro por dia e em um mês você tem 30 livros vendendo
+        na Amazon". Quem quiser o guia completo comenta "LIVRO".
+      </p>
+      <h2 id="o-que-e-verdade">O que é verdade</h2>
+      <p>
+        O KDP existe e publicar é de graça: a Amazon imprime e envia só quando
+        alguém compra, sem custo inicial e sem estoque. O royalty de impresso é 60%
+        do preço de capa, a partir de US$ 9,99, menos o custo de impressão — e a IA
+        consegue mesmo gerar a história e as ilustrações. O fluxo do vídeo existe de
+        verdade. Até o dado do day trade vai na direção certa: estudos mostram que
+        cerca de 97% dos day traders que persistem perdem dinheiro, então "só 1%
+        ganha" é a ordem certa.
+      </p>
+      <h2 id="a-conta-que-o-video-nao-faz">A conta que o vídeo não faz</h2>
+      <p>
+        O erro está no exemplo. Os 12.612 são avaliações, não cópias vendidas — e
+        avaliações são só uma fração de quem compra. O vídeo multiplica o preço
+        pelas avaliações como se fossem vendas, e trata o preço cheio como se fosse
+        o lucro do autor. Não é.
+      </p>
+      <p>
+        A conta certa, num livro de colorir de umas 100 páginas a US$ 9,99: 60% de
+        9,99 dá US$ 5,99, menos uns US$ 3,55 de impressão, e sobram US$ 2,44 por
+        cópia. Mesmo se os 12.612 fossem cópias, daria uns US$ 30 mil, não 125 mil.
+        E tem mais: desde junho de 2025, livro abaixo de US$ 9,99 paga só 50% de
+        royalty — precificar barato mata a margem.
+      </p>
+      <h2 id="rota-1-paga-e-guiada-capafy-color-koala">Rota 1: paga e guiada — Capafy Color Koala</h2>
+      <p>
+        Essa é a rota do vídeo. O Color Koala é um agente na Capafy que cria o livro
+        a partir de uma história: o uso estimado é de 2 a 5 trocas de conversa por
+        livro. O agente custa cerca de US$ 12,50 por mês, e existe também um kit
+        local de US$ 12, pagamento único, que roda no seu próprio agente, como o
+        Claude Code, gerando as imagens com o Pollinations.ai — no plano grátis,
+        cerca de 1 imagem a cada 45 segundos.
+      </p>
+      <p>
+        Os passos são: 1) peça ao ChatGPT um conto infantil; 2) cole a história
+        inteira no Color Koala; 3) revise as páginas geradas; 4) baixe o PDF e suba
+        no KDP. Atenção a duas coisas: o kit local precisa de uma assinatura de
+        agente por fora, então o custo total não é só o kit; e o vídeo é um funil
+        da Capafy — hashtag #capafy na legenda e "comenta LIVRO" para capturar o
+        contato de quem quer o guia.
+      </p>
+      <h2 id="rota-2-gratis-bookarc-e-kdp-builder">Rota 2: grátis — BookArc e KDP Builder</h2>
+      <p>
+        Dá pra fazer o mesmo livro sem pagar nada, com ferramentas que dão créditos
+        grátis. O BookArc dá 15 créditos grátis, sem cartão: dá para um livro de 5
+        desenhos com capa, com as páginas em 300 dpi, prontas para o KDP, e ele não
+        fica com os seus direitos nem com parte do lucro. O KDP Builder dá 75
+        créditos grátis, sem cartão, e gera o interior, a capa e o pacote de
+        metadados com palavras-chave e descrição.
+      </p>
+      <p>
+        Os passos são: 1) descreva o tema e o público; 2) revise a lista de páginas
+        antes de gerar; 3) gere as páginas e a capa; 4) baixe o PDF e suba no KDP.
+        E um detalhe que vale ouro: o plano grátis do ColoringBook.ai é só para uso
+        pessoal — para vender, precisa do plano pago, a partir de US$ 27,99 por mês.
+        Grátis nem sempre quer dizer liberado para vender.
+      </p>
+      <h2 id="as-regras-do-kdp-para-publicar">As regras do KDP para publicar</h2>
+      <p>
+        Publicar no KDP é subir dois arquivos: o PDF do interior, com uma página
+        por folha, e o PDF da capa, com verso, lombada e frente numa imagem só. O
+        tamanho mais comum é 8,5 por 11 polegadas, com no mínimo 24 páginas, em
+        número par, imagens com 300 DPI ou mais e linhas com 0,75 ponto ou mais. Sem
+        sangria é o usual, e as folhas são de um lado só, com o verso em branco,
+        para a tinta não vazar.
+      </p>
+      <p>
+        Livro de colorir não é "low-content" para o KDP: precisa de ISBN, que a
+        própria Amazon dá de graça, e você tem que declarar o conteúdo gerado por
+        IA. A revisão do KDP leva de 24 a 72 horas. E antes de divulgar, peça uma
+        prova impressa, que custa de US$ 5 a US$ 10 — defeito de impressão que não
+        aparece na tela vira avaliação ruim e devolução.
+      </p>
+      <h2 id="e-vende-mesmo-a-realidade">E vende mesmo? A realidade</h2>
+      <p>
+        Vende, mas não do jeito do vídeo. Nicho genérico morreu: "mandalas para
+        adultos" não vende mais. O que vende é hiper-específico — "animais da fazenda
+        para crianças de 2 a 4 anos com linhas grossas", "desenhos grandes e simples
+        para idosos com artrite". Um exemplo real: um livro para idosos com artrite
+        vendendo de 8 a 12 cópias por semana, a US$ 8,99, por seis meses seguidos.
+      </p>
+      <p>
+        O dinheiro dos independentes está nas páginas 2 e 3 da busca da Amazon — a
+        página 1 é das editoras grandes — onde um livro só rende de US$ 500 a
+        US$ 2.000 por mês. Sem anúncio, a maioria vende menos de 10 cópias por mês.
+        A escala realista é de uns US$ 150 com 50 vendas por mês, e uns US$ 1.500 com
+        uma série de 10 livros. E as palavras-chave são frases que o comprador
+        digita — "livro de colorir fácil para crianças de 4 a 8 anos" — de 7 a 15
+        por livro, no título, no subtítulo, nas palavras-chave e na descrição.
+        Dezembro é o pico de vendas do ano.
+      </p>
+      <h2 id="vale-a-pena">Vale a pena?</h2>
+      <p>
+        Se você quer um produto de custo zero e tem paciência para nicho e
+        divulgação, vale tentar — mas não é renda rápida. O dinheiro não está em
+        fazer 30 livros em um mês, e sim em fazer um livro certo, no nicho certo,
+        com as palavras certas. Comece pela rota grátis, publique um livro, veja o
+        que acontece, e só pague ferramenta quando souber que o modelo funciona
+        para você.
+      </p>
+      <p>
+        Resumo em uma frase: livro de colorir com IA na Amazon é um negócio real e
+        de custo zero — mas o vídeo erra a conta, o lucro por cópia é de uns
+        US$ 2,44, e o que decide se vende é o nicho, não a quantidade de livros.
+      </p>
+      <p class="note">
+        Como foi verificado: assistimos ao reel do Caio (@caioexploraia), de 2 de
+        dezembro de 2026, conferimos as tabelas de royalty e impressão do KDP e as
+        páginas oficiais da Capafy, do BookArc, do KDP Builder e do ColoringBook.ai
+        em 11 de dezembro de 2026. Não publicamos um livro nem testamos as
+        ferramentas até o fim aqui — as duas rotas foram verificadas nas páginas
+        oficiais, não por teste nosso. Os números de vendas são de relatos de
+        vendedores e dados de mercado, não uma garantia. Preços e créditos grátis
+        podem mudar; confira na página oficial antes de pagar qualquer coisa.
+      </p>
+      <ArticleFooter
+        url="https://firmianos-ai.pages.dev/artigos/livro-de-colorir-ia-amazon/"
+        title="Livro de colorir com IA na Amazon: dá dinheiro mesmo?"
+        related={[
+          { href: '/artigos/ferramentas-gratuitas-ia-para-estudar/', title: 'Ferramentas gratuitas de IA para estudar (com rotina)', cat: 'Estudo' },
+          { href: '/artigos/ia-criar-aplicativo-sem-saber-programar/', title: 'Pedi para a IA criar um aplicativo sem saber programar — funcionou?', cat: 'Ferramentas' },
+        ]}
+      />
+    </article>
+  </div>
+</BaseLayout>

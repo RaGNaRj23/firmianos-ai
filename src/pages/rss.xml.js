@@ -92,6 +92,13 @@ const items = [
     cat: 'Ferramentas',
     date: '2026-12-11',
   },
+  {
+    slug: 'livro-de-colorir-ia-amazon',
+    title: 'Livro de colorir com IA na Amazon: dá dinheiro mesmo?',
+    description: 'Um vídeo com 29 mil curtidas promete mais de US$ 125 mil vendendo livros de colorir feitos com IA na Amazon. A promessa tem uma parte real — o KDP existe, é de graça e a IA faz o livro — e uma parte que não fecha na conta: o número de vendas do vídeo não é de vendas, e o autor não fica com o preço cheio.',
+    cat: 'Ferramentas',
+    date: '2026-12-11',
+  },
 ];
 
 const esc = (s) => s.replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;');
