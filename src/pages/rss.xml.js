@@ -99,6 +99,13 @@ const items = [
     cat: 'Ferramentas',
     date: '2026-12-11',
   },
+  {
+    slug: 'tirar-propaganda-smart-tv-ia',
+    title: 'Tirar propaganda da smart TV com IA: funciona mesmo?',
+    description: 'Um vídeo viral promete tirar todas as propagandas da smart TV com um prompt no Claude Code, usando um projeto grátis de 52 mil estrelas. O projeto existe e funciona — mas não tira o anúncio do YouTube, não funciona em Samsung e LG, e o agente que roda o projeto é pago.',
+    cat: 'Ferramentas',
+    date: '2026-12-11',
+  },
 ];
 
 const esc = (s) => s.replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;');
