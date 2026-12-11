@@ -5,19 +5,31 @@ interface Props {
   description: string;
   date: string;
   category: string;
+  updated?: string;
+  minutes?: number;
+  destaque?: boolean;
 }
-const { slug, title, description, date, category } = Astro.props;
-const formatted = new Date(date + 'T12:00:00').toLocaleDateString('pt-BR', {
-  day: '2-digit', month: 'long', year: 'numeric',
-});
+const { slug, title, description, date, category, updated, minutes, destaque } = Astro.props;
+const fmt = (d: string) =>
+  new Date(d + 'T12:00:00').toLocaleDateString('pt-BR', {
+    day: '2-digit', month: 'long', year: 'numeric',
+  });
+const formatted = fmt(date);
+const showUpdated = updated && updated !== date;
+const letter = category.charAt(0);
+const catClass = 'cat-' + category.toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g, '');
 ---
 
-<li class="ruled-item card-material" data-categoria={category}>
-  <span class="card-thumb" aria-hidden="true">
-    <img src="/logo-mark.svg" alt="" width="44" height="44" loading="lazy" />
+<li class:list={['ruled-item', 'card-material', { 'card-destaque': destaque }]} data-categoria={category}>
+  <span class:list={['card-thumb', catClass]} aria-hidden="true">
+    <span class="card-thumb-letter">{letter}</span>
   </span>
   <div class="card-corpo">
-    <p class="meta"><span class="selo">{category}</span> — {formatted}</p>
+    <p class="meta">
+      <span class="selo">{category}</span> — {formatted}
+      {minutes && <> · {minutes} min de leitura</>}
+      {showUpdated && <> · atualizado em {fmt(updated)}</>}
+    </p>
     <h3><a href={`/artigos/${slug}/`}>{title} <span class="seta" aria-hidden="true">→</span></a></h3>
     <p class="card-desc">{description}</p>
   </div>

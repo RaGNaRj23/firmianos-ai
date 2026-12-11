@@ -569,3 +569,27 @@ section { padding: var(--space-7) 0; }
 .faq summary { display: flex; align-items: center; justify-content: space-between; gap: var(--space-3); }
 .faq summary::after { content: "+"; font-family: var(--font-sans); font-size: 28px; font-weight: 400; line-height: 1; color: var(--color-accent); flex: 0 0 auto; transition: transform 200ms var(--ease); }
 .faq details[open] summary::after { transform: rotate(45deg); }
+
+/* --- Miniatura por categoria, destaque e ver-todos (dez/2026) ---
+   Letra serifada da categoria em cor sólida; sem gradiente, sem glow. */
+.card-thumb-letter {
+  font-family: var(--font-serif);
+  font-size: 34px;
+  font-weight: 700;
+  line-height: 1;
+}
+.cat-trabalho .card-thumb-letter { color: #a04a25; }
+.cat-emprego .card-thumb-letter { color: #8a5a2b; }
+.cat-estudo .card-thumb-letter { color: #5f6f52; }
+.cat-ferramentas .card-thumb-letter { color: #1c1a16; }
+.cat-noticias .card-thumb-letter { color: #9c3848; }
+.cat-saude .card-thumb-letter { color: #3e6b5e; }
+.card-destaque h3 { font-size: var(--text-3xl); }
+.card-destaque .card-thumb { flex-basis: 96px; width: 96px; height: 96px; }
+.card-destaque .card-thumb-letter { font-size: 48px; }
+.ver-todos { margin-top: var(--space-4); font-weight: 600; }
+@media (max-width: 640px) {
+  .card-destaque h3 { font-size: var(--text-2xl); }
+  .card-destaque .card-thumb { flex-basis: 72px; width: 72px; height: 72px; }
+  .card-destaque .card-thumb-letter { font-size: 38px; }
+}
