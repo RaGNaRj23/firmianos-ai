@@ -140,6 +140,16 @@ export const articles = [
     excerpt:
       'Livro de colorir com IA na Amazon é um negócio real e de custo zero — mas o vídeo erra a conta, o lucro por cópia é de uns US$ 2,44, e o que decide se vende é o nicho, não a quantidade de livros.',
   },
+  {
+    slug: 'tirar-propaganda-smart-tv-ia',
+    title: 'Tirar propaganda da smart TV com IA: funciona mesmo?',
+    description:
+      'Um vídeo viral promete tirar todas as propagandas da smart TV com um prompt no Claude Code, usando um projeto grátis de 52 mil estrelas. O projeto existe e funciona — mas não tira o anúncio do YouTube, não funciona em Samsung e LG, e o agente que roda o projeto é pago.',
+    date: '2026-12-11',
+    category: 'Ferramentas',
+    excerpt:
+      'Um projeto grátis de 52 mil estrelas tira os anúncios da tela inicial da smart TV com um prompt — mas não tira o anúncio do YouTube, não funciona em Samsung e LG, e o agente que roda o projeto é pago.',
+  },
 ];
 
 export const categories = [...new Set(articles.map((a) => a.category))];

@@ -1,0 +1,192 @@
+---
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import ArticleFooter from '../../components/ArticleFooter.astro';
+const schema = JSON.stringify({
+  '@context': 'https://schema.org',
+  '@type': 'Article',
+  headline: 'Tirar propaganda da smart TV com IA: funciona mesmo?',
+  description: 'Um vídeo viral promete tirar todas as propagandas da smart TV com um prompt no Claude Code, usando um projeto grátis de 52 mil estrelas. O projeto existe e funciona — mas não tira o anúncio do YouTube, não funciona em Samsung e LG, e o agente que roda o projeto é pago.',
+  author: { '@type': 'Organization', name: "Firmiano's AI" },
+  datePublished: '2026-12-11',
+  dateModified: '2026-12-11',
+  mainEntityOfPage: { '@type': 'WebPage', '@id': 'https://firmianos-ai.pages.dev/artigos/tirar-propaganda-smart-tv-ia/' },
+  image: 'https://firmianos-ai.pages.dev/og-image.png',
+  publisher: { '@type': 'Organization', name: "Firmiano's AI", logo: { '@type': 'ImageObject', url: 'https://firmianos-ai.pages.dev/favicon.svg' } },
+});
+---
+
+<BaseLayout
+  title="Tirar propaganda da smart TV com IA: funciona mesmo? — Firmiano's AI"
+  description="Um vídeo viral promete tirar todas as propagandas da smart TV com um prompt no Claude Code, usando um projeto grátis de 52 mil estrelas. O projeto existe e funciona — mas não tira o anúncio do YouTube, não funciona em Samsung e LG, e o agente que roda o projeto é pago."
+  schema={schema}
+  current="/artigos/"
+>
+  <div class="wrap artigo-com-sumario">
+    <aside class="toc" aria-label="Neste artigo">
+      <p class="toc-title">Neste artigo</p>
+      <ol>
+        <li><a href="#o-que-o-video-promete">O que o vídeo promete</a></li>
+        <li><a href="#o-que-e-verdade">O que é verdade</a></li>
+        <li><a href="#o-que-o-video-nao-conta">O que o vídeo não conta</a></li>
+        <li><a href="#rota-1-com-agente-cleanyourtv">Rota 1: com agente — CleanYourTV</a></li>
+        <li><a href="#rota-2-sem-agente-tvslim">Rota 2: sem agente — TVSlim</a></li>
+        <li><a href="#quais-tvs-funcionam">Quais TVs funcionam</a></li>
+        <li><a href="#os-riscos">Os riscos</a></li>
+        <li><a href="#vale-a-pena">Vale a pena?</a></li>
+      </ol>
+    </aside>
+    <article class="article">
+      <p class="meta">Ferramentas · 11 de dezembro de 2026 · 8 min de leitura · Por Breno Firmiano, apresentado por Abigail</p>
+      <h1>Tirar propaganda da smart TV com IA: funciona mesmo?</h1>
+      <p class="lead">
+        Um vídeo viral promete tirar todas as propagandas da smart TV com um prompt
+        no Claude Code, usando um projeto grátis de 52 mil estrelas. O projeto existe
+        e funciona — mas não tira o anúncio do YouTube, não funciona em Samsung e
+        LG, e o agente que roda o projeto é pago.
+      </p>
+      <h2 id="o-que-o-video-promete">O que o vídeo promete</h2>
+      <p>
+        O vídeo é do Ghost Lab, de 30 de outubro de 2026: "tão hackeando a própria TV
+        com o Claude Code pra tirar todas as propagandas e os apps inúteis". A
+        história é que um cara passou o modelo da TV dele para o Claude Code, que
+        achou a TV no Wi-Fi, removeu 25 apps inúteis, os anúncios patrocinados e os
+        rastreadores, e montou uma tela inicial nova do zero. Isso virou um projeto
+        grátis no GitHub com mais de 43 mil estrelas, que já funciona com mais de
+        300 modelos de TV com Android e Google TV, e dá para restaurar tudo depois.
+        Quem quiser o link comenta "TV".
+      </p>
+      <h2 id="o-que-e-verdade">O que é verdade</h2>
+      <p>
+        O projeto é real e se chama CleanYourTV, do Gathin, criado em 17 de outubro
+        de 2026, com licença MIT. O post original no X teve 8,7 milhões de
+        visualizações, e TechCrunch, The Verge e mais de 400 veículos cobriram a
+        história. Em 20 dias o repositório passou de 52 mil estrelas — os 43 mil do
+        vídeo batem com o fim de outubro. A técnica também é antiga e conhecida: a
+        TV Android tem a mesma ponte de depuração (ADB) do celular, então dá para
+        desligar os apps do fabricante por Wi-Fi, sem root e sem cabo. O projeto é
+        um prompt mais alguns scripts: o agente faz backup de tudo, desativa o
+        bloat com o comando `pm disable-user` — nada é desinstalado — e instala um
+        launcher limpo estilo Apple TV, de uns 572 KB, sem permissão de rede. E a
+        restauração existe mesmo: um script desfaz cada mudança.
+      </p>
+      <h2 id="o-que-o-video-nao-conta">O que o vídeo não conta</h2>
+      <p>
+        Primeiro, "todas as propagandas" não é bem assim. O projeto tira os anúncios
+        da tela inicial, as fileiras patrocinadas e a telemetria — mas não tira o
+        anúncio de dentro dos aplicativos. O anúncio do YouTube continua lá. Segundo,
+        "é só colar um prompt" esconde os pré-requisitos: um computador no mesmo
+        Wi-Fi da TV, acesso ao Claude Code e ativar o modo desenvolvedor com a
+        depuração USB na TV. O projeto é grátis, mas o Claude Code não é: ele vem
+        dentro dos planos pagos do Claude — Pro por US$ 20 por mês, uns R$ 114 na
+        cotação de hoje, Max por US$ 100 e Ultra por US$ 200. O plano grátis do
+        Claude não inclui o Claude Code. O projeto também aceita outros agentes,
+        como Codex, Gemini CLI e DeepSeek Harness, mas todos precisam de um
+        computador — não dá para fazer só com o celular. Terceiro, a tela inicial
+        limpa não é mágica: o launcher novo é simples de propósito, e quem gosta
+        das recomendações da tela inicial vai sentir falta delas.
+      </p>
+      <h2 id="rota-1-com-agente-cleanyourtv">Rota 1: com agente — CleanYourTV</h2>
+      <p>
+        Essa é a rota do vídeo: você entrega o trabalho para um agente de código,
+        que descobre o bloat da sua TV e pergunta antes de mexer no que você usa.
+      </p>
+      <p>
+        Os passos são: 1) na TV, abra Configurações, vá em Sobre e aperte OK no
+        número da versão 7 vezes para ativar o modo desenvolvedor; depois, em Opções
+        do desenvolvedor, ligue a depuração USB e a depuração de rede, se aparecer;
+        2) no computador, na mesma rede Wi-Fi da TV, clone o repositório
+        github.com/Gathin23/cleanyourtv e abra o Claude Code dentro dele; 3) cole o
+        prompt do arquivo PROMPT.md com o modelo da sua TV e responda às perguntas
+        do agente — ele faz o backup, desativa o bloat em lotes pequenos e
+        verificados, instala o launcher e confere cada passo com capturas de tela
+        da TV. Com o repositório como contexto, leva uns 15 minutos. Guarde o
+        script de restore que o agente gera: é ele que desfaz tudo se você não
+        gostar. Atenção: o agente vai pedir para você apertar OK na TV quando ela
+        perguntar se permite a depuração — sem isso, nada acontece.
+      </p>
+      <h2 id="rota-2-sem-agente-tvslim">Rota 2: sem agente — TVSlim</h2>
+      <p>
+        Se você não tem Claude Code nem quer entregar a TV para um agente, dá para
+        fazer a mesma limpeza com um aplicativo de botões: o TVSlim, grátis e
+        open-source, para Windows ou celular Android.
+      </p>
+      <p>
+        Os passos são: 1) baixe o TVSlim no site tvslim.app — para Windows 10 ou
+        11, ou o aplicativo TV Slim Remote para Android 8 ou mais recente; 2)
+        prepare a TV do mesmo jeito da rota 1: modo desenvolvedor e depuração de
+        rede ligados; 3) abra o TVSlim no mesmo Wi-Fi: ele encontra a TV sozinho,
+        mostra o que está instalado com descrição, nível de risco e efeitos de cada
+        pacote, e você escolhe um perfil pronto — anúncios e telemetria, por exemplo
+        — e clica em aplicar. O TVSlim recusa os pacotes que causariam boot loop ou
+        quebrariam o controle remoto, e tudo é registrado com o comando que desfaz:
+        "restaurar tudo" leva a TV de volta ao que era, em um clique. Ele também
+        troca a tela inicial por um launcher limpo, como o Projectivy ou o
+        StartLight, e reaplica as suas escolhas depois de uma atualização do
+        sistema, quando a TV costuma religar os anúncios. Dois avisos: o instalador
+        do Windows não tem certificado pago, então o SmartScreen pode avisar na
+        primeira vez; e o aplicativo de Android não está na Play Store — baixe só
+        da página do GitHub do projeto.
+      </p>
+      <h2 id="quais-tvs-funcionam">Quais TVs funcionam</h2>
+      <p>
+        Funciona em qualquer TV com Android TV ou Google TV que tenha depuração de
+        rede — o projeto lista mais de 470 modelos de mais de 130 marcas, entre
+        TCL, Xiaomi, Sony, Philips, Hisense e NVIDIA Shield. Não funciona em
+        Samsung (Tizen), LG (webOS), Roku, Vizio e Hisense VIDAA, porque esses
+        sistemas não têm ADB — e são justamente as marcas que o pessoal mais
+        pergunta nos comentários do vídeo. A Fire TV fica no meio do caminho: dá
+        para fazer a limpeza, mas não dá para trocar a tela inicial. Antes de
+        começar, confira se a sua TV está na lista do projeto, em cleanyour.tv/tvs,
+        ou se o modelo aparece na lista do TVSlim.
+      </p>
+      <h2 id="os-riscos">Os riscos</h2>
+      <p>
+        O risco maior é o agente desligar um pacote que a TV precisa: uma pessoa
+        brickou a TV fazendo isso com o Claude, segundo o TechCrunch. Por isso o
+        projeto desativa em lotes pequenos e pede para guardar o restore — e por
+        isso a rota 2, com as travas do TVSlim, é mais segura para quem nunca mexeu
+        com ADB. O segundo risco é deixar a depuração de rede ligada depois de
+        terminar: com a porta aberta, qualquer aparelho na sua rede pode falar com
+        a TV — feche a depuração quando acabar. O terceiro é confiar em código sem
+        ler: o projeto é open-source e auditável, mas forks e cópias com outro nome
+        podem ter malware — baixe só do repositório oficial, e leia o que o script
+        vai fazer antes de rodar. E o quarto é a garantia: mexer em pacote de
+        sistema pode ser motivo para a assistência negar garantia — se a TV ainda
+        está na garantia, pense duas vezes.
+      </p>
+      <h2 id="vale-a-pena">Vale a pena?</h2>
+      <p>
+        Se a sua TV é Android ou Google TV e a tela inicial cheia de anúncio te
+        irrita, vale — com a rota certa para você. Tem Claude Code e computador na
+        mesma rede? A rota 1 faz tudo sozinha em uns 15 minutos. Não tem? A rota 2,
+        com o TVSlim, faz a mesma limpeza com botões, de graça e com travas de
+        segurança. Só não espere milagre: o anúncio de dentro dos aplicativos
+        continua, e a TV não fica mais rápida por mágica — fica mais leve porque
+        tem menos coisa rodando em segundo plano. Comece com backup e restore na
+        mão, e feche a depuração quando terminar.
+      </p>
+      <p>
+        Resumo em uma frase: tirar propaganda da smart TV com IA funciona de verdade,
+        o projeto é grátis e reversível — mas só em Android TV e Google TV, o anúncio
+        do YouTube fica, e o Claude Code do vídeo custa a partir de US$ 20 por mês.
+      </p>
+      <p class="note">
+        Como foi verificado: assistimos ao reel do Ghost Lab (@_aighostlab), de 30
+        de outubro de 2026, e conferimos o repositório CleanYourTV (Gathin23),
+        a cobertura do TechCrunch, o projeto TVSlim e a página de preços do Claude
+        em 11 de dezembro de 2026. Não testamos em nenhuma TV aqui — as duas rotas
+        foram verificadas na documentação oficial dos projetos, não por teste nosso.
+        O relato de TV brickada é do TechCrunch. Preços e listas de modelos podem
+        mudar; confira na página oficial antes de começar.
+      </p>
+      <ArticleFooter
+        url="https://firmianos-ai.pages.dev/artigos/tirar-propaganda-smart-tv-ia/"
+        title="Tirar propaganda da smart TV com IA: funciona mesmo?"
+        related={[
+          { href: '/artigos/wifi-mais-rapido-com-ia/', title: 'Dá pra deixar o Wi-Fi mais rápido com IA? O que é real e o que é desenho', cat: 'Ferramentas' },
+          { href: '/artigos/ia-criar-aplicativo-sem-saber-programar/', title: 'Pedi para a IA criar um aplicativo sem saber programar — funcionou?', cat: 'Ferramentas' },
+        ]}
+      />
+    </article>
+  </div>
+</BaseLayout>
