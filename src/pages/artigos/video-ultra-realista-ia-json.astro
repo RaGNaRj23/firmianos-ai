@@ -1,0 +1,176 @@
+---
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import ArticleFooter from '../../components/ArticleFooter.astro';
+const schema = JSON.stringify({
+  '@context': 'https://schema.org',
+  '@type': 'Article',
+  headline: 'Vídeo ultra-realista com IA: o truque do JSON (e o que mudou desde o tutorial)',
+  description: 'Um tutorial viral ensina a criar vídeos ultra-realistas com IA copiando o estilo de uma foto com um código JSON. A técnica funciona de verdade — mas o tutorial está desatualizado: o app do Gemini não gera mais vídeo de graça, e o caminho grátis hoje é o Google Flow.',
+  author: { '@type': 'Organization', name: "Firmiano's AI" },
+  datePublished: '2026-12-11',
+  dateModified: '2026-12-11',
+  mainEntityOfPage: { '@type': 'WebPage', '@id': 'https://firmianos-ai.pages.dev/artigos/video-ultra-realista-ia-json/' },
+  image: 'https://firmianos-ai.pages.dev/og-image.png',
+  publisher: { '@type': 'Organization', name: "Firmiano's AI", logo: { '@type': 'ImageObject', url: 'https://firmianos-ai.pages.dev/favicon.svg' } },
+});
+---
+
+<BaseLayout
+  title="Vídeo ultra-realista com IA: o truque do JSON (e o que mudou desde o tutorial) — Firmiano's AI"
+  description="Um tutorial viral ensina a criar vídeos ultra-realistas com IA copiando o estilo de uma foto com um código JSON. A técnica funciona de verdade — mas o tutorial está desatualizado: o app do Gemini não gera mais vídeo de graça, e o caminho grátis hoje é o Google Flow."
+  schema={schema}
+  current="/artigos/"
+>
+  <div class="wrap artigo-com-sumario">
+    <aside class="toc" aria-label="Neste artigo">
+      <p class="toc-title">Neste artigo</p>
+      <ol>
+        <li><a href="#o-que-o-video-ensina">O que o vídeo ensina</a></li>
+        <li><a href="#a-tecnica-que-funciona-o-json">A técnica que funciona: o JSON</a></li>
+        <li><a href="#o-que-mudou-desde-o-tutorial">O que mudou desde o tutorial</a></li>
+        <li><a href="#rota-1-chatgpt-json-flow-gratis">Rota 1: ChatGPT + Flow, grátis</a></li>
+        <li><a href="#rota-2-chatgpt-json-heygen-com-voz">Rota 2: ChatGPT + HeyGen, com voz</a></li>
+        <li><a href="#os-limites-do-ultra-realista">Os limites do "ultra-realista"</a></li>
+        <li><a href="#vale-a-pena">Vale a pena?</a></li>
+      </ol>
+    </aside>
+    <article class="article">
+      <p class="meta">Ferramentas · 11 de dezembro de 2026 · 7 min de leitura · Por Breno Firmiano, apresentado por Abigail</p>
+      <h1>Vídeo ultra-realista com IA: o truque do JSON (e o que mudou desde o tutorial)</h1>
+      <p class="lead">
+        Um tutorial viral ensina a criar vídeos ultra-realistas com IA copiando o
+        estilo de uma foto com um código JSON. A técnica funciona de verdade — mas
+        o tutorial está desatualizado: o app do Gemini não gera mais vídeo de graça,
+        e o caminho grátis hoje é o Google Flow.
+      </p>
+      <h2 id="o-que-o-video-ensina">O que o vídeo ensina</h2>
+      <p>
+        O vídeo é da Mari Campos, de 17 de outubro de 2026, com 23 mil curtidas e
+        quase 14 mil comentários: "vídeos feitos com IA ficam fake d+". O método
+        dela tem 4 passos: salvar no Pinterest uma foto profissional de uma mulher
+        de blazer preto no laptop; mandar a foto para o ChatGPT e pedir "extraia o
+        código json", recebendo uma descrição detalhada da pose, da roupa, do
+        ambiente, da luz e da foto; mandar uma selfie dela e pedir "aplique o
+        código json nesta mulher", gerando a imagem dela no mesmo estilo; e abrir o
+        app do Gemini, escolher a imagem gerada e pedir "mulher digitando no
+        computador" — o Gemini gera um vídeo curto dela digitando. Quem quiser o
+        passo a passo comenta "VÍDEO".
+      </p>
+      <h2 id="a-tecnica-que-funciona-o-json">A técnica que funciona: o JSON</h2>
+      <p>
+        O truque do vídeo é o JSON, e ele funciona mesmo. Em vez de descrever a
+        foto que você quer com palavras soltas, você pede para a IA extrair a
+        descrição estruturada de uma foto que já existe: tipo de imagem, pose,
+        roupa, ambiente, iluminação, lente, composição. Esse JSON vira um molde:
+        você aplica o mesmo molde em outra pessoa — no caso do vídeo, na própria
+        criadora — e a imagem sai com o mesmo estilo profissional da referência,
+        mas com o rosto dela. É o jeito certo de copiar estilo sem copiar a pessoa.
+        E funciona com qualquer referência: uma foto do Pinterest, uma foto sua, um
+        quadro. O ponto é que o molde descreve estilo, não identidade — o rosto
+        continua sendo o de quem você mandou.
+      </p>
+      <h2 id="o-que-mudou-desde-o-tutorial">O que mudou desde o tutorial</h2>
+      <p>
+        O problema é a segunda metade do vídeo. Ele é de 17 de outubro, e depois
+        disso o Google trocou o Veo pelo Gemini Omni dentro do app do Gemini — e
+        gerar vídeo no app agora exige uma assinatura do Google AI. Na conta grátis,
+        o app não gera vídeo. A exceção é uma cota pequena no Google Vids, relatada
+        como 6 gerações por mês, e o plano para estudantes, que libera o vídeo por
+        um ano para universitários verificados. Ou seja: quem seguir o tutorial hoje
+        trava no último passo. O caminho grátis mudou de lugar: é o Google Flow, o
+        estúdio de vídeo do Google, que dá 50 créditos por dia para qualquer conta,
+        sem cartão — o bastante para 5 clipes curtos por dia no Veo 3.1 Lite. E tem
+        mais uma data: em 5 de dezembro de 2026 o Google desativou o Veo 3.1 Fast,
+        o Veo 3.1 Quality e o Omni Flash 1.1 — tutoriais que citam esses modelos
+        estão desatualizados. As opções grátis hoje são o Veo 3.1 Lite e o Omni
+        Flash 1.2.
+      </p>
+      <h2 id="rota-1-chatgpt-json-flow-gratis">Rota 1: ChatGPT + Flow, grátis</h2>
+      <p>
+        Essa é a versão atualizada do tutorial, sem pagar nada: o ChatGPT faz o
+        molde em JSON e a imagem, e o Flow anima.
+      </p>
+      <p>
+        Os passos são: 1) escolha uma foto de referência com o estilo que você quer
+        — pose, roupa, ambiente, luz — e suba no ChatGPT pedindo "extraia o código
+        JSON desta imagem"; 2) suba uma foto sua e peça "aplique o código JSON
+        nesta pessoa", revisando o resultado antes de continuar; 3) abra o Google
+        Flow, suba a imagem gerada como referência e peça o movimento que você
+        quer, como "mulher digitando no computador" — cada clipe no Veo 3.1 Lite
+        custa 10 créditos, e você tem 50 por dia; 4) baixe o clipe e junte com
+        outros se precisar de um vídeo mais longo. Atenção a três limites: o plano
+        grátis do ChatGPT gera cerca de 2 a 3 imagens por dia, numa janela móvel de
+        24 horas — a OpenAI não publica um número fixo, então planeje as tentativas;
+        os clipes do Flow têm de 4 a 10 segundos, então um vídeo de 30 segundos
+        precisa de vários clipes e de edição; e no horário de pico, das 11h às 14h
+        em Brasília, o plano grátis do Flow pode ficar sem gerar vídeo — gere de
+        manhã ou à noite.
+      </p>
+      <h2 id="rota-2-chatgpt-json-heygen-com-voz">Rota 2: ChatGPT + HeyGen, com voz</h2>
+      <p>
+        Se o que você quer é uma pessoa falando para a câmera, em vez de um clipe
+        mudo, a rota é o HeyGen: o mesmo molde em JSON, mas o final é um avatar
+        com voz.
+      </p>
+      <p>
+        Os passos são: 1) faça a imagem no ChatGPT com o molde em JSON, como na
+        rota 1; 2) crie a conta grátis no HeyGen e suba a imagem como avatar de
+        foto; 3) escreva o roteiro curto — gancho nos 3 primeiros segundos, uma
+        ideia por frase — e escolha uma voz da biblioteca ou clone a sua; 4) gere o
+        vídeo e baixe. Atenção a duas coisas: o plano grátis do HeyGen dá 3 vídeos
+        por mês, de até 1 minuto, com marca d'água e só para uso pessoal — para
+        postar vendendo ou para o seu negócio, o plano Creator custa US$ 29 por mês,
+        uns R$ 166; e o avatar de foto fala, mas não se mexe como uma pessoa de
+        verdade — é um rosto falando, não um corpo em cena. Para movimento de corpo
+        inteiro, a rota 1 é melhor.
+      </p>
+      <h2 id="os-limites-do-ultra-realista">Os limites do "ultra-realista"</h2>
+      <p>
+        "Ultra-realista" é exagero. O vídeo de IA de hoje faz um clipe curto e
+        bonito, mas ainda tem sinais: as mãos e os dedos, o movimento da digitação,
+        a consistência do rosto entre um clipe e outro, o olhar que não fixa em
+        nada. Um comentarista do próprio vídeo diz que o resultado ficou feio — e
+        o vídeo mostra o clipe final rapidinho, sem falar dos defeitos. Outro
+        limite é a duração: clipes de 4 a 10 segundos pedem edição para virar um
+        vídeo de 30 segundos, e cada tentativa gasta crédito ou cota. E o limite
+        mais importante é de honestidade: vídeo de pessoa que não existe vendendo
+        produto precisa deixar claro que é IA. Quem esconde isso está mentindo
+        para o público — e as plataformas já marcam conteúdo de IA sem aviso.
+      </p>
+      <h2 id="vale-a-pena">Vale a pena?</h2>
+      <p>
+        A técnica do JSON vale — e vale guardar: é o jeito mais rápido de copiar
+        estilo de foto para foto, e funciona no ChatGPT grátis. O tutorial, não:
+        a parte do Gemini está desatualizada, e o caminho grátis hoje é o Flow.
+        Comece pela rota 1, com uma foto sua e um molde simples, gere um clipe de
+        8 segundos e veja os defeitos com os seus olhos antes de prometer
+        "ultra-realista" para alguém. Se o formato funcionar para você, aí vale
+        pensar no plano pago — do ChatGPT, para mais imagens por dia, ou do Google
+        AI Plus, a partir de R$ 24,99 por mês no Brasil, para mais créditos no Flow.
+      </p>
+      <p>
+        Resumo em uma frase: o truque do JSON é real e grátis, e copia estilo sem
+        copiar a pessoa — mas o tutorial viral está desatualizado, o app do Gemini
+        não gera mais vídeo de graça, e "ultra-realista" ainda é exagero.
+      </p>
+      <p class="note">
+        Como foi verificado: assistimos ao reel da Mari Campos (@marinalcampos),
+        de 17 de outubro de 2026, e conferimos as páginas de ajuda do Google Flow e
+        do Gemini, os limites do plano grátis do ChatGPT e a página de preços do
+        HeyGen em 11 de dezembro de 2026. Não geramos imagens nem vídeos aqui — as
+        duas rotas foram verificadas na documentação oficial, não por teste nosso.
+        Os limites do ChatGPT grátis variam por conta, porque a OpenAI não publica
+        um número fixo. Preços e créditos grátis podem mudar; confira na página
+        oficial antes de pagar qualquer coisa.
+      </p>
+      <ArticleFooter
+        url="https://firmianos-ai.pages.dev/artigos/video-ultra-realista-ia-json/"
+        title="Vídeo ultra-realista com IA: o truque do JSON (e o que mudou desde o tutorial)"
+        related={[
+          { href: '/artigos/criar-jogos-com-ia-79-skills/', title: 'Criar jogos com IA: 79 skills gratuitas ensinam o seu agente a pensar como desenvolvedor de jogo', cat: 'Ferramentas' },
+          { href: '/artigos/livro-de-colorir-ia-amazon/', title: 'Livro de colorir com IA na Amazon: dá dinheiro mesmo?', cat: 'Ferramentas' },
+        ]}
+      />
+    </article>
+  </div>
+</BaseLayout>

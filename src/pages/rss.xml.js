@@ -106,6 +106,13 @@ const items = [
     cat: 'Ferramentas',
     date: '2026-12-11',
   },
+  {
+    slug: 'video-ultra-realista-ia-json',
+    title: 'Vídeo ultra-realista com IA: o truque do JSON (e o que mudou desde o tutorial)',
+    description: 'Um tutorial viral ensina a criar vídeos ultra-realistas com IA copiando o estilo de uma foto com um código JSON. A técnica funciona de verdade — mas o tutorial está desatualizado: o app do Gemini não gera mais vídeo de graça, e o caminho grátis hoje é o Google Flow.',
+    cat: 'Ferramentas',
+    date: '2026-12-11',
+  },
 ];
 
 const esc = (s) => s.replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;');

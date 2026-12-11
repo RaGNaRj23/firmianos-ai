@@ -150,6 +150,16 @@ export const articles = [
     excerpt:
       'Um projeto grátis de 52 mil estrelas tira os anúncios da tela inicial da smart TV com um prompt — mas não tira o anúncio do YouTube, não funciona em Samsung e LG, e o agente que roda o projeto é pago.',
   },
+  {
+    slug: 'video-ultra-realista-ia-json',
+    title: 'Vídeo ultra-realista com IA: o truque do JSON (e o que mudou desde o tutorial)',
+    description:
+      'Um tutorial viral ensina a criar vídeos ultra-realistas com IA copiando o estilo de uma foto com um código JSON. A técnica funciona de verdade — mas o tutorial está desatualizado: o app do Gemini não gera mais vídeo de graça, e o caminho grátis hoje é o Google Flow.',
+    date: '2026-12-11',
+    category: 'Ferramentas',
+    excerpt:
+      'O truque do JSON copia o estilo de qualquer foto para a sua — mas o tutorial viral está desatualizado: o app do Gemini não gera mais vídeo de graça, e o caminho grátis hoje é o Google Flow.',
+  },
 ];
 
 export const categories = [...new Set(articles.map((a) => a.category))];
