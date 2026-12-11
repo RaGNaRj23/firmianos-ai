@@ -1,0 +1,182 @@
+---
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import ArticleFooter from '../../components/ArticleFooter.astro';
+const schema = JSON.stringify({
+  '@context': 'https://schema.org',
+  '@type': 'Article',
+  headline: 'Criar jogos com IA: 79 skills gratuitas ensinam o seu agente a pensar como desenvolvedor de jogo',
+  description: 'O Claude programa, mas não pensa como desenvolvedor de jogo. O repositório awesome-gamedev-agent-skills dá ao seu agente 79 skills de desenvolvimento de jogo — Unity, Unreal, Roblox, Godot e mais — e um roteador que escolhe a skill certa sozinho. É grátis, open-source, e o link é público.',
+  author: { '@type': 'Organization', name: "Firmiano's AI" },
+  datePublished: '2026-12-10',
+  dateModified: '2026-12-10',
+  mainEntityOfPage: { '@type': 'WebPage', '@id': 'https://firmianos-ai.pages.dev/artigos/criar-jogos-com-ia-79-skills/' },
+  image: 'https://firmianos-ai.pages.dev/og-image.png',
+  publisher: { '@type': 'Organization', name: "Firmiano's AI", logo: { '@type': 'ImageObject', url: 'https://firmianos-ai.pages.dev/favicon.svg' } },
+});
+---
+
+<BaseLayout
+  title="Criar jogos com IA: 79 skills gratuitas ensinam o seu agente a pensar como desenvolvedor de jogo — Firmiano's AI"
+  description="O Claude programa, mas não pensa como desenvolvedor de jogo. O repositório awesome-gamedev-agent-skills dá ao seu agente 79 skills de desenvolvimento de jogo — Unity, Unreal, Roblox, Godot e mais — e um roteador que escolhe a skill certa sozinho. É grátis, open-source, e o link é público."
+  schema={schema}
+  current="/artigos/"
+>
+  <div class="wrap artigo-com-sumario">
+    <nav class="toc" aria-label="Neste artigo">
+      <p class="toc-titulo">Neste artigo</p>
+      <ol class="toc-lista">
+        <li><a href="#o-problema-que-o-video-mostra">O problema que o vídeo mostra</a></li>
+        <li><a href="#o-que-e-o-repositorio">O que é o repositório</a></li>
+        <li><a href="#como-instalar">Como instalar</a></li>
+        <li><a href="#o-que-a-gente-conferiu">O que a gente conferiu</a></li>
+        <li><a href="#vale-a-pena">Vale a pena?</a></li>
+        <li><a href="#o-que-voce-nao-precisa-fazer">O que você não precisa fazer</a></li>
+      </ol>
+    </nav>
+    <article class="article">
+      <p class="meta">Ferramentas · 10 de dezembro de 2026 · Por Breno Firmiano, apresentado por Abigail · 6 min de leitura</p>
+      <h1>Criar jogos com IA: 79 skills gratuitas ensinam o seu agente a pensar como desenvolvedor de jogo</h1>
+      <p class="lead">
+        O Claude escreve código, mas não pensa como quem faz jogo. É o
+        que o streamer El Gato descobriu ao vivo, sofrendo para criar um
+        jogo com o Claude — e é o problema que o repositório
+        awesome-gamedev-agent-skills resolve. São 79 skills prontas de
+        desenvolvimento de jogo, mais um roteador que escolhe a skill
+        certa sozinha, para Unity, Unreal, Roblox, Godot, jogos de
+        navegador e mais. É grátis, open-source e o link é público — não
+        precisa comentar nada para receber.
+      </p>
+      <h2 id="o-problema-que-o-video-mostra">O problema que o vídeo mostra</h2>
+      <p>
+        O Gabriel Tomaz, do perfil @gabrieltomaz.ia, resumiu bem no
+        reel: o Claude sozinho programa, mas não pensa como
+        desenvolvedor de jogo. Ele não sabe como deve ser o movimento do
+        personagem, como desenhar uma fase ou como dirigir a arte do
+        jogo. O resultado é código que funciona, mas jogo que não diverte
+        — personagem que pula errado, fase sem ritmo, visual sem direção.
+      </p>
+      <p>
+        A saída que o vídeo apresenta não é um prompt melhor. É dar ao
+        agente o conhecimento que um desenvolvedor de jogo já teria: 79
+        skills escritas a partir da documentação oficial de cada engine,
+        cada uma presa a uma versão atual — Godot 4.7.2, Unity 6.3 LTS,
+        Unreal 5.8, Phaser 4.2.1, three.js r187, entre outras.
+      </p>
+      <h2 id="o-que-e-o-repositorio">O que é o repositório</h2>
+      <p>
+        O awesome-gamedev-agent-skills, de Abhishek Barali, é um
+        repositório público no GitHub com 79 skills e um roteador. Cada
+        skill é uma pasta com um arquivo SKILL.md — um manual curto que
+        o agente lê só quando precisa. É o formato aberto de skills que
+        a Anthropic lançou para o Claude, e o mesmo formato que outros
+        agentes de código já entendem.
+      </p>
+      <p>
+        As skills cobrem 12 engines e se dividem por engine, por
+        disciplina — movimento, mecânica de plataforma, level design,
+        direção de arte —, por gênero e por fluxo de trabalho, como
+        publicar o jogo. O roteador é a peça que amarra tudo: ele
+        identifica a engine e a tarefa e carrega as 2 ou 3 skills certas
+        antes de o agente escrever qualquer linha de código. Você nunca
+        precisa digitar o nome de uma skill.
+      </p>
+      <p>
+        Na prática, funciona assim. Você descreve o que quer, do jeito
+        que falaria para uma pessoa — "coloca pulo duplo no meu
+        personagem", o exemplo do vídeo — e o roteador puxa as skills de
+        movimento, de plataforma e de direção de arte. O agente passa a
+        trabalhar como um pequeno estúdio de especialistas, em vez de um
+        programador sozinho tentando adivinhar como jogo se faz.
+      </p>
+      <h2 id="como-instalar">Como instalar</h2>
+      <p>
+        A instalação é um comando só, com a ferramenta skills, que
+        detecta o agente que você já usa e instala o roteador e as 79
+        skills no lugar certo:
+      </p>
+      <p><code>npx skills add gamedev-skills/awesome-gamedev-agent-skills</code></p>
+      <p>
+        O comando precisa do Node.js 22.20 ou mais recente. Para quem
+        usa o Claude Code, existe o caminho de plugin:
+      </p>
+      <p><code>claude plugin marketplace add gamedev-skills/awesome-gamedev-agent-skills</code></p>
+      <p><code>claude plugin install gamedev@awesome-gamedev-agent-skills</code></p>
+      <p>
+        O catálogo inteiro dá para folhear no navegador, sem instalar
+        nada, no endereço
+        gamedev-skills.github.io/awesome-gamedev-agent-skills — cada
+        skill com o seu SKILL.md aberto para leitura.
+      </p>
+      <h2 id="o-que-a-gente-conferiu">O que a gente conferiu</h2>
+      <p>
+        O repositório existe, é público e gratuito, com licença
+        Apache-2.0 — dá para usar, copiar e adaptar sem pagar nada.
+        Quando conferimos, em 10 de dezembro de 2026, ele tinha mais de
+        14 mil estrelas no GitHub, acima dos "mais de 11 mil" que o reel
+        cita. O número de skills no README atual é 79, para 12 engines.
+      </p>
+      <p>
+        O "comenta GAME que eu te mando o link" do reel é só isca de
+        engajamento. O link é público e está no próprio nome do
+        repositório: github.com/gamedev-skills/awesome-gamedev-agent-skills.
+        Não precisa comentar, não precisa mandar direct e não precisa
+        pagar nada.
+      </p>
+      <h2 id="vale-a-pena">Vale a pena?</h2>
+      <p>
+        Se você já usa um agente de código e quer fazer um jogo, sim:
+        é o atalho mais honesto que existe hoje entre "pedir um jogo
+        para a IA" e "ter um jogo que presta". As skills não fazem
+        milagre — o jogo continua precisando de alguém dirigindo, com
+        bom gosto e paciência para testar — mas elas tiram o agente do
+        zero e colocam nele o básico que um desenvolvedor de jogo
+        saberia.
+      </p>
+      <p>
+        Se você nunca mexeu com engine de jogo nem com agente de
+        código, não é por aqui que se começa. Primeiro vem o agente
+        instalado e um projeto pequeno — um jogo de navegador com Phaser
+        ou three.js é o caminho mais curto, porque roda no navegador sem
+        instalar engine pesada. O repositório cobre os dois.
+      </p>
+      <p>
+        E um aviso justo: jogo gerado por IA tende a sair genérico.
+        As skills ajudam na técnica, não na ideia. O que vai deixar o
+        seu jogo diferente dos outros é a ideia e o acabamento — e isso
+        continua sendo trabalho seu.
+      </p>
+      <h2 id="o-que-voce-nao-precisa-fazer">O que você não precisa fazer</h2>
+      <p>
+        Não precisa comentar GAME, não precisa pagar nada e não precisa
+        instalar as 79 skills de uma vez — o roteador escolhe as certas
+        para cada tarefa. Também não precisa largar tudo para fazer
+        jogo: para a maioria das pessoas, isso aqui é projeto de fim de
+        semana e aprendizado, não renda. A nossa recomendação é a
+        mesma do site: aprende a ferramenta, guarda na caixa, usa quando
+        o projeto certo aparecer.
+      </p>
+      <p>
+        Resumo em uma frase: 79 skills gratuitas e um roteador que
+        fazem o seu agente de código trabalhar como um estúdio de jogos
+        — de graça, com o link aberto, sem precisar comentar nada.
+      </p>
+      <p class="note">
+        Como foi verificado: lemos o README e o catálogo do repositório
+        gamedev-skills/awesome-gamedev-agent-skills no GitHub e
+        conferimos estrelas, licença, número de skills e comandos de
+        instalação em 10 de dezembro de 2026. Não instalamos nem
+        testamos as skills — não temos Claude Code nem engine de jogo
+        aqui — então o que dizemos sobre o uso vem da documentação do
+        próprio repositório e do reel do Gabriel Tomaz
+        (@gabrieltomaz.ia), de 27 de novembro de 2026. "Coloca pulo
+        duplo no meu personagem" é o exemplo do vídeo. Repositório:
+        github.com/gamedev-skills/awesome-gamedev-agent-skills.
+      </p>
+      <ArticleFooter url="https://firmianos-ai.pages.dev/artigos/criar-jogos-com-ia-79-skills/" title="Criar jogos com IA: 79 skills gratuitas ensinam o seu agente a pensar como desenvolvedor de jogo"
+        related={[
+          { href: "/artigos/ia-criar-aplicativo-sem-saber-programar/", title: "Pedi para a IA criar um aplicativo sem saber programar — funcionou?", cat: "Ferramentas" },
+          { href: "/artigos/ferramentas-gratuitas-ia-para-estudar/", title: "Ferramentas gratuitas de IA para estudar (com rotina)", cat: "Ferramentas" },
+        ]} />
+    </article>
+  </div>
+</BaseLayout>

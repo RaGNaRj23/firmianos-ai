@@ -78,6 +78,13 @@ const items = [
     cat: 'Ferramentas',
     date: '2026-12-10',
   },
+  {
+    slug: 'criar-jogos-com-ia-79-skills',
+    title: 'Criar jogos com IA: 79 skills gratuitas ensinam o seu agente a pensar como desenvolvedor de jogo',
+    description: 'O Claude programa, mas não pensa como desenvolvedor de jogo. O repositório awesome-gamedev-agent-skills dá ao seu agente 79 skills de desenvolvimento de jogo — Unity, Unreal, Roblox, Godot e mais — e um roteador que escolhe a skill certa sozinho. É grátis, open-source, e o link é público.',
+    cat: 'Ferramentas',
+    date: '2026-12-10',
+  },
 ];
 
 const esc = (s) => s.replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;');

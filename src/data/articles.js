@@ -110,6 +110,16 @@ export const articles = [
     excerpt:
       'E-mail profissional com o seu domínio, de graça para sempre, é real — mas o preço de entrada é o domínio, e o preço da rotina é ler o e-mail num aplicativo separado.',
   },
+  {
+    slug: 'criar-jogos-com-ia-79-skills',
+    title: 'Criar jogos com IA: 79 skills gratuitas ensinam o seu agente a pensar como desenvolvedor de jogo',
+    description:
+      'O Claude programa, mas não pensa como desenvolvedor de jogo. O repositório awesome-gamedev-agent-skills dá ao seu agente 79 skills de desenvolvimento de jogo — Unity, Unreal, Roblox, Godot e mais — e um roteador que escolhe a skill certa sozinho. É grátis, open-source, e o link é público.',
+    date: '2026-12-10',
+    category: 'Ferramentas',
+    excerpt:
+      '79 skills gratuitas e um roteador que fazem o seu agente de código trabalhar como um estúdio de jogos — de graça, com o link aberto, sem precisar comentar nada.',
+  },
 ];
 
 export const categories = [...new Set(articles.map((a) => a.category))];
