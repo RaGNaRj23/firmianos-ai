@@ -5,7 +5,7 @@ import ArticleFooter from '../../components/ArticleFooter.astro';
 const schema = JSON.stringify({
   '@context': 'https://schema.org',
   '@type': 'Article',
-  headline: 'Qwen4 da Alibaba: um modelo forte, aberto e grátis para usar do seu jeito',
+  headline: 'Qwen4 da Alibaba: modelo aberto e grátis para baixar e rodar no seu computador',
   description: 'O Qwen4-35B-A3B é o primeiro modelo aberto da nova família Qwen4: dá para baixar de graça, rodar no seu computador e até usar em produto pago.',
   author: { '@type': 'Organization', name: "Firmiano's AI" },
   datePublished: '2026-12-06',
@@ -17,7 +17,7 @@ const schema = JSON.stringify({
 ---
 
 <BaseLayout
-  title="Qwen4 da Alibaba: um modelo forte, aberto e grátis para usar do seu jeito — Firmiano's AI"
+  title="Qwen4 da Alibaba: modelo aberto e grátis para baixar e rodar no seu computador — Firmiano's AI"
   description="O Qwen4-35B-A3B é o primeiro modelo aberto da nova família Qwen4: dá para baixar de graça, rodar no seu computador e até usar em produto pago."
   schema={schema}
   current="/artigos/"
@@ -26,7 +26,7 @@ const schema = JSON.stringify({
     <nav class="toc" aria-label="Neste artigo">
       <p class="toc-titulo">Neste artigo</p>
       <ol class="toc-lista">
-        <li><a href="#por-que-ele-e-forte-sem-ser-pesado">Por que ele é forte sem ser pesado</a></li>
+        <li><a href="#por-que-ele-e-forte-sem-ser-pesado">Por que ele é grande sem ser pesado</a></li>
         <li><a href="#o-que-da-para-fazer-com-ele-de-graca">O que dá para fazer com ele de graça</a></li>
         <li><a href="#como-comecar-na-pratica">Como começar, na prática</a></li>
         <li><a href="#os-limites-que-voce-precisa-conhecer">Os limites que você precisa conhecer</a></li>
@@ -34,25 +34,27 @@ const schema = JSON.stringify({
     </nav>
     <article class="article">
       <p class="meta">Ferramentas · 6 de dezembro de 2026 · Por Breno Firmiano, apresentado por Abigail · 5 min de leitura · Atualizado em 6 de dezembro de 2026</p>
-      <h1>Qwen4 da Alibaba: um modelo forte, aberto e grátis para usar do seu jeito</h1>
+      <h1>Qwen4 da Alibaba: modelo aberto e grátis para baixar e rodar no seu computador</h1>
       <p class="lead">
-        A Alibaba lançou o Qwen4-35B-A3B, o primeiro modelo aberto da nova
-        família Qwen4. Ele é forte, entende texto, imagem e vídeo, e dá
-        para baixar de graça e rodar no seu próprio computador.
+        No dia 4 de dezembro de 2026, a equipe Qwen da Alibaba publicou o
+        Qwen4-35B-A3B no Hugging Face, o primeiro modelo aberto da nova
+        família Qwen4: um modelo que entende texto, imagem e vídeo, que
+        você baixa de graça e roda no seu próprio computador — e que pode
+        até entrar num produto pago, sem pagar licença. O porém é o
+        tamanho: na versão compactada, ele pede uma placa de vídeo com
+        cerca de 20 a 25 GB de memória, ou o uso por API, na casa dos
+        centavos de dólar por milhão de tokens.
       </p>
       <p>
-        No dia 4 de dezembro de 2026, a equipe Qwen da Alibaba publicou o
-        Qwen4-35B-A3B no Hugging Face, o maior repositório de modelos de
-        IA do mundo. É o primeiro modelo aberto da família Qwen4, a nova
-        geração dos modelos da empresa. Aberto, aqui, tem um sentido bem
-        concreto: os pesos do modelo — o arquivo gigante com tudo o que ele
-        aprendeu — estão disponíveis para baixar, sob a licença Apache 2.0.
-        Isso quer dizer que você pode baixar, usar, estudar e até colocar
-        o modelo dentro de um produto pago, sem pedir permissão à Alibaba
-        e sem pagar licença. O que a licença pede é só manter o aviso de
-        licença e marcar os arquivos que você alterar.
+        Aberto, aqui, tem um sentido bem concreto: os pesos do modelo — o
+        arquivo gigante com tudo o que ele aprendeu — estão disponíveis
+        para baixar, sob a licença Apache 2.0. Isso quer dizer que você
+        pode baixar, usar, estudar e até colocar o modelo dentro de um
+        produto pago, sem pedir permissão à Alibaba e sem pagar licença.
+        O que a licença pede é só manter o aviso de licença e marcar os
+        arquivos que você alterar.
       </p>
-      <h2 id="por-que-ele-e-forte-sem-ser-pesado">Por que ele é forte sem ser pesado</h2>
+      <h2 id="por-que-ele-e-forte-sem-ser-pesado">Por que ele é grande sem ser pesado</h2>
       <p>
         O nome técnico já conta a história: são 35 bilhões de parâmetros
         no total, mas só cerca de 3 bilhões trabalham em cada palavra que
@@ -61,9 +63,9 @@ const schema = JSON.stringify({
         um único médico tentar resolver tudo, existem vários
         especialistas, e só os necessários entram em cada caso. O modelo
         faz parecido — ele tem 256 especialistas e acorda só 8 deles, mais
-        um que ajuda sempre, para cada palavra. O resultado é um modelo
-        grande em conhecimento e leve no uso: na versão compactada, ele
-        roda numa só placa de vídeo, com cerca de 20 a 25 GB de memória.
+        um que ajuda sempre, para cada palavra. Na prática: um modelo de
+        35 bilhões de parâmetros que roda numa só placa de vídeo, com
+        cerca de 20 a 25 GB de memória na versão compactada.
       </p>
       <p>
         Ele também lê muita coisa de uma vez: o contexto nativo é de 1
@@ -71,13 +73,12 @@ const schema = JSON.stringify({
         texto — mais ou menos, 1 milhão de tokens equivale a centenas de
         milhares de palavras. Na prática, dá para jogar um livro inteiro,
         um projeto com muitos arquivos ou horas de transcrição numa só
-        conversa, sem o modelo "esquecer" o começo. E ele é multimodal
-        desde o nascimento: entende texto, imagem e vídeo, e responde em
-        texto.
+        conversa, sem o modelo "esquecer" o começo. Ele também é
+        multimodal: entende texto, imagem e vídeo, e responde em texto.
       </p>
       <h2 id="o-que-da-para-fazer-com-ele-de-graca">O que dá para fazer com ele de graça</h2>
       <p>
-        A primeira coisa é testar sem compromisso. Dá para baixar o modelo
+        O primeiro uso é testar, sem compromisso. Dá para baixar o modelo
         e conversar com ele no seu computador, sem conta e sem internet
         depois do download, usando ferramentas abertas como o llama.cpp.
         Dá para usar como assistente de escrita, para resumir documentos
@@ -88,7 +89,7 @@ const schema = JSON.stringify({
         SGLang, llama.cpp, MLX e Ollama.
       </p>
       <p>
-        A segunda coisa é construir em cima dele. Como a licença permite
+        O segundo uso é construir em cima dele. Como a licença permite
         uso comercial, dá para colocar o Qwen4 dentro de um aplicativo, de
         um atendimento automático ou de uma ferramenta interna da sua
         empresa, rodando no seu próprio servidor. Isso interessa a quem
@@ -122,12 +123,12 @@ const schema = JSON.stringify({
         Face descreve como próximo ao do Qwen3.8-Flash-Next, um modelo
         maior da geração anterior, é uma afirmação da própria plataforma:
         os testes independentes ainda estão chegando. Por isso, trate o
-        Qwen4 como ele é — uma ferramenta forte e gratuita para quem quer
-        aprender e construir — e não como uma promessa de que ele bate
-        qualquer modelo pago em qualquer tarefa. Baixe, teste com o seu
-        trabalho de verdade e tire as suas próprias conclusões.
+        Qwen4 como ele é — um modelo grande, gratuito e seu para rodar —
+        e não como uma promessa de que ele bate qualquer modelo pago em
+        qualquer tarefa. Baixe, teste com o seu trabalho de verdade e tire
+        as suas próprias conclusões.
       </p>
-      <ArticleFooter url="https://firmianos-ai.pages.dev/artigos/qwen4-modelo-aberto-gratuito/" title="Qwen4 da Alibaba: um modelo forte, aberto e grátis para usar do seu jeito"
+      <ArticleFooter url="https://firmianos-ai.pages.dev/artigos/qwen4-modelo-aberto-gratuito/" title="Qwen4 da Alibaba: modelo aberto e grátis para baixar e rodar no seu computador"
         related={[
           { href: "/artigos/ferramentas-gratuitas-ia-para-estudar/", title: "Ferramentas gratuitas de IA para estudar (com rotina)", cat: "Estudo" },
           { href: "/artigos/chatgpt-modo-voz-ao-vivo/", title: "ChatGPT no modo voz ao vivo: quando ajuda e quando atrapalha", cat: "Ferramentas" },
