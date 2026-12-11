@@ -120,6 +120,16 @@ export const articles = [
     excerpt:
       '79 skills gratuitas e um roteador que fazem o seu agente de código trabalhar como um estúdio de jogos — de graça, com o link aberto, sem precisar comentar nada.',
   },
+  {
+    slug: 'wifi-mais-rapido-com-ia',
+    title: 'Dá pra deixar o Wi-Fi mais rápido com IA? O que é real e o que é desenho',
+    description:
+      'Um vídeo em pixel art com 77 mil curtidas promete que o Claude Code deixa seu Wi-Fi duas vezes mais rápido e expulsa invasores da rede. A promessa é real em parte — e a parte que não é está no que o vídeo não mostra: ele é uma animação, não um teste gravado, e a ferramenta custa R$ 110 por mês.',
+    date: '2026-12-11',
+    category: 'Ferramentas',
+    excerpt:
+      'IA deixa o Wi-Fi mais rápido quando o problema é a sua rede local — mas o vídeo é uma animação, os números são ilustrativos e o diagnóstico completo sai de graça, sem pagar assinatura.',
+  },
 ];
 
 export const categories = [...new Set(articles.map((a) => a.category))];
