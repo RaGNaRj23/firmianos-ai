@@ -67,7 +67,7 @@ const items = [
   {
     slug: 'ia-criar-aplicativo-sem-saber-programar',
     title: 'Pedi para a IA criar um aplicativo sem saber programar — funcionou?',
-    description: 'Três canais testaram na mesma semana IAs que criam aplicativos a partir de um pedido em texto — e a Abigail testou no Google AI Studio: um app de controle de gastos, de graça, em cerca de 7 minutos. Veja o que funciona, onde quebra e o limite na hora de publicar.',
+    description: 'Três canais testaram na mesma semana IAs que criam aplicativos a partir de um pedido em texto — e testamos no Google AI Studio: um app de controle de gastos, de graça, em cerca de 7 minutos. Veja o que funciona, onde quebra e o limite na hora de publicar.',
     cat: 'Ferramentas',
     date: '2026-12-08',
   },
