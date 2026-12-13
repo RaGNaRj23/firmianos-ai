@@ -8,7 +8,7 @@ const schema = JSON.stringify({
   '@type': 'WebSite',
   name: "Firmiano's AI",
   url: 'https://firmianos-ai.pages.dev/',
-  description: 'IA para a vida real: notícias, ferramentas e guias de IA para o dia a dia.',
+  description: 'Conferimos o que viraliza sobre IA — preço, promessa e letra miúda — antes de você gastar tempo ou dinheiro.',
 });
 const faqSchema = JSON.stringify({
   '@context': 'https://schema.org',
@@ -16,26 +16,32 @@ const faqSchema = JSON.stringify({
   mainEntity: [
     {
       '@type': 'Question',
-      name: 'A IA vai substituir meu trabalho?',
-      acceptedAnswer: { '@type': 'Answer', text: 'Não do jeito que muita gente fala. A IA tira o trabalho repetitivo e deixa o julgamento, o relacionamento e a decisão com você.' },
+      name: 'Como vocês checam as promessas que viralizam?',
+      acceptedAnswer: { '@type': 'Answer', text: 'A gente assiste ao vídeo inteiro, procura a fonte original, confere preço e regra na página oficial e testa quando dá para testar de graça. O que não deu para testar, o artigo diz. No fim de cada texto tem uma nota de verificação contando o que foi conferido e o que ficou de fora.' },
     },
     {
       '@type': 'Question',
-      name: 'Preciso pagar para começar a usar IA?',
-      acceptedAnswer: { '@type': 'Answer', text: 'Não. Dá para começar com ferramentas gratuitas, aprender o básico e só depois decidir se vale pagar por alguma coisa.' },
+      name: 'Quem é a Abigail?',
+      acceptedAnswer: { '@type': 'Answer', text: 'A Abigail é uma persona virtual, criada pelo Breno Firmiano para apresentar o projeto. Quem escreve, testa e confere é o Breno, com ajuda de ferramentas de IA. A Abigail é a cara pública — ela não finge ser uma pessoa de verdade.' },
     },
     {
       '@type': 'Question',
-      name: 'Posso confiar em tudo que a IA responde?',
-      acceptedAnswer: { '@type': 'Answer', text: 'Não. A IA pode errar, inventar e estar desatualizada. Confira número, data, nome e fonte antes de usar a resposta.' },
+      name: 'Vocês ganham comissão dos produtos que indicam?',
+      acceptedAnswer: { '@type': 'Answer', text: 'Hoje, não. Nenhum artigo tem link de afiliado. Quando isso mudar, o artigo vai dizer na cara, antes do link — e a recomendação continua sendo a mesma: só entra o que a gente conferiu.' },
     },
   ],
 });
+
+const sorted = articles
+  .map((a, i) => ({ ...a, i }))
+  .sort((a, b) => b.date.localeCompare(a.date) || b.i - a.i);
+const [destaque, ...rest] = sorted;
+const recentes = rest.slice(0, 6);
 ---
 
 <BaseLayout
   title="Firmiano's AI — IA para a vida real"
-  description="Textos curtos sobre usar IA no trabalho, na busca por emprego e nos estudos, com o que funciona, o que erra e o que fazer primeiro."
+  description="Conferimos o que viraliza sobre IA — preço, promessa e letra miúda — antes de você gastar tempo ou dinheiro. Textos curtos, em português, com o que funciona e o que erra."
   schema={schema}
   current="/"
 >
@@ -49,7 +55,7 @@ const faqSchema = JSON.stringify({
     <div class="wrap">
       <p class="dateline">Firmiano's AI — dezembro de 2026</p>
       <h1>IA para a vida real</h1>
-      <p class="standfirst">Textos curtos sobre usar IA no trabalho, na busca por emprego e nos estudos — com o que funciona, o que erra e o que fazer primeiro.</p>
+      <p class="standfirst">A gente confere o que viraliza sobre IA — preço, promessa e letra miúda — antes de você gastar tempo ou dinheiro. Textos curtos sobre trabalho, emprego e estudos, com o que funciona, o que erra e o que fazer primeiro.</p>
       <p class="byline">Por Breno Firmiano, apresentado por Abigail</p>
       <a class="btn" href="/artigos/">Ler os artigos</a>
     </div>
@@ -58,12 +64,14 @@ const faqSchema = JSON.stringify({
   <section>
     <div class="wrap">
       <h2 class="section-title">Os artigos</h2>
-      <p class="section-sub">Do mais recente ao mais antigo, um assunto de cada vez.</p>
+      <p class="section-sub">O mais recente em destaque, e os últimos textos. O arquivo completo fica em Artigos.</p>
       <ol class="ruled-list">
-        {[...articles].sort((a, b) => b.date.localeCompare(a.date)).map((a) => (
-          <ArticleCard slug={a.slug} title={a.title} description={a.description} date={a.date} category={a.category} />
+        <ArticleCard slug={destaque.slug} title={destaque.title} description={destaque.description} date={destaque.date} category={destaque.category} updated={destaque.updated} minutes={destaque.minutes} destaque />
+        {recentes.map((a) => (
+          <ArticleCard slug={a.slug} title={a.title} description={a.description} date={a.date} category={a.category} updated={a.updated} minutes={a.minutes} />
         ))}
       </ol>
+      <p class="ver-todos"><a href="/artigos/">Ver todos os artigos →</a></p>
     </div>
   </section>
 
@@ -72,7 +80,9 @@ const faqSchema = JSON.stringify({
       <h2 class="section-title">O que é a Firmiano's AI</h2>
       <p>
         A Firmiano's AI é um projeto do Breno Firmiano para ajudar pessoas
-        comuns a usar IA no dia a dia. Quem apresenta é a Abigail, uma persona
+        comuns a usar IA no dia a dia. Cada promessa que viraliza é conferida
+        antes de virar texto: preço, regra e letra miúda na fonte oficial, e
+        teste quando dá para testar. Quem apresenta é a Abigail, uma persona
         virtual carioca, criada a partir dele. O Breno não mostra o rosto —
         quem fala, anda e interage com o público é ela.
       </p>
@@ -84,16 +94,16 @@ const faqSchema = JSON.stringify({
     <div class="wrap narrow faq">
       <h2 class="section-title">Perguntas frequentes</h2>
       <details>
-        <summary>A IA vai substituir meu trabalho?</summary>
-        <p>Não do jeito que muita gente fala. A IA tira o trabalho repetitivo e deixa o julgamento, o relacionamento e a decisão com você.</p>
+        <summary>Como vocês checam as promessas que viralizam?</summary>
+        <p>A gente assiste ao vídeo inteiro, procura a fonte original, confere preço e regra na página oficial e testa quando dá para testar de graça. O que não deu para testar, o artigo diz. No fim de cada texto tem uma nota de verificação contando o que foi conferido e o que ficou de fora.</p>
       </details>
       <details>
-        <summary>Preciso pagar para começar a usar IA?</summary>
-        <p>Não. Dá para começar com ferramentas gratuitas, aprender o básico e só depois decidir se vale pagar por alguma coisa.</p>
+        <summary>Quem é a Abigail?</summary>
+        <p>A Abigail é uma persona virtual, criada pelo Breno Firmiano para apresentar o projeto. Quem escreve, testa e confere é o Breno, com ajuda de ferramentas de IA. A Abigail é a cara pública — ela não finge ser uma pessoa de verdade.</p>
       </details>
       <details>
-        <summary>Posso confiar em tudo que a IA responde?</summary>
-        <p>Não. A IA pode errar, inventar e estar desatualizada. Confira número, data, nome e fonte antes de usar a resposta.</p>
+        <summary>Vocês ganham comissão dos produtos que indicam?</summary>
+        <p>Hoje, não. Nenhum artigo tem link de afiliado. Quando isso mudar, o artigo vai dizer na cara, antes do link — e a recomendação continua sendo a mesma: só entra o que a gente conferiu.</p>
       </details>
     </div>
     <script type="application/ld+json" set:html={faqSchema} />
@@ -108,7 +118,7 @@ const faqSchema = JSON.stringify({
           <input type="email" name="email" placeholder="Seu melhor e-mail" required aria-label="Seu melhor e-mail" />
           <button class="btn" type="submit">Quero receber</button>
           <p id="newsletter-msg" role="status" style="width:100%; margin: 8px 0 0;"></p>
-          <p style="width:100%; margin: 8px 0 0; font-size: 0.875rem;">Usamos seu e-mail só para enviar o guia semanal. Não compartilhamos com ninguém. Você pode pedir a exclusão a qualquer momento respondendo a um e-mail nosso.</p>
+          <p style="width:100%; margin: 8px 0 0; font-size: 0.875rem;">Usamos seu e-mail só para enviar o guia semanal. Não compartilhamos com ninguém. Você pode pedir a exclusão a qualquer momento respondendo a um e-mail nosso. Veja a <a href="/privacidade/">Política de Privacidade</a>.</p>
         </form>
         <script>
           (function () {
