@@ -113,7 +113,7 @@ const recentes = rest.slice(0, 6);
     <div class="wrap narrow">
       <div class="newsletter">
         <h2>Receba um guia por semana</h2>
-        <p>Um e-mail curto, com uma ferramenta ou um jeito novo de usar IA no dia a dia. Sem spam.</p>
+        <p>Um e-mail curto por semana, conferindo o que viralizou sobre IA — preço, promessa e letra miúda. Ao entrar, você recebe o checklist "Antes de acreditar num vídeo de IA", com as 7 checagens que a gente faz aqui. Sem spam.</p>
         <form id="newsletter-form" action="https://firmianos-ai-newsletter.breno-f2305.workers.dev/subscribe" method="post">
           <input type="email" name="email" placeholder="Seu melhor e-mail" required aria-label="Seu melhor e-mail" />
           <button class="btn" type="submit">Quero receber</button>
@@ -136,8 +136,12 @@ const recentes = rest.slice(0, 6);
               })
                 .then(function (res) { return res.json().then(function (data) { return { ok: res.ok, data: data }; }); })
                 .then(function (r) {
-                  msg.textContent = (r.data && r.data.message) || 'Inscrição confirmada! O primeiro guia chega na próxima semana.';
-                  if (r.ok) form.email.value = '';
+                  if (r.ok) {
+                    msg.innerHTML = 'Inscrição confirmada! <a href="/checklist/">Abra o checklist "Antes de acreditar num vídeo de IA"</a> — ele também chega no seu e-mail.';
+                    form.email.value = '';
+                  } else {
+                    msg.textContent = (r.data && r.data.message) || 'Não consegui registrar agora. Tente de novo em instantes.';
+                  }
                 })
                 .catch(function () {
                   msg.textContent = 'Não consegui registrar agora. Tente de novo em instantes.';

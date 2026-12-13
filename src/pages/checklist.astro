@@ -1,0 +1,136 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+---
+
+<BaseLayout
+  title="Antes de acreditar num vídeo de IA — checklist | Firmiano's AI"
+  description="7 checagens em 5 minutos para conferir qualquer promessa viral sobre IA: vídeo inteiro, fonte original, preço oficial, a conta que o vídeo não faz, rota grátis, quem lucra e letra miúda."
+  current="/checklist/"
+>
+  <section>
+    <div class="wrap narrow checklist">
+      <h1>Antes de acreditar num vídeo de IA</h1>
+      <p class="lead">
+        7 checagens em 5 minutos — o método que a gente usa na Firmiano's AI.
+      </p>
+      <p>
+        Todo dia aparece um vídeo prometendo dinheiro, emprego ou um truque
+        novo com IA. Alguns são verdade. Muitos escondem o preço, trocam um
+        número por outro ou vendem um curso no final. Antes de gastar tempo
+        ou dinheiro, passa o vídeo por estas 7 checagens. Se ele tropeçar em
+        duas ou mais, desconfia.
+      </p>
+
+      <h2><span aria-hidden="true">☐</span> 1. Assiste o vídeo inteiro, não só o começo</h2>
+      <p>
+        O título promete uma coisa; o meio do vídeo costuma entregar outra.
+        Muita promessa desmorona nos últimos 30 segundos, quando aparece o
+        "mas pra isso você precisa do plano pago". Se o vídeo só mostra o
+        resultado e nunca o processo, anota isso como sinal de alerta.
+      </p>
+
+      <h2><span aria-hidden="true">☐</span> 2. Acha a fonte original</h2>
+      <p>
+        Quem lançou a ferramenta, o estudo ou o número? Procura o nome no
+        Google e abre a página oficial da empresa ou da pesquisa. Se a única
+        fonte do número é o próprio vídeo, o número não foi conferido por
+        ninguém.
+      </p>
+
+      <h2><span aria-hidden="true">☐</span> 3. Confere preço e regra na página oficial</h2>
+      <p>
+        "Grátis" em vídeo costuma significar teste de 7 dias, plano com
+        limite escondido ou preço em dólar sem imposto. Na página oficial de
+        preços, procura: quanto custa por mês, o que o plano grátis
+        realmente libera e se precisa de cartão pra começar.
+      </p>
+
+      <h2><span aria-hidden="true">☐</span> 4. Faz a conta que o vídeo não faz</h2>
+      <p>
+        Número grande sem conta é enfeite. Pergunta: esse valor é por mês ou
+        acumulado? É faturamento ou lucro? Quantas vendas, clientes ou horas
+        seriam necessárias pra chegar nele? Um exemplo real nosso: um vídeo
+        dizia que um livro de colorir feito com IA tinha rendido mais de
+        US$ 125 mil. Fazendo a conta — 60% de royalty sobre US$ 9,99, menos
+        o custo de impressão — sobram uns US$ 2,44 por cópia. E os "12.612"
+        do vídeo eram avaliações do livro, não cópias vendidas.
+      </p>
+
+      <h2><span aria-hidden="true">☐</span> 5. Testa a rota grátis, se ela existe</h2>
+      <p>
+        Quase toda ferramenta de IA tem plano grátis ou teste sem cartão.
+        Cria a conta, tenta fazer exatamente o que o vídeo fez e cronometra.
+        Se em 20 minutos você não chegou nem perto do resultado mostrado, o
+        vídeo provavelmente usou plano pago, edição ou sorte.
+      </p>
+
+      <h2><span aria-hidden="true">☐</span> 6. Pergunta quem lucra com o seu clique</h2>
+      <p>
+        O vídeo termina pedindo pra comentar uma palavra, entrar num grupo
+        ou clicar num link? Isso é funil de venda: o conteúdo é a isca, o
+        produto é um curso, uma comunidade paga ou uma ferramenta com
+        comissão pra quem indicou. Não significa que tudo é mentira —
+        significa que quem fala ganha dinheiro se você acreditar. Pesa a
+        promessa com isso em mente.
+      </p>
+
+      <h2><span aria-hidden="true">☐</span> 7. Procura a letra miúda</h2>
+      <p>
+        Licença de uso comercial, limite de créditos por dia, marca d'água,
+        país que não pode usar, dado seu que vira treino do modelo. A letra
+        miúda fica nos termos de uso e na página de preços — e é onde mora
+        a diferença entre "funciona" e "funciona pra você".
+      </p>
+
+      <p class="regra">
+        <strong>Regra rápida:</strong> promessa boa sobrevive a estas 7
+        checagens. Promessa que precisa de pressa ("só hoje", "antes que
+        apaguem") geralmente não sobrevive à segunda.
+      </p>
+
+      <p>
+        Quer que a gente faça essas checagens por você? Toda semana o guia
+        da Firmiano's AI confere o que viralizou sobre IA — preço, promessa
+        e letra miúda — e conta o que é real, o que é exagero e o que fazer
+        primeiro. <a href="/#newsletter-form">Assina o guia semanal na página inicial</a>.
+      </p>
+
+      <p class="nota">
+        Checklist gratuito da newsletter Firmiano's AI. Pode compartilhar
+        com quem vive recebendo vídeo milagroso no WhatsApp — o endereço
+        desta página é firmianos-ai.pages.dev/checklist/
+      </p>
+    </div>
+  </section>
+</BaseLayout>
+
+<style>
+  .checklist h2 {
+    font-size: var(--text-xl);
+    line-height: var(--leading-snug);
+    margin: var(--space-5) 0 var(--space-2);
+  }
+  .checklist .regra {
+    border-top: 1px solid var(--color-rule);
+    border-bottom: 1px solid var(--color-rule);
+    padding: var(--space-3) 0;
+    margin: var(--space-6) 0 var(--space-4);
+  }
+  .checklist .nota {
+    color: var(--color-muted);
+    font-size: var(--text-sm);
+  }
+  @media print {
+    :global(.site-header),
+    :global(footer),
+    :global(.skip-link) {
+      display: none;
+    }
+    .checklist h2 {
+      break-after: avoid;
+    }
+    .checklist p {
+      break-inside: avoid;
+    }
+  }
+</style>
