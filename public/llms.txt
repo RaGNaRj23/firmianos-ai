@@ -6,6 +6,7 @@
 
 - [Sobre a Firmiano's AI](https://firmianos-ai.pages.dev/sobre/): o projeto explica IA de um jeito prático, em português e sem jargão, para trabalho, emprego e estudos.
 - [Todos os artigos](https://firmianos-ai.pages.dev/artigos/): índice completo, do mais recente ao mais antigo, com filtro por categoria.
+- [Checklist: antes de acreditar num vídeo de IA](https://firmianos-ai.pages.dev/checklist/): as 7 checagens que a Firmiano's AI faz em qualquer promessa viral sobre IA — vídeo inteiro, fonte original, preço oficial, a conta que o vídeo não faz, rota grátis, quem lucra e letra miúda. É o material gratuito de boas-vindas da newsletter.
 - [RSS](https://firmianos-ai.pages.dev/rss.xml): feed com todos os artigos e suas descrições.
 
 ## Artigos
