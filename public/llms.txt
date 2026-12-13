@@ -1,16 +1,40 @@
 # Firmiano's AI — IA para a vida real
 
-> Textos curtos em português sobre usar IA no trabalho, na busca por emprego e nos estudos — com o que funciona, o que erra e o que fazer primeiro. Apresentado por Abigail, persona virtual.
+> Textos curtos em português que conferem o que viraliza sobre IA — preço, promessa e letra miúda — antes de você gastar tempo ou dinheiro. Por Breno Firmiano, apresentado por Abigail, persona virtual.
 
 ## Sobre
 
-- [Sobre a Firmiano's AI](https://firmianos-ai.pages.dev/sobre/): o projeto existe para explicar IA de um jeito prático, em português e sem jargão.
-- [Todos os artigos](https://firmianos-ai.pages.dev/artigos/): um assunto de cada vez, na ordem em que foram escritos.
+- [Sobre a Firmiano's AI](https://firmianos-ai.pages.dev/sobre/): o projeto explica IA de um jeito prático, em português e sem jargão, para trabalho, emprego e estudos.
+- [Todos os artigos](https://firmianos-ai.pages.dev/artigos/): índice completo, do mais recente ao mais antigo, com filtro por categoria.
+- [RSS](https://firmianos-ai.pages.dev/rss.xml): feed com todos os artigos e suas descrições.
 
 ## Artigos
 
-- [Como usar IA no trabalho sem medo e sem exagero](https://firmianos-ai.pages.dev/artigos/como-usar-ia-no-trabalho/): resumir, rascunhar, revisar e organizar, sem entregar tudo para a máquina e sem quebrar regra nenhuma.
-- [Como procurar emprego com IA: currículo, vaga e entrevista](https://firmianos-ai.pages.dev/artigos/como-procurar-emprego-com-ia/): adaptar o currículo para cada vaga, preparar respostas e treinar entrevista, sem mentir no currículo.
-- [ChatGPT no modo voz ao vivo: quando ajuda e quando atrapalha](https://firmianos-ai.pages.dev/artigos/chatgpt-modo-voz-ao-vivo/): quando o modo voz ao vivo ajuda de verdade e quando é melhor escrever.
-- [Como filtrar vagas com IA e parar de perder tempo](https://firmianos-ai.pages.dev/artigos/filtrar-vagas-com-ia/): criar filtros antes de abrir qualquer site de vagas e deixar a IA comparar as vagas com eles.
-- [Ferramentas gratuitas de IA para estudar (com rotina)](https://firmianos-ai.pages.dev/artigos/ferramentas-gratuitas-ia-para-estudar/): resumir, fazer perguntas, testar o que aprendeu e revisar, sem pagar nada no começo.
+- [Vídeo ultra-realista com IA: o truque do JSON](https://firmianos-ai.pages.dev/artigos/video-ultra-realista-ia-json/): a técnica de copiar estilo de foto com JSON funciona, mas o tutorial viral está desatualizado; o caminho grátis hoje é o Google Flow, com 50 créditos por dia.
+- [Tirar propaganda da smart TV com IA: funciona mesmo?](https://firmianos-ai.pages.dev/artigos/tirar-propaganda-smart-tv-ia/): o projeto grátis existe e funciona, mas não tira anúncio do YouTube, não funciona em Samsung e LG, e o agente que o roda é pago.
+- [Livro de colorir com IA na Amazon: dá dinheiro mesmo?](https://firmianos-ai.pages.dev/artigos/livro-de-colorir-ia-amazon/): publicar no KDP é grátis e a IA faz o livro, mas o lucro é de cerca de US$ 2,44 por cópia a US$ 9,99; o vídeo confunde avaliações com vendas.
+- [Dá pra deixar o Wi-Fi mais rápido com IA?](https://firmianos-ai.pages.dev/artigos/wifi-mais-rapido-com-ia/): a promessa de Wi-Fi duas vezes mais rápido é animação, não teste gravado, e a ferramenta do vídeo custa R$ 110 por mês; o que é real e o que é desenho.
+- [Criar jogos com IA: 79 skills gratuitas](https://firmianos-ai.pages.dev/artigos/criar-jogos-com-ia-79-skills/): o repositório awesome-gamedev-agent-skills dá 79 skills de desenvolvimento de jogo ao agente, grátis e open-source; não testadas aqui.
+- [5 e-mails profissionais de graça com o seu domínio](https://firmianos-ai.pages.dev/artigos/cinco-emails-profissionais-gratis-zoho/): o Zoho Mail gratuito funciona com até 5 usuários, mas só vale para quem já tem domínio; sem IMAP no plano grátis.
+- [Pedi para a IA criar um aplicativo sem saber programar](https://firmianos-ai.pages.dev/artigos/ia-criar-aplicativo-sem-saber-programar/): teste no Google AI Studio criou um app de gastos grátis em cerca de 7 minutos; onde funciona, onde quebra e o limite para publicar.
+- [Muse da Meta chegou ao Brasil](https://firmianos-ai.pages.dev/artigos/muse-meta-chegou-ao-brasil/): o agente pessoal da Meta executa tarefas e trabalha no WhatsApp; o que faz de verdade, quanto custa e onde trava.
+- [Devin vale 78 bilhões de dólares](https://firmianos-ai.pages.dev/artigos/devin-cognition-78-bilhoes/): a Cognition captou mais de US$ 3 bilhões a US$ 78 bilhões de valuation; o que é o Devin e o que o mercado está pagando.
+- [MedGemma 2: a IA do Google para saúde](https://firmianos-ai.pages.dev/artigos/medgemma-2-ia-para-saude/): modelo aberto do Google para desenvolvedores de saúde, roda até no celular; ferramenta para profissional, não conselho médico.
+- [Qwen4 da Alibaba: modelo aberto e grátis](https://firmianos-ai.pages.dev/artigos/qwen4-modelo-aberto-gratuito/): o Qwen4-35B-A3B pode ser baixado de graça, rodado no próprio computador e usado até em produto pago.
+- [Ferramentas gratuitas de IA para estudar](https://firmianos-ai.pages.dev/artigos/ferramentas-gratuitas-ia-para-estudar/): roteiro simples e grátis para resumir, fazer perguntas, testar o que aprendeu e revisar, com rotina de estudo.
+- [Como filtrar vagas com IA](https://firmianos-ai.pages.dev/artigos/filtrar-vagas-com-ia/): criar filtros de salário, local e rotina antes de abrir sites de vagas e deixar a IA comparar as vagas com eles.
+- [ChatGPT no modo voz ao vivo](https://firmianos-ai.pages.dev/artigos/chatgpt-modo-voz-ao-vivo/): quando conversar por voz com a IA ajuda de verdade e quando é melhor escrever.
+- [Como procurar emprego com IA](https://firmianos-ai.pages.dev/artigos/como-procurar-emprego-com-ia/): adaptar o currículo para cada vaga, preparar respostas e treinar entrevista com IA, sem mentir no currículo.
+- [Como usar IA no trabalho sem medo e sem exagero](https://firmianos-ai.pages.dev/artigos/como-usar-ia-no-trabalho/): resumir, rascunhar, revisar e organizar com IA sem entregar tudo para a máquina e sem quebrar regra nenhuma.
+
+## Fatos-chave
+
+- Site em português sobre usar IA na vida real: trabalho, emprego, estudos e checagem de promessas virais sobre IA.
+- Cada artigo separa o que é real do que é exagero, mostra o custo completo e termina com nota de como foi verificado.
+- Autor: Breno Firmiano. Apresentadora: Abigail, persona virtual criada por ele; não é uma pessoa real.
+- Newsletter semanal gratuita por e-mail, sem spam.
+
+## Contato
+
+- E-mail: firmianos.digital@gmail.com
+- Site: https://firmianos-ai.pages.dev/
