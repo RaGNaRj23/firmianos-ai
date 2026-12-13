@@ -1,14 +1,22 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-  <url><loc>https://firmianos-ai.pages.dev/</loc><changefreq>weekly</changefreq><priority>1.0</priority></url>
-  <url><loc>https://firmianos-ai.pages.dev/artigos/</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://firmianos-ai.pages.dev/</loc><lastmod>2026-12-11</lastmod><changefreq>weekly</changefreq><priority>1.0</priority></url>
+  <url><loc>https://firmianos-ai.pages.dev/artigos/</loc><lastmod>2026-12-11</lastmod><changefreq>weekly</changefreq><priority>0.8</priority></url>
   <url><loc>https://firmianos-ai.pages.dev/sobre/</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
-  <url><loc>https://firmianos-ai.pages.dev/artigos/como-usar-ia-no-trabalho/</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
-  <url><loc>https://firmianos-ai.pages.dev/artigos/como-procurar-emprego-com-ia/</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
-  <url><loc>https://firmianos-ai.pages.dev/artigos/chatgpt-modo-voz-ao-vivo/</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
-  <url><loc>https://firmianos-ai.pages.dev/artigos/filtrar-vagas-com-ia/</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
-  <url><loc>https://firmianos-ai.pages.dev/artigos/ferramentas-gratuitas-ia-para-estudar/</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
-  <url><loc>https://firmianos-ai.pages.dev/artigos/qwen4-modelo-aberto-gratuito/</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
-  <url><loc>https://firmianos-ai.pages.dev/artigos/medgemma-2-ia-para-saude/</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
-  <url><loc>https://firmianos-ai.pages.dev/artigos/devin-cognition-78-bilhoes/</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://firmianos-ai.pages.dev/artigos/como-usar-ia-no-trabalho/</loc><lastmod>2026-12-03</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://firmianos-ai.pages.dev/artigos/como-procurar-emprego-com-ia/</loc><lastmod>2026-12-03</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://firmianos-ai.pages.dev/artigos/chatgpt-modo-voz-ao-vivo/</loc><lastmod>2026-12-03</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://firmianos-ai.pages.dev/artigos/filtrar-vagas-com-ia/</loc><lastmod>2026-12-03</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://firmianos-ai.pages.dev/artigos/ferramentas-gratuitas-ia-para-estudar/</loc><lastmod>2026-12-03</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://firmianos-ai.pages.dev/artigos/qwen4-modelo-aberto-gratuito/</loc><lastmod>2026-12-06</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://firmianos-ai.pages.dev/artigos/medgemma-2-ia-para-saude/</loc><lastmod>2026-12-06</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://firmianos-ai.pages.dev/artigos/devin-cognition-78-bilhoes/</loc><lastmod>2026-12-06</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://firmianos-ai.pages.dev/artigos/muse-meta-chegou-ao-brasil/</loc><lastmod>2026-12-08</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://firmianos-ai.pages.dev/artigos/ia-criar-aplicativo-sem-saber-programar/</loc><lastmod>2026-12-08</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://firmianos-ai.pages.dev/artigos/cinco-emails-profissionais-gratis-zoho/</loc><lastmod>2026-12-10</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://firmianos-ai.pages.dev/artigos/criar-jogos-com-ia-79-skills/</loc><lastmod>2026-12-10</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://firmianos-ai.pages.dev/artigos/wifi-mais-rapido-com-ia/</loc><lastmod>2026-12-11</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://firmianos-ai.pages.dev/artigos/livro-de-colorir-ia-amazon/</loc><lastmod>2026-12-11</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://firmianos-ai.pages.dev/artigos/tirar-propaganda-smart-tv-ia/</loc><lastmod>2026-12-11</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://firmianos-ai.pages.dev/artigos/video-ultra-realista-ia-json/</loc><lastmod>2026-12-11</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
 </urlset>
