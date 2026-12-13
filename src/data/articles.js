@@ -52,7 +52,7 @@ export const articles = [
   },
   {
     slug: 'qwen4-modelo-aberto-gratuito',
-    title: 'Qwen4 da Alibaba: um modelo forte, aberto e grátis para usar do seu jeito',
+    title: 'Qwen4 da Alibaba: modelo aberto e grátis para baixar e rodar no seu computador',
     description:
       'O Qwen4-35B-A3B é o primeiro modelo aberto da nova família Qwen4: dá para baixar de graça, rodar no seu computador e até usar em produto pago.',
     date: '2026-12-06',

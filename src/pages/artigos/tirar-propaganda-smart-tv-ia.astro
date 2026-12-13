@@ -65,25 +65,26 @@ const schema = JSON.stringify({
         TV Android tem a mesma ponte de depuração (ADB) do celular, então dá para
         desligar os apps do fabricante por Wi-Fi, sem root e sem cabo. O projeto é
         um prompt mais alguns scripts: o agente faz backup de tudo, desativa o
-        bloat com o comando `pm disable-user` — nada é desinstalado — e instala um
-        launcher limpo estilo Apple TV, de uns 572 KB, sem permissão de rede. E a
-        restauração existe mesmo: um script desfaz cada mudança.
+        bloat — os apps que o fabricante empurra — com o comando `pm disable-user`,
+        sem desinstalar nada, e instala um launcher limpo estilo Apple TV, de uns
+        572 KB, sem permissão de rede. E a restauração existe mesmo: um script
+        desfaz cada mudança.
       </p>
       <h2 id="o-que-o-video-nao-conta">O que o vídeo não conta</h2>
       <p>
         Primeiro, "todas as propagandas" não é bem assim. O projeto tira os anúncios
-        da tela inicial, as fileiras patrocinadas e a telemetria — mas não tira o
-        anúncio de dentro dos aplicativos. O anúncio do YouTube continua lá. Segundo,
-        "é só colar um prompt" esconde os pré-requisitos: um computador no mesmo
-        Wi-Fi da TV, acesso ao Claude Code e ativar o modo desenvolvedor com a
-        depuração USB na TV. O projeto é grátis, mas o Claude Code não é: ele vem
-        dentro dos planos pagos do Claude — Pro por US$ 20 por mês, uns R$ 114 na
-        cotação de hoje, Max por US$ 100 e Ultra por US$ 200. O plano grátis do
-        Claude não inclui o Claude Code. O projeto também aceita outros agentes,
-        como Codex, Gemini CLI e DeepSeek Harness, mas todos precisam de um
-        computador — não dá para fazer só com o celular. Terceiro, a tela inicial
-        limpa não é mágica: o launcher novo é simples de propósito, e quem gosta
-        das recomendações da tela inicial vai sentir falta delas.
+        da tela inicial, as fileiras patrocinadas e a telemetria, o rastreamento de
+        uso que a TV manda para o fabricante — mas não tira o anúncio de dentro dos
+        aplicativos. O anúncio do YouTube continua lá. Segundo, "é só colar um
+        prompt" esconde os pré-requisitos: um computador no mesmo Wi-Fi da TV,
+        acesso ao Claude Code e ativar o modo desenvolvedor com a depuração USB na
+        TV. O projeto é grátis, mas o Claude Code não é: ele vem dentro dos planos
+        pagos do Claude — Pro por US$ 20 por mês, uns R$ 114 na cotação de hoje, Max
+        por US$ 100 e Ultra por US$ 200. O plano grátis do Claude não inclui o
+        Claude Code. O projeto também aceita outros agentes, como Codex, Gemini CLI
+        e DeepSeek Harness, mas todos precisam de um computador — não dá para fazer
+        só com o celular. Terceiro, o launcher novo é simples de propósito: quem
+        gosta das recomendações da tela inicial vai sentir falta delas.
       </p>
       <h2 id="rota-1-com-agente-cleanyourtv">Rota 1: com agente — CleanYourTV</h2>
       <p>
@@ -117,15 +118,15 @@ const schema = JSON.stringify({
         rede ligados; 3) abra o TVSlim no mesmo Wi-Fi: ele encontra a TV sozinho,
         mostra o que está instalado com descrição, nível de risco e efeitos de cada
         pacote, e você escolhe um perfil pronto — anúncios e telemetria, por exemplo
-        — e clica em aplicar. O TVSlim recusa os pacotes que causariam boot loop ou
-        quebrariam o controle remoto, e tudo é registrado com o comando que desfaz:
-        "restaurar tudo" leva a TV de volta ao que era, em um clique. Ele também
-        troca a tela inicial por um launcher limpo, como o Projectivy ou o
-        StartLight, e reaplica as suas escolhas depois de uma atualização do
-        sistema, quando a TV costuma religar os anúncios. Dois avisos: o instalador
-        do Windows não tem certificado pago, então o SmartScreen pode avisar na
-        primeira vez; e o aplicativo de Android não está na Play Store — baixe só
-        da página do GitHub do projeto.
+        — e clica em aplicar. O TVSlim recusa os pacotes que causariam boot loop —
+        a TV reiniciando sem parar — ou quebrariam o controle remoto, e tudo é
+        registrado com o comando que desfaz: "restaurar tudo" leva a TV de volta ao
+        que era, em um clique. Ele também troca a tela inicial por um launcher
+        limpo, como o Projectivy ou o StartLight, e reaplica as suas escolhas depois
+        de uma atualização do sistema, quando a TV costuma religar os anúncios. Dois
+        avisos: o instalador do Windows não tem certificado pago, então o
+        SmartScreen pode avisar na primeira vez; e o aplicativo de Android não está
+        na Play Store — baixe só da página do GitHub do projeto.
       </p>
       <h2 id="quais-tvs-funcionam">Quais TVs funcionam</h2>
       <p>
@@ -142,17 +143,17 @@ const schema = JSON.stringify({
       <h2 id="os-riscos">Os riscos</h2>
       <p>
         O risco maior é o agente desligar um pacote que a TV precisa: uma pessoa
-        brickou a TV fazendo isso com o Claude, segundo o TechCrunch. Por isso o
-        projeto desativa em lotes pequenos e pede para guardar o restore — e por
-        isso a rota 2, com as travas do TVSlim, é mais segura para quem nunca mexeu
-        com ADB. O segundo risco é deixar a depuração de rede ligada depois de
-        terminar: com a porta aberta, qualquer aparelho na sua rede pode falar com
-        a TV — feche a depuração quando acabar. O terceiro é confiar em código sem
-        ler: o projeto é open-source e auditável, mas forks e cópias com outro nome
-        podem ter malware — baixe só do repositório oficial, e leia o que o script
-        vai fazer antes de rodar. E o quarto é a garantia: mexer em pacote de
-        sistema pode ser motivo para a assistência negar garantia — se a TV ainda
-        está na garantia, pense duas vezes.
+        brickou a TV — deixou ela inutilizável — fazendo isso com o Claude, segundo
+        o TechCrunch. Por isso o projeto desativa em lotes pequenos e pede para
+        guardar o restore — e por isso a rota 2, com as travas do TVSlim, é mais
+        segura para quem nunca mexeu com ADB. O segundo risco é deixar a depuração
+        de rede ligada depois de terminar: com a porta aberta, qualquer aparelho na
+        sua rede pode falar com a TV — feche a depuração quando acabar. O terceiro é
+        confiar em código sem ler: o projeto é open-source e auditável, mas forks e
+        cópias com outro nome podem ter malware — baixe só do repositório oficial, e
+        leia o que o script vai fazer antes de rodar. E o quarto é a garantia: mexer
+        em pacote de sistema pode ser motivo para a assistência negar garantia — se a
+        TV ainda está na garantia, pense duas vezes.
       </p>
       <h2 id="vale-a-pena">Vale a pena?</h2>
       <p>
@@ -161,9 +162,9 @@ const schema = JSON.stringify({
         mesma rede? A rota 1 faz tudo sozinha em uns 15 minutos. Não tem? A rota 2,
         com o TVSlim, faz a mesma limpeza com botões, de graça e com travas de
         segurança. Só não espere milagre: o anúncio de dentro dos aplicativos
-        continua, e a TV não fica mais rápida por mágica — fica mais leve porque
-        tem menos coisa rodando em segundo plano. Comece com backup e restore na
-        mão, e feche a depuração quando terminar.
+        continua, e a TV não ganha velocidade do nada — fica mais leve porque tem
+        menos coisa rodando em segundo plano. Comece com backup e restore na mão, e
+        feche a depuração quando terminar.
       </p>
       <p>
         Resumo em uma frase: tirar propaganda da smart TV com IA funciona de verdade,
