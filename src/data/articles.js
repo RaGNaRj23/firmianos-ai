@@ -103,7 +103,7 @@ export const articles = [
       'O Muse é o agente pessoal de IA da Meta e chegou ao Brasil em 3 de dezembro. Ele não só responde: ele executa tarefas, compara preços e trabalha no WhatsApp. Veja o que ele faz de verdade, quanto custa e onde ele trava.',
     date: '2026-12-08',
     category: 'Ferramentas',
-    updated: '2026-12-11',
+    updated: '2026-12-15',
     minutes: 6,
     excerpt:
       'Um agente que executa tarefas em vez de só responder: compara preço, acompanha pedido e trabalha no WhatsApp. Grátis com limite, com planos pagos em dólar.',
@@ -112,10 +112,10 @@ export const articles = [
     slug: 'ia-criar-aplicativo-sem-saber-programar',
     title: 'Pedi para a IA criar um aplicativo sem saber programar — funcionou?',
     description:
-      'Três canais testaram na mesma semana IAs que criam aplicativos a partir de um pedido em texto — e testamos no Google AI Studio: um app de controle de gastos, de graça, em cerca de 7 minutos. Veja o que funciona, onde quebra e o limite na hora de publicar.',
+      'Toda semana aparece um vídeo prometendo um aplicativo pronto a partir de um pedido em texto. A gente testou no Google AI Studio: um app de controle de gastos, de graça, em cerca de 7 minutos. Veja o que funciona, onde quebra e o limite na hora de publicar.',
     date: '2026-12-08',
     category: 'Ferramentas',
-    updated: '2026-12-11',
+    updated: '2026-12-15',
     minutes: 7,
     excerpt:
       'Testei de verdade: um app de controle de gastos, de graça, em 7 minutos. Funciona — com um limite honesto na hora de publicar.',
@@ -124,10 +124,10 @@ export const articles = [
     slug: 'cinco-emails-profissionais-gratis-zoho',
     title: '5 e-mails profissionais de graça, com o seu domínio: o Zoho Mail gratuito funciona — mas tem um porém',
     description:
-      'Bruno Medeiros ensina a criar até 5 e-mails profissionais grátis com o seu domínio, usando o plano gratuito do Zoho Mail e o DNS da Cloudflare. Conferimos o vídeo inteiro e o plano no site oficial da Zoho: funciona, mas só vale para quem já tem domínio.',
+      'Toda semana aparece um vídeo prometendo e-mail profissional grátis, sem hospedagem. Conferimos no site oficial da Zoho: o plano gratuito existe e funciona, mas só vale para quem já tem domínio. Veja a conta completa.',
     date: '2026-12-10',
     category: 'Ferramentas',
-    updated: '2026-12-11',
+    updated: '2026-12-15',
     minutes: 6,
     excerpt:
       'E-mail profissional com o seu domínio, de graça para sempre, é real — mas o preço de entrada é o domínio, e o preço da rotina é ler o e-mail num aplicativo separado.',
@@ -136,10 +136,10 @@ export const articles = [
     slug: 'criar-jogos-com-ia-79-skills',
     title: 'Criar jogos com IA: 79 skills gratuitas ensinam o seu agente a pensar como desenvolvedor de jogo',
     description:
-      'O Claude programa, mas não pensa como desenvolvedor de jogo. O repositório awesome-gamedev-agent-skills dá ao seu agente 79 skills de desenvolvimento de jogo — Unity, Unreal, Roblox, Godot e mais — e um roteador que escolhe a skill certa sozinho. É grátis, open-source, e o link é público.',
+      'Toda semana aparece um vídeo mostrando um agente de IA sofrendo para fazer um jogo — e prometendo o atalho. O atalho existe: um repositório gratuito com 79 skills de desenvolvimento de jogo e um roteador que escolhe a certa sozinho. O link é público, sem comentar nada.',
     date: '2026-12-10',
     category: 'Ferramentas',
-    updated: '2026-12-11',
+    updated: '2026-12-15',
     minutes: 6,
     excerpt:
       '79 skills gratuitas e um roteador que fazem o seu agente de código trabalhar como um estúdio de jogos — de graça, com o link aberto, sem precisar comentar nada.',
@@ -148,10 +148,10 @@ export const articles = [
     slug: 'wifi-mais-rapido-com-ia',
     title: 'Dá pra deixar o Wi-Fi mais rápido com IA? O que é real e o que é desenho',
     description:
-      'Um vídeo em pixel art com 77 mil curtidas promete que o Claude Code deixa seu Wi-Fi duas vezes mais rápido e expulsa invasores da rede. A promessa é real em parte — e a parte que não é está no que o vídeo não mostra: ele é uma animação, não um teste gravado, e a ferramenta custa R$ 110 por mês.',
+      'Toda semana aparece um vídeo prometendo que a IA deixa seu Wi-Fi duas vezes mais rápido e expulsa invasores da rede. O diagnóstico é real — o número dobrado, nem sempre. Veja o que funciona, quanto custa a ferramenta do vídeo e como fazer de graça.',
     date: '2026-12-11',
     category: 'Ferramentas',
-    updated: '2026-12-11',
+    updated: '2026-12-15',
     minutes: 6,
     excerpt:
       'IA deixa o Wi-Fi mais rápido quando o problema é a sua rede local — mas o vídeo é uma animação, os números são ilustrativos e o diagnóstico completo sai de graça, sem pagar assinatura.',
@@ -160,10 +160,10 @@ export const articles = [
     slug: 'livro-de-colorir-ia-amazon',
     title: 'Livro de colorir com IA na Amazon: dá dinheiro mesmo?',
     description:
-      'Um vídeo com 29 mil curtidas promete mais de US$ 125 mil vendendo livros de colorir feitos com IA na Amazon. A promessa tem uma parte real — o KDP existe, é de graça e a IA faz o livro — e uma parte que não fecha na conta: o número de vendas do vídeo não é de vendas, e o autor não fica com o preço cheio.',
+      'Toda semana aparece um vídeo prometendo dezenas de milhares de dólares com livros de colorir feitos por IA na Amazon. O KDP existe e publicar é de graça — mas a conta do vídeo não fecha: num livro de US$ 9,99, sobram uns US$ 2,44 por cópia. Veja as duas rotas e a realidade de vendas.',
     date: '2026-12-11',
     category: 'Ferramentas',
-    updated: '2026-12-11',
+    updated: '2026-12-15',
     minutes: 8,
     excerpt:
       'Livro de colorir com IA na Amazon é um negócio real e de custo zero — mas o vídeo erra a conta, o lucro por cópia é de uns US$ 2,44, e o que decide se vende é o nicho, não a quantidade de livros.',
@@ -172,10 +172,10 @@ export const articles = [
     slug: 'tirar-propaganda-smart-tv-ia',
     title: 'Tirar propaganda da smart TV com IA: funciona mesmo?',
     description:
-      'Um vídeo viral promete tirar todas as propagandas da smart TV com um prompt no Claude Code, usando um projeto grátis de 52 mil estrelas. O projeto existe e funciona — mas não tira o anúncio do YouTube, não funciona em Samsung e LG, e o agente que roda o projeto é pago.',
+      'Toda semana aparece um vídeo prometendo tirar todas as propagandas da smart TV com um prompt de IA. O projeto existe e funciona — mas não tira o anúncio do YouTube, não funciona em Samsung e LG, e o agente do vídeo é pago. Veja as duas rotas, com e sem agente.',
     date: '2026-12-11',
     category: 'Ferramentas',
-    updated: '2026-12-11',
+    updated: '2026-12-15',
     minutes: 8,
     excerpt:
       'Um projeto grátis de 52 mil estrelas tira os anúncios da tela inicial da smart TV com um prompt — mas não tira o anúncio do YouTube, não funciona em Samsung e LG, e o agente que roda o projeto é pago.',
@@ -184,10 +184,10 @@ export const articles = [
     slug: 'video-ultra-realista-ia-json',
     title: 'Vídeo ultra-realista com IA: o truque do JSON (e o que mudou desde o tutorial)',
     description:
-      'Um tutorial viral ensina a criar vídeos ultra-realistas com IA copiando o estilo de uma foto com um código JSON. A técnica funciona de verdade — mas o tutorial está desatualizado: o app do Gemini não gera mais vídeo de graça, e o caminho grátis hoje é o Google Flow.',
+      'Toda semana aparece um tutorial prometendo vídeo ultra-realista com IA a partir de uma foto e um código JSON. A técnica funciona — mas o caminho grátis mudou de lugar: o app do Gemini não gera mais vídeo de graça, e hoje é o Google Flow. Veja as duas rotas atualizadas.',
     date: '2026-12-11',
     category: 'Ferramentas',
-    updated: '2026-12-11',
+    updated: '2026-12-15',
     minutes: 7,
     excerpt:
       'O truque do JSON copia o estilo de qualquer foto para a sua — mas o tutorial viral está desatualizado: o app do Gemini não gera mais vídeo de graça, e o caminho grátis hoje é o Google Flow.',

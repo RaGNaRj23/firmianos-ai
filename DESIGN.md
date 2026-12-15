@@ -56,8 +56,7 @@ marca no topo da home; o resto quieto. Única exceção ao "sem hero gigante".
 Frases curtas, uma ideia cada. Explicar todo termo de IA na 1ª vez,
 com exemplo concreto. Sem "mergulhe/desbloqueie/jornada/transforme".
 Sem número sem fonte. Sem depoimento inventado. Mostrar a tela real,
-dizer o que falhou. Autor assinado em cada post: Breno Firmiano,
-apresentado por Abigail.
+dizer o que falhou. Autor assinado em cada post: Breno Firmiano.
 
 ## Proibido (o agente não pode usar sem justificar por escrito)
 Gradiente roxo/azul, texto com gradiente, Inter, emoji como ícone,

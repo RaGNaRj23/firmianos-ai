@@ -1,7 +1,7 @@
 # Firmiano's AI — IA para a vida real
 
 Site estático em Astro, em português. Notícias, ferramentas e guias de
-IA para o dia a dia, apresentados pela Abigail, persona da Firmiano.
+IA para o dia a dia.
 
 ## Rodar local
 

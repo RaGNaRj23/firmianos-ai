@@ -5,10 +5,10 @@ const schema = JSON.stringify({
   '@context': 'https://schema.org',
   '@type': 'Article',
   headline: 'Pedi para a IA criar um aplicativo sem saber programar — funcionou?',
-  description: 'Três canais testaram na mesma semana IAs que criam aplicativos a partir de um pedido em texto — e a Abigail testou no Google AI Studio: um app de controle de gastos, de graça, em cerca de 7 minutos. Veja o que funciona, onde quebra e o limite na hora de publicar.',
+  description: 'Toda semana aparece um vídeo prometendo um aplicativo pronto a partir de um pedido em texto. A gente testou no Google AI Studio: um app de controle de gastos, de graça, em cerca de 7 minutos. Veja o que funciona, onde quebra e o limite na hora de publicar.',
   author: { '@type': 'Organization', name: "Firmiano's AI" },
   datePublished: '2026-12-08',
-  dateModified: '2026-12-08',
+  dateModified: '2026-12-15',
   mainEntityOfPage: { '@type': 'WebPage', '@id': 'https://firmianos-ai.pages.dev/artigos/ia-criar-aplicativo-sem-saber-programar/' },
   image: 'https://firmianos-ai.pages.dev/og-image.png',
   publisher: { '@type': 'Organization', name: "Firmiano's AI", logo: { '@type': 'ImageObject', url: 'https://firmianos-ai.pages.dev/favicon.svg' } },
@@ -17,7 +17,7 @@ const schema = JSON.stringify({
 
 <BaseLayout
   title="Pedi para a IA criar um aplicativo sem saber programar — funcionou? — Firmiano's AI"
-  description="Três canais testaram na mesma semana IAs que criam aplicativos a partir de um pedido em texto — e a Abigail testou no Google AI Studio: um app de controle de gastos, de graça, em cerca de 7 minutos. Veja o que funciona, onde quebra e o limite na hora de publicar."
+  description="Toda semana aparece um vídeo prometendo um aplicativo pronto a partir de um pedido em texto. A gente testou no Google AI Studio: um app de controle de gastos, de graça, em cerca de 7 minutos. Veja o que funciona, onde quebra e o limite na hora de publicar."
   schema={schema}
   current="/artigos/"
 >
@@ -26,108 +26,37 @@ const schema = JSON.stringify({
       <p class="toc-titulo">Neste artigo</p>
       <ol class="toc-lista">
         <li><a href="#como-funciona">Como funciona</a></li>
+        <li><a href="#duas-rotas-verificadas">Duas rotas verificadas</a></li>
         <li><a href="#o-que-funciona-de-verdade">O que funciona de verdade</a></li>
         <li><a href="#onde-quebra">Onde quebra</a></li>
         <li><a href="#como-testar-sem-se-frustrar">Como testar sem se frustrar</a></li>
         <li><a href="#o-teste-pratico-um-app-de-controle-de-gastos-de-graca-em-7-minutos">O teste prático: um app de controle de gastos, de graça, em 7 minutos</a></li>
+        <li><a href="#nota-de-verificacao">Nota de verificação</a></li>
       </ol>
     </nav>
     <article class="article">
-      <p class="meta">Ferramentas · 8 de dezembro de 2026 · Por Breno Firmiano, apresentado por Abigail · 7 min de leitura</p>
+      <p class="meta">Ferramentas · 8 de dezembro de 2026 · Por Breno Firmiano · 7 min de leitura · Atualizado em 15 de dezembro de 2026</p>
       <h1>Pedi para a IA criar um aplicativo sem saber programar — funcionou?</h1>
-      <p class="lead">
-        Testamos no Google AI Studio: um app de controle de gastos, de
-        graça, em cerca de 7 minutos, sem escrever código. Funcionou para
-        uso pessoal — e travou na hora de publicar para outras pessoas.
-        Na mesma semana, três canais testaram a mesma promessa de
-        descrever um aplicativo em texto e deixar a IA construir. Abaixo,
-        o que deu certo, o que quebrou e para que tipo de aplicativo isso
-        serve.
-      </p>
-      <p>
-        O Nerds de Negócios testou a ferramenta de criação de aplicativos
-        da Hostinger, a Hostinger Horizons, e criou um app de geladeira
-        inteligente: você diz os ingredientes que tem em casa e ele sugere
-        receitas. O Gustavo Campelo mostrou a novidade do Claude, que
-        agora transforma ferramentas criadas na conversa em aplicativos de
-        computador para Mac e Windows. E o ViktorKav mostrou 9 projetos
-        caseiros que viraram aplicativos. Nos três casos, o pedido em
-        texto virou um aplicativo que dá para abrir e testar.
-      </p>
+      <p class="note">Atualizado em 15 de dezembro de 2026 para tratar do padrão por trás desses vídeos, e não de vídeos específicos. O teste e os números abaixo são os da publicação original.</p>
+      <p class="lead">Toda semana aparece um vídeo prometendo a mesma coisa: descrever um aplicativo em texto, deixar a IA construir e sair usando — sem saber programar. A gente testou a promessa no Google AI Studio: um app de controle de gastos, de graça, em cerca de 7 minutos, sem escrever código. Funcionou para uso pessoal — e travou na hora de publicar para outras pessoas. Abaixo, o que deu certo, o que quebrou e para que tipo de aplicativo isso serve.</p>
+      <p>O cenário típico desses vídeos é parecido: um app de geladeira inteligente que sugere receita com o que tem em casa, uma ferramenta criada na conversa que vira aplicativo de computador, projetos caseiros que viram app. Nos três casos, o pedido em texto vira um aplicativo que dá para abrir e testar. A pergunta que importa é o que acontece depois do vídeo: quanto custa, onde erra e como publica.</p>
       <h2 id="como-funciona">Como funciona</h2>
-      <p>
-        A lógica é a mesma em todas essas ferramentas, e tem até um nome:
-        vibe coding. Você descreve o que quer em linguagem natural, por
-        exemplo:
-      </p>
-      <div class="prompt">
-        <div class="prompt-bar"><span class="prompt-dot"></span><span class="prompt-dot"></span><span class="prompt-dot"></span><span class="prompt-title">Pedido de exemplo</span></div>
-        <pre>um app de controle de gastos com login e um painel simples</pre>
-      </div>
-      <p>
-        A IA monta as telas, as funções e o banco de dados. Depois você
-        pede ajustes conversando: muda cor, adiciona um botão, corrige um
-        campo. Não precisa abrir editor de código em nenhum momento.
-      </p>
-      <p>
-        As mais conhecidas são Lovable, Bolt, Replit, v0, Google AI Studio
-        e Base44, além da Hostinger Horizons. Todas criam o aplicativo a
-        partir de um pedido em texto e deixam você levar o código gerado.
-        O Claude faz um caminho parecido, mas diferente: você cria uma
-        ferramenta interativa na conversa — um artefato — e instala como
-        aplicativo no Mac ou no Windows, com ícone e janela próprios. É um
-        recurso em beta, liberado desde 24 de novembro, em todos os planos
-        do Claude.
-      </p>
+      <p>A lógica é a mesma em todas essas ferramentas, e tem até um nome: vibe coding. Você descreve o que quer em linguagem natural, por exemplo:</p>
+      <blockquote><p>um app de controle de gastos com login e um painel simples</p></blockquote>
+      <p>A IA monta as telas, as funções e o banco de dados. Depois você pede ajustes conversando: muda cor, adiciona um botão, corrige um campo. Não precisa abrir editor de código em nenhum momento.</p>
+      <h2 id="duas-rotas-verificadas">Duas rotas verificadas</h2>
+      <h3>Rota 1: ferramentas que geram o aplicativo</h3>
+      <p>As mais conhecidas são Lovable, Bolt, Replit, v0, Google AI Studio e Base44, além da Hostinger Horizons. Todas criam o aplicativo a partir de um pedido em texto e deixam você levar o código gerado. Foi a rota do nosso teste, detalhado abaixo.</p>
+      <h3>Rota 2: ferramenta da conversa que vira aplicativo de computador</h3>
+      <p>O Claude faz um caminho parecido, mas diferente: você cria uma ferramenta interativa na conversa — um artefato — e instala como aplicativo no Mac ou no Windows, com ícone e janela próprios. É um recurso em beta, liberado desde 24 de novembro, em todos os planos do Claude. O uso da IA dentro do app conta nos limites do plano.</p>
       <h2 id="o-que-funciona-de-verdade">O que funciona de verdade</h2>
-      <p>
-        Funciona bem para aplicativos simples e de uso claro: controle de
-        gastos, lista de tarefas, catálogo de produtos, agendamento,
-        cardápio digital, painel de métricas, ferramenta interna de uma
-        equipe pequena. É o tipo de coisa que antes exigia contratar um
-        desenvolvedor ou aprender a programar — e agora pode sair de uma
-        conversa com a IA.
-      </p>
-      <p>
-        Funciona também como protótipo: você testa uma ideia, mostra para
-        os amigos ou para um cliente e descobre se vale a pena investir
-        mais antes de gastar dinheiro de verdade. Para validar ideia,
-        esse uso evita investir antes de saber se alguém quer o
-        aplicativo.
-      </p>
+      <p>Funciona bem para aplicativos simples e de uso claro: controle de gastos, lista de tarefas, catálogo de produtos, agendamento, cardápio digital, painel de métricas, ferramenta interna de uma equipe pequena. É o tipo de coisa que antes exigia contratar um desenvolvedor ou aprender a programar — e agora pode sair de uma conversa com a IA.</p>
+      <p>Funciona também como protótipo: você testa uma ideia, mostra para os amigos ou para um cliente e descobre se vale a pena investir mais antes de gastar dinheiro de verdade. Para validar ideia, esse uso evita investir antes de saber se alguém quer o aplicativo.</p>
       <h2 id="onde-quebra">Onde quebra</h2>
-      <p>
-        Primeiro, o que sai da IA é um aplicativo web — um app que roda no
-        navegador. Não é um aplicativo da Play Store. Lovable e Bolt
-        conseguem gerar versão para celular usando uma tecnologia chamada
-        Expo, mas isso já é um passo a mais, não o padrão.
-      </p>
-      <p>
-        Segundo, a IA erra. Ela pode criar um botão que não funciona, um
-        cálculo errado ou uma tela que trava. A própria Hostinger diz que a
-        ferramenta ainda está em fase inicial e que erros acontecem. Por
-        isso, testar tudo é parte do trabalho, não um detalhe: clique em
-        cada botão, cadastre dados de mentira e veja se o resultado faz
-        sentido antes de confiar.
-      </p>
-      <p>
-        Terceiro, tem coisa que a IA não resolve sozinha: pagamento de
-        verdade, dados de clientes, regras complicadas, loja virtual
-        completa, jogos. Para isso, o app gerado é um começo — e um
-        desenvolvedor precisa revisar antes de colocar no ar. E nunca
-        coloque dados reais de clientes ou informações de pagamento num
-        aplicativo gerado por IA sem revisão de alguém que entenda do
-        assunto.
-      </p>
-      <p>
-        Quarto, quase tudo é pago. A Hostinger Horizons precisa de um
-        plano de hospedagem da Hostinger, e o preço varia conforme o plano
-        — confira no site antes de assinar. A Lovable tem plano gratuito,
-        mas com poucos créditos por dia. O Claude permite instalar
-        aplicativos em todos os planos, mas o uso da IA dentro do app
-        conta nos limites do plano. Teste gratuito existe em quase todas,
-        mas com limite.
-      </p>
+      <p>Primeiro, o que sai da IA é um aplicativo web — um app que roda no navegador. Não é um aplicativo da Play Store. Lovable e Bolt conseguem gerar versão para celular usando uma tecnologia chamada Expo, mas isso já é um passo a mais, não o padrão.</p>
+      <p>Segundo, a IA erra. Ela pode criar um botão que não funciona, um cálculo errado ou uma tela que trava. A própria Hostinger diz que a ferramenta ainda está em fase inicial e que erros acontecem. Por isso, testar tudo é parte do trabalho, não um detalhe: clique em cada botão, cadastre dados de mentira e veja se o resultado faz sentido antes de confiar.</p>
+      <p>Terceiro, tem coisa que a IA não resolve sozinha: pagamento de verdade, dados de clientes, regras complicadas, loja virtual completa, jogos. Para isso, o app gerado é um começo — e um desenvolvedor precisa revisar antes de colocar no ar. E nunca coloque dados reais de clientes ou informações de pagamento num aplicativo gerado por IA sem revisão de alguém que entenda do assunto.</p>
+      <p>Quarto, quase tudo é pago. A Hostinger Horizons precisa de um plano de hospedagem da Hostinger, e o preço varia conforme o plano — confira no site antes de assinar. A Lovable tem plano gratuito, mas com poucos créditos por dia. Teste gratuito existe em quase todas, mas com limite. É essa letra miúda que o vídeo costuma pular.</p>
       <h2 id="como-testar-sem-se-frustrar">Como testar sem se frustrar</h2>
       <ol class="passos">
         <li>Escolha uma ideia pequena e útil, de preferência uma que você usaria toda semana — um controle de gastos, por exemplo.</li>
@@ -137,61 +66,14 @@ const schema = JSON.stringify({
         <li>Só publique ou compartilhe depois de testar tudo com dados de mentira. Se for cobrar por ele, peça revisão de um desenvolvedor antes.</li>
       </ol>
       <h2 id="o-teste-pratico-um-app-de-controle-de-gastos-de-graca-em-7-minutos">O teste prático: um app de controle de gastos, de graça, em 7 minutos</h2>
-      <p>
-        A gente testou de verdade, no Google AI Studio — gratuito, sem
-        cartão, com a conta Google já conectada. O pedido foi simples, em
-        português: um aplicativo de controle de gastos para o celular, com
-        descrição, valor em reais e categoria (Alimentação, Transporte,
-        Lazer, Contas e Outros), total do mês, lista de gastos e opção de
-        excluir. Dados salvos no navegador, botões grandes, layout simples.
-      </p>
-      <p>
-        A primeira tentativa falhou: "Permissão negada. Verifique as
-        permissões da sua conta e as configurações do projeto." Nenhum
-        arquivo foi gerado, sem explicação do que estava errado. Na
-        segunda tentativa, com o botão Retry, funcionou: em 2 minutos e 1
-        segundo a IA gerou o aplicativo — 12 arquivos, com o título
-        "Controle de Gastos". Do pedido ao app funcionando, foram cerca de
-        7 minutos no total. A IA ainda trouxe extras que não foram
-        pedidos: campo de data, filtro por categoria, navegação entre
-        meses e um gráfico de barras por categoria.
-      </p>
-      <p>
-        E o teste de uso foi com dados de mentira, mas de verdade: "Almoço",
-        R$ 25,90, Alimentação — salvo, total R$ 25,90, "1 gasto anotado".
-        Depois "Uber", R$ 15,00, Transporte — total R$ 40,90, conta certa,
-        resumo por categoria certo. Excluir o Uber trouxe o total de volta
-        para R$ 25,90, com aviso "Gasto excluído" e botão "Desfazer".
-        Fechar e abrir de novo manteve tudo salvo, total R$ 25,90. Tentar
-        cadastrar um gasto sem valor foi recusado: "Digite um valor em
-        reais maior que zero (ex: 25,50)."
-      </p>
-      <p>
-        Nem tudo foi liso. O preview ficou em branco duas vezes — logo
-        depois de gerar e ao trocar para a visualização de celular — e só
-        voltou com o botão "Reload the app". E tem um defeito de layout:
-        os botões de categoria e de filtro cortam o texto ("Alime…",
-        "Trans…") e é preciso rolar a linha para o lado para ler tudo.
-        Na visualização de celular, o app ficou usável: coluna estreita,
-        total, lista e o botão "+ Anotar gasto" bem visíveis.
-      </p>
-      <p>
-        O limite honesto apareceu na hora de publicar. Para outras pessoas
-        usarem o aplicativo, o botão "Publish" pediu configuração de
-        faturamento — "No billing setup", "You are not eligible for the
-        Starter Tier" — e o teste parou aí, sem configurar nada. O
-        compartilhamento padrão é restrito: só quem criou acessa. Ou seja:
-        para uso pessoal, dentro do AI Studio, funciona de graça e de
-        verdade. Para virar um aplicativo público, que outras pessoas
-        abrem e usam, esbarra numa etapa de faturamento. O app criado no
-        teste está aqui: <a href="https://aistudio.google.com/apps/97f02977-5cbe-42de-8efb-f8fae2b2052e">Controle de Gastos no Google AI Studio</a>.
-      </p>
-      <p>
-        Na prática: peça uma primeira versão pequena, teste com dados de
-        mentira e só confie depois de clicar em tudo. A IA monta o
-        aplicativo; a ideia, o teste e a decisão de publicar continuam
-        com você.
-      </p>
+      <p>A gente testou de verdade, no Google AI Studio — gratuito, sem cartão, com a conta Google já conectada. O pedido foi simples, em português: um aplicativo de controle de gastos para o celular, com descrição, valor em reais e categoria (Alimentação, Transporte, Lazer, Contas e Outros), total do mês, lista de gastos e opção de excluir. Dados salvos no navegador, botões grandes, layout simples.</p>
+      <p>A primeira tentativa falhou: “Permissão negada. Verifique as permissões da sua conta e as configurações do projeto.” Nenhum arquivo foi gerado, sem explicação do que estava errado. Na segunda tentativa, com o botão Retry, funcionou: em 2 minutos e 1 segundo a IA gerou o aplicativo — 12 arquivos, com o título “Controle de Gastos”. Do pedido ao app funcionando, foram cerca de 7 minutos no total. A IA ainda trouxe extras que não foram pedidos: campo de data, filtro por categoria, navegação entre meses e um gráfico de barras por categoria.</p>
+      <p>E o teste de uso foi com dados de mentira, mas de verdade: “Almoço”, R$ 25,90, Alimentação — salvo, total R$ 25,90, “1 gasto anotado”. Depois “Uber”, R$ 15,00, Transporte — total R$ 40,90, conta certa, resumo por categoria certo. Excluir o Uber trouxe o total de volta para R$ 25,90, com aviso “Gasto excluído” e botão “Desfazer”. Fechar e abrir de novo manteve tudo salvo, total R$ 25,90. Tentar cadastrar um gasto sem valor foi recusado: “Digite um valor em reais maior que zero (ex: 25,50).”</p>
+      <p>Nem tudo foi liso. O preview ficou em branco duas vezes — logo depois de gerar e ao trocar para a visualização de celular — e só voltou com o botão “Reload the app”. E tem um defeito de layout: os botões de categoria e de filtro cortam o texto (“Alime…”, “Trans…”) e é preciso rolar a linha para o lado para ler tudo. Na visualização de celular, o app ficou usável: coluna estreita, total, lista e o botão “+ Anotar gasto” bem visíveis.</p>
+      <p>O limite honesto apareceu na hora de publicar. Para outras pessoas usarem o aplicativo, o botão “Publish” pediu configuração de faturamento — “No billing setup”, “You are not eligible for the Starter Tier” — e o teste parou aí, sem configurar nada. O compartilhamento padrão é restrito: só quem criou acessa. Ou seja: para uso pessoal, dentro do AI Studio, funciona de graça e de verdade. Para virar um aplicativo público, que outras pessoas abrem e usam, esbarra numa etapa de faturamento.</p>
+      <p>Na prática: peça uma primeira versão pequena, teste com dados de mentira e só confie depois de clicar em tudo. A IA monta o aplicativo; a ideia, o teste e a decisão de publicar continuam com você.</p>
+      <h2 id="nota-de-verificacao">Nota de verificação</h2>
+      <p>Como foi verificado: a gente testou a rota 1 de verdade no Google AI Studio, com os tempos, valores de mentira e defeitos relatados acima, na publicação original de 8 de dezembro de 2026. A rota 2 e os limites das demais ferramentas foram conferidos nas páginas e anúncios das próprias empresas na mesma época. Não publicamos o aplicativo nem configuramos faturamento, então o custo de publicar não foi testado aqui. Preços e créditos gratuitos podem mudar; confira na página oficial antes de assinar.</p>
       <ArticleFooter url="https://firmianos-ai.pages.dev/artigos/ia-criar-aplicativo-sem-saber-programar/" title="Pedi para a IA criar um aplicativo sem saber programar — funcionou?"
         related={[
           { href: "/artigos/muse-meta-chegou-ao-brasil/", title: "Muse da Meta chegou ao Brasil: o que esse agente faz por você no WhatsApp", cat: "Ferramentas" },
