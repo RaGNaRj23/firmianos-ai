@@ -8,7 +8,6 @@ e servir de base para AdSense/afiliados depois. Não é loja, não é app.
 
 ## 2. Marca
 - Nome: Firmiano's AI. Slogan: IA para a vida real.
-- Persona apresentadora: Abigail (25-26, carioca). Breno não mostra o rosto.
 - Tom: direto, caloroso, prático. Sem promessa de dinheiro fácil,
   sem dica médica/financeira personalizada.
 
@@ -23,7 +22,7 @@ e servir de base para AdSense/afiliados depois. Não é loja, não é app.
 ## 4. Páginas (v1)
 - `/` — hero (1 H1 + subtítulo + 2 CTAs), últimos artigos, categorias,
   sobre resumido, FAQ, newsletter (form sem backend, só aviso).
-- `/sobre/` — quem é a Firmiano's AI, Abigail, Breno (sem rosto), método.
+- `/sobre/` — quem é a Firmiano's AI, método.
 - `/artigos/` — lista dos 5 artigos.
 - 5 artigos em `/artigos/<slug>/`, 600–900 palavras cada, pt-BR.
 
