@@ -1,0 +1,76 @@
+---
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import ArticleFooter from '../../components/ArticleFooter.astro';
+const schema = JSON.stringify({
+  '@context': 'https://schema.org',
+  '@type': 'Article',
+  headline: 'Agente do Gemini grátis: chegou — mas ainda não no Brasil',
+  description: 'Em 14 de dezembro de 2026, o Google lançou o novo agente do Gemini de graça, numa conversa contínua que executa tarefas em segundo plano. O porém: a aba Agent estreou só nos Estados Unidos, Canadá, Austrália e Coreia do Sul. No Brasil, o que já dá para usar sem pagar é o Gemini Live com tarefas e as Tarefas no Gemini. Veja as duas rotas, os limites e quanto custam os planos.',
+  author: { '@type': 'Organization', name: "Firmiano's AI" },
+  datePublished: '2026-12-16',
+  dateModified: '2026-12-16',
+  mainEntityOfPage: { '@type': 'WebPage', '@id': 'https://firmianos-ai.pages.dev/artigos/agente-gemini-gratis/' },
+  image: 'https://firmianos-ai.pages.dev/og-image.png',
+  publisher: { '@type': 'Organization', name: "Firmiano's AI", logo: { '@type': 'ImageObject', url: 'https://firmianos-ai.pages.dev/favicon.svg' } },
+});
+---
+
+<BaseLayout
+  title="Agente do Gemini grátis: chegou — mas ainda não no Brasil — Firmiano's AI"
+  description="Em 14 de dezembro de 2026, o Google lançou o novo agente do Gemini de graça, numa conversa contínua que executa tarefas em segundo plano. O porém: a aba Agent estreou só nos Estados Unidos, Canadá, Austrália e Coreia do Sul. No Brasil, o que já dá para usar sem pagar é o Gemini Live com tarefas e as Tarefas no Gemini. Veja as duas rotas, os limites e quanto custam os planos."
+  schema={schema}
+  current="/artigos/"
+>
+  <div class="wrap artigo-com-sumario">
+    <aside class="toc" aria-label="Neste artigo">
+      <p class="toc-title">Neste artigo</p>
+      <ol class="toc-lista">
+        <li><a href="#o-que-o-google-lancou">O que o Google lançou em 14 de dezembro</a></li>
+        <li><a href="#o-que-nao-chegou-ao-brasil">O que não chegou ao Brasil</a></li>
+        <li><a href="#rota-1-hoje-no-brasil-sem-pagar">Rota 1: hoje no Brasil, sem pagar</a></li>
+        <li><a href="#rota-2-o-que-muda-no-plano-pago">Rota 2: o que muda no plano pago</a></li>
+        <li><a href="#o-que-e-real-e-o-que-e-exagero">O que é real e o que é exagero</a></li>
+        <li><a href="#seguranca-e-privacidade">Segurança e privacidade: o agente lê a sua conta</a></li>
+        <li><a href="#vale-a-pena">Vale a pena?</a></li>
+        <li><a href="#nota-de-verificacao">Nota de verificação</a></li>
+      </ol>
+    </aside>
+    <article class="article">
+      <p class="meta">Ferramentas · 16 de dezembro de 2026 · Por Breno Firmiano · 7 min de leitura</p>
+      <h1>Agente do Gemini grátis: chegou — mas ainda não no Brasil</h1>
+      <p class="lead">Em 14 de dezembro de 2026, o Google lançou o novo agente do Gemini sem custo para quem pode usar: uma conversa contínua, na nova aba Agent, que responde pergunta rápida, acompanha seus planos e executa tarefas em segundo plano no Gmail, na Agenda, no Drive e na web. A parte que costuma sumir do título é o mapa: a aba Agent estreou só nos Estados Unidos, Canadá, Austrália e Coreia do Sul. Para o Brasil, o Google promete expansão no começo do ano que vem, sem data e sem lista de países. A boa notícia é que nem tudo ficou para depois — o Gemini Live com tarefas e as Tarefas no Gemini já funcionam aqui, também sem pagar.</p>
+      <h2 id="o-que-o-google-lancou">O que o Google lançou em 14 de dezembro</h2>
+      <p>São dois lançamentos no mesmo anúncio oficial do Google, e misturar os dois é o que gera a confusão. O primeiro é o <strong>novo agente do Gemini</strong>: em vez de abrir um chat novo para cada assunto, pergunta, plano e tarefa ficam numa conversa só, na aba Agent do app (celular, web, macOS e Windows). De manhã, ele monta um resumo com prioridades, conflitos de agenda e novidades da caixa de entrada; durante o dia, só avisa quando vale a pena — uma fatura vencendo, um compromisso marcado duas vezes, um e-mail urgente esperando resposta. Você acompanha o andamento na tela de Atividade, pode assumir o controle a qualquer momento e confirma ações importantes, como enviar mensagem ou concluir compra, com um toque ou por voz.</p>
+      <p>O segundo lançamento é o <strong>Gemini Live como agente</strong>: a conversa por voz passou a executar tarefas enquanto você fala, várias ao mesmo tempo, e continua trabalhando depois que você desliga ou bloqueia o celular, avisando quando o documento, a planilha, o rascunho de e-mail ou a pesquisa fica pronto. Dá para mostrar a câmera ou a tela e transformar o que está na frente em ação — comparar produtos e salvar as melhores opções num documento, por exemplo. Segundo o Google, essa parte saiu para Android e iOS, de graça, em mais de 70 idiomas e dialetos, onde o Gemini Live já está disponível — e o anúncio em português foi publicado no blog oficial brasileiro no mesmo dia.</p>
+      <h2 id="o-que-nao-chegou-ao-brasil">O que não chegou ao Brasil</h2>
+      <p>A aba Agent, que é a cara nova do produto, não está no Brasil. O anúncio oficial lista os quatro países de estreia e diz que a expansão para mais países começa no início do ano que vem. Não há data para o Brasil, não há promessa de português na estreia e não há atalho: <strong>assinar um plano pago não destrava a aba Agent aqui</strong>. Quem assinar hoje esperando o agente novo vai receber outra coisa — limites maiores e alguns recursos extras, que a gente detalha na rota 2 — mas não a conversa contínua proativa.</p>
+      <p>Também vale separar o nome antigo do novo. O Gemini Agent experimental de 2025, que estreou para assinantes do plano mais caro nos Estados Unidos, virou o recurso de <strong>Tarefas</strong> dentro do Gemini. É esse recurso, junto com o Live, que forma o que o brasileiro consegue usar hoje. O agente novo de dezembro é a camada seguinte: junta conversa e tarefas numa tela só e age por iniciativa própria, com os avisos proativos.</p>
+      <h2 id="rota-1-hoje-no-brasil-sem-pagar">Rota 1: hoje no Brasil, sem pagar</h2>
+      <p>A tabela oficial de limites do Google confirma: <strong>Tarefas no Gemini estão incluídas para quem não tem plano de IA</strong>, e a página de ajuda das Tarefas diz que o recurso vale onde os apps do Gemini funcionam, exceto Espaço Econômico Europeu, Nigéria, Suíça e Reino Unido — o Brasil não está na lista de exclusões. Os requisitos são três: ter 18 anos ou mais, usar uma Conta do Google pessoal (conta de trabalho ou escola não entra) e manter o Histórico do Gemini ativado. Com isso, dá para delegar tarefa de verdade: organizar a caixa de entrada resumindo e arquivando newsletters, monitorar preço de voo e hotel dentro do orçamento, pesquisar um tema com fontes e entregar o resultado em documento, planilha ou PDF.</p>
+      <p>Os passos nas Tarefas são: 1) abra o app do Gemini no celular ou acesse gemini.google.com; 2) toque em <strong>Tarefas</strong>, acima da caixa de texto; 3) descreva o objetivo e quando quer o resultado — pode ser um horário ou um evento, como “quando meu voo atrasar, me avise”; 4) acompanhe a conversa da tarefa, porque em algumas etapas ele pausa e pede que você assuma, por exemplo para fazer login num site. Dá para ter até <strong>15 tarefas rodando ao mesmo tempo</strong>, segundo a ajuda oficial.</p>
+      <p>No Gemini Live, o caminho é outro: 1) abra o app do Gemini no Android ou iOS; 2) toque no botão Live e comece a falar; 3) peça várias coisas de uma vez — achar um restaurante perto do próximo compromisso, responder um e-mail, criar um lembrete — e continue falando enquanto ele trabalha em paralelo; 4) se precisar, desligue: ele termina em segundo plano e notifica. Antes de enviar e-mail, editar documento compartilhado ou mexer num convite de agenda, o Live pede sua permissão, e o progresso aparece no gerenciador de atividades no topo da tela.</p>
+      <h2 id="rota-2-o-que-muda-no-plano-pago">Rota 2: o que muda no plano pago</h2>
+      <p>Pagar não traz a aba Agent para o Brasil, mas muda duas coisas concretas: limite de uso e <strong>ações agendadas</strong>. Na tabela oficial, ações agendadas — o resumo diário da agenda e dos e-mails, o relatório de mercado toda manhã, a lista semanal de lugares novos — não estão no plano sem custo; elas entram a partir do Google AI Plus. Dá para manter até 10 ações agendadas ativas, com horário de entrega definido, e o Gemini prepara o conteúdo um pouco antes para entregar no prazo. Um detalhe honesto da própria ajuda do Google: como a resposta é preparada com antecedência, dado que muda rápido, como preço de ação, pode chegar já desatualizado.</p>
+      <p>Os preços oficiais no Brasil, na página do Google One consultada para este artigo: <strong>Google AI Plus a R$ 24,99 por mês</strong> (limites de uso 2 vezes os do plano sem custo e janela de contexto de 128 mil tokens, contra 32 mil sem plano), <strong>Google AI Pro a R$ 96,99 por mês</strong> (limites 4 vezes maiores e contexto de 1 milhão de tokens) e <strong>Google AI Ultra a partir de R$ 779,90 por mês</strong> (5 ou 20 vezes os limites do Pro, conforme a assinatura). O limite de uso é baseado em computação: tarefa complexa consome mais cota que pergunta curta, o limite renova a cada 5 horas até bater o teto semanal, e o Google avisa quando você está perto. Ou seja, “grátis” não quer dizer ilimitado, e “pago” também não — quer dizer cota maior.</p>
+      <p>Para quem só quer o agente trabalhando, a conta é simples: comece sem pagar, com Tarefas e Live. O Plus só se justifica se você quer a rotina agendada todo dia ou se bate no limite com frequência. Pro e Ultra são para quem usa muito — contexto gigante, documento enorme, tarefa atrás de tarefa — e não para destravar recurso de agente que o Brasil ainda não recebeu.</p>
+      <h2 id="o-que-e-real-e-o-que-e-exagero">O que é real e o que é exagero</h2>
+      <p>Real: o agente executa tarefa de várias etapas nos seus apps conectados e na web, trabalha em segundo plano, pede confirmação antes de enviar comunicação, excluir dado, compartilhar informação sensível, comprar ou enviar formulário, e deixa você interromper e assumir o navegador. Isso está na documentação oficial, não é promessa de demonstração.</p>
+      <p>Exagero: tratar “grátis” como “sem limite” e “lançou” como “lançou aqui”. A cota gratuita é a padrão, a menor da tabela, e o recurso mais chamativo do anúncio — a conversa contínua que avisa por conta própria — é justamente o que ficou fora do Brasil. Outro exagero comum é imaginar o agente resolvendo tudo sozinho: a própria ajuda do Google chama a capacidade de lidar com tarefas de <strong>experimental</strong> e pede supervisão para evitar ação indesejada. Tarefa sensível, com login em site importante ou dado que você não quer circulando, continua pedindo olho humano.</p>
+      <h2 id="seguranca-e-privacidade">Segurança e privacidade: o agente lê a sua conta</h2>
+      <p>Agente útil é agente com acesso — e é aí que mora o risco. Para organizar sua caixa de entrada, ele lê seu Gmail; para remarcar compromisso, lê sua Agenda; com o navegador local do Chrome, ele enxerga os mesmos sites em que você está logado e pode, com a sua permissão, usar senhas salvas no Gerenciador de Senhas do Google para entrar em contas. A ajuda oficial é direta: ao agir por você, o Gemini pode compartilhar com sites o que for necessário para a tarefa, incluindo nome, contato, arquivos e preferências. E existe o risco de <strong>injeção de comando</strong>: um site, e-mail ou documento com instrução escondida pode tentar enganar o agente para expor informação ou enviar dado para fora. O Google lista proteções — confirmação antes de ação sensível, pausa antes de compartilhar dado de saúde, financeiro ou documento, limite de navegação ao que tem relação com a tarefa — e avisa que elas reduzem o risco, sem eliminar.</p>
+      <p>Na privacidade, a Central de Privacidade dos apps do Gemini, atualizada em 14 de dezembro de 2026, explica que o Histórico guarda comandos, anexos, respostas, tarefas e dados de apps conectados, e que você controla no Histórico se o conteúdo dos chats pode ser usado para treinar modelos de IA generativa. Mesmo com o treinamento desligado, o Google diz que usa as conversas para responder e para segurança, com ajuda de revisores humanos, e pede para não inserir informação confidencial que você não queira revisada. Na prática: não cole senha, dado de pagamento ou documento sensível direto na conversa da tarefa — a própria ajuda manda assumir o controle do navegador e digitar na página —, revise cada pedido de confirmação em vez de aprovar no automático e desconecte app que você não usa.</p>
+      <h2 id="vale-a-pena">Vale a pena?</h2>
+      <p>Vale testar hoje, sem pagar, pelo que já existe: delegue uma tarefa chata e reversível — resumir a caixa de entrada, montar uma lista, pesquisar preço com prazo — e veja como ele se sai com a sua conta e o seu português. Se a rotina agendada fizer falta, o Plus a R$ 24,99 é o degrau que destrava isso. O que não vale é assinar plano caro esperando a aba Agent, nem tratar o agente como funcionário que dispensa conferência. Quando a expansão chegar ao Brasil, a conversa contínua proativa é o recurso para reavaliar — até lá, o agente do Gemini no Brasil é Tarefas mais Live, e isso já é bastante coisa.</p>
+      <h2 id="nota-de-verificacao">Nota de verificação</h2>
+      <p>Como foi verificado: conferimos em 16 de dezembro de 2026 o anúncio oficial do Google de 14 de dezembro de 2026 sobre o novo agente do Gemini e o Gemini Live, o anúncio em português no blog oficial brasileiro, as páginas de ajuda oficiais sobre Tarefas no Gemini, ações agendadas e limites por plano, a Central de Privacidade dos apps do Gemini e os preços brasileiros na página oficial do Google One. Não testamos a aba Agent aqui porque ela não está disponível no Brasil, e também não executamos tarefas numa conta real para este artigo — os passos e limites vêm da documentação oficial do Google. A liberação pode ser gradual e variar por conta; se Tarefas ou o Live novo ainda não aparecerem para você, pode ser fase de distribuição. Preços, limites e países podem mudar; confira na página oficial antes de assinar.</p>
+      <ArticleFooter
+        url="https://firmianos-ai.pages.dev/artigos/agente-gemini-gratis/"
+        title="Agente do Gemini grátis: chegou — mas ainda não no Brasil"
+        related={[
+          { href: '/artigos/muse-meta-chegou-ao-brasil/', title: 'Muse da Meta chegou ao Brasil: o que esse agente faz por você no WhatsApp', cat: 'Ferramentas' },
+          { href: '/artigos/ferramentas-gratuitas-ia-para-estudar/', title: 'Ferramentas gratuitas de IA para estudar (com rotina)', cat: 'Estudo' },
+        ]}
+      />
+    </article>
+  </div>
+</BaseLayout>

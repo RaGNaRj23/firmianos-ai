@@ -1,0 +1,85 @@
+---
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import ArticleFooter from '../../components/ArticleFooter.astro';
+const schema = JSON.stringify({
+  '@context': 'https://schema.org',
+  '@type': 'Article',
+  headline: 'Negócio automático com IA em 30 minutos: a conta que a promessa não mostra',
+  description: 'Montar a loja em 30 minutos é a parte fácil. A conta que a promessa omite: plano pago, domínio, DAS do MEI, taxa por venda e imposto sobre o anúncio. Com preços oficiais, o custo fixo passa de R$ 161 por mês antes do primeiro cliente.',
+  author: { '@type': 'Organization', name: "Firmiano's AI" },
+  datePublished: '2026-12-16',
+  dateModified: '2026-12-16',
+  mainEntityOfPage: { '@type': 'WebPage', '@id': 'https://firmianos-ai.pages.dev/artigos/negocio-automatico-ia-30-minutos/' },
+  image: 'https://firmianos-ai.pages.dev/og-image.png',
+  publisher: { '@type': 'Organization', name: "Firmiano's AI", logo: { '@type': 'ImageObject', url: 'https://firmianos-ai.pages.dev/favicon.svg' } },
+});
+---
+
+<BaseLayout
+  title="Negócio automático com IA em 30 minutos: a conta que a promessa não mostra — Firmiano's AI"
+  description="Montar a loja em 30 minutos é a parte fácil. A conta que a promessa omite: plano pago, domínio, DAS do MEI, taxa por venda e imposto sobre o anúncio. Com preços oficiais, o custo fixo passa de R$ 161 por mês antes do primeiro cliente."
+  schema={schema}
+  current="/artigos/"
+>
+  <div class="wrap artigo-com-sumario">
+    <aside class="toc" aria-label="Neste artigo">
+      <p class="toc-title">Neste artigo</p>
+      <ol class="toc-lista">
+        <li><a href="#o-padrao-da-promessa">O padrão da promessa</a></li>
+        <li><a href="#o-que-e-verdade">O que é verdade</a></li>
+        <li><a href="#rota-1-a-conta-completa">Rota 1: a conta completa, item a item</a></li>
+        <li><a href="#o-anuncio-custa-mais-do-que-aparece">O anúncio custa mais do que aparece na tela</a></li>
+        <li><a href="#rota-2-testar-barato-e-honesto">Rota 2: testar barato e honesto antes de gastar</a></li>
+        <li><a href="#regras-que-a-promessa-ignora">Regras que a promessa ignora</a></li>
+        <li><a href="#vale-a-pena">Vale a pena?</a></li>
+        <li><a href="#nota-de-verificacao">Nota de verificação</a></li>
+      </ol>
+    </aside>
+    <article class="article">
+      <p class="meta">Dinheiro · 16 de dezembro de 2026 · Por Breno Firmiano · 7 min de leitura</p>
+      <h1>Negócio automático com IA em 30 minutos: a conta que a promessa não mostra</h1>
+      <p class="lead">Montar uma loja em 30 minutos, hoje, é verdade. A IA escreve a descrição, gera a imagem, monta a página. O que a promessa não mostra é o mês seguinte: só o plano pago de entrada de uma plataforma brasileira (R$ 79) mais o DAS do MEI de comércio (R$ 82,05) já somam <strong>R$ 161,05 por mês</strong> — antes de domínio, anúncio, produto, frete e taxa por venda. Automático é a montagem. O custo, não.</p>
+      <h2 id="o-padrao-da-promessa">O padrão da promessa</h2>
+      <p>Toda semana aparece um vídeo ou post com a mesma estrutura: uma ferramenta de IA cria a loja, o produto digital ou a automação em minutos, um painel mostra vendas, e a conclusão é que o negócio roda sozinho enquanto você dorme. O tempo de montagem é o número da manchete. O custo de manter aquilo no ar, vender e entregar não aparece — ou aparece como “quase nada”.</p>
+      <p>Este artigo faz o caminho contrário: pega as peças típicas desse tipo de promessa — plataforma de loja, domínio, meio de pagamento, formalização e anúncio — e soma os preços oficiais de cada uma. Sem número de vídeo: cada valor abaixo veio da página oficial de quem cobra.</p>
+      <h2 id="o-que-e-verdade">O que é verdade</h2>
+      <p>A parte da velocidade é real. As plataformas já trazem IA dentro do painel: a Nuvemshop, por exemplo, lista usos de IA por plano (30 por mês no Essencial, 150 no Impulso, ilimitada no Escala, segundo a página oficial de planos) para gerar descrições e páginas de produto. Criar a loja deixou de ser o gargalo.</p>
+      <p>Também é verdade que dá para começar sem mensalidade: a Nuvemshop tem um plano Começo gratuito e permanente, com produtos e vendas ilimitados. O limite está no resto: é 1 layout só, e domínio próprio é recurso dos planos pagos, segundo a própria página oficial. Grátis para testar existe. Grátis para operar uma marca, não exatamente.</p>
+      <h2 id="rota-1-a-conta-completa">Rota 1: a conta completa, item a item</h2>
+      <p>Imagine a versão “profissional” que a promessa sugere: loja com domínio próprio, formalizada, recebendo por Pix e cartão. Item a item, com a fonte de cada número:</p>
+      <p><strong>Plataforma.</strong> Na Nuvemshop, o primeiro plano pago, Essencial, custa R$ 79 por mês no pagamento mensal (R$ 67 por mês no anual, R$ 806 por ano), segundo a página oficial de planos. Na Shopify, a página oficial de preços consultada para este artigo exibia os valores em dólar — US$ 39 por mês no mensal e US$ 29 por mês no anual no plano de entrada, com 3 dias grátis e depois US$ 1 por mês por 3 meses. Preço em dólar significa que o valor em reais muda com o câmbio e com os encargos do cartão; confira o valor final na sua conta antes de contratar.</p>
+      <p><strong>Domínio.</strong> Um .com.br custa R$ 40 por 1 ano direto no Registro.br, que administra os domínios .br. É o item mais barato da conta — uns R$ 3,33 por mês se você espalhar pelo ano — e o mais fácil de esquecer de renovar.</p>
+      <p><strong>Formalização.</strong> Quem vende de forma contínua precisa de CNPJ em algum momento, e o caminho mais comum é o MEI. Em 2026, o DAS mensal do MEI de comércio é R$ 82,05 (R$ 81,05 de INSS, que é 5% do salário mínimo de R$ 1.621, mais R$ 1 de ICMS), segundo a Receita Federal. Para serviços, R$ 86,05; para comércio e serviços, R$ 87,05. Esse valor vence todo mês, venda ou não venda.</p>
+      <p><strong>Taxa por venda.</strong> Vender também custa. No Nuvem Pago, o meio de pagamento da Nuvemshop, o Pix custa 0,99% por venda e o boleto, R$ 2,39 por transação, iguais em todos os planos. No cartão de crédito, a taxa depende do plano e do prazo para receber: no plano gratuito Começo, 4,69% recebendo em 30 dias, mais R$ 0,35 por transação; no Essencial, 4,19% mais R$ 0,35. Numa venda de R$ 100 no cartão pelo plano gratuito, são R$ 5,04 de taxa. E sacar o saldo custa mais R$ 0,99 por transferência. Na Shopify, a página oficial informa taxa de transação de terceiros de 2% no plano de entrada quando você usa um provedor de pagamento externo — e o Shopify Payments, o meio próprio dela, só está disponível em alguns países, segundo a própria página. Ou seja: no Brasil, some a taxa da plataforma com a taxa do gateway que você contratar.</p>
+      <p><strong>A soma.</strong> Plataforma de entrada (R$ 79) + DAS de comércio (R$ 82,05) = R$ 161,05 por mês de custo fixo, mais o domínio diluído. Isso é antes de anúncio, antes de comprar ou produzir o que você vende, antes de frete, embalagem, devolução e do seu tempo respondendo cliente. Se a sua margem por venda for, por exemplo, R$ 20 depois das taxas, são mais de 8 vendas por mês só para empatar o custo fixo — a margem é um exemplo de conta, não uma promessa de resultado.</p>
+      <h2 id="o-anuncio-custa-mais-do-que-aparece">O anúncio custa mais do que aparece na tela</h2>
+      <p>Loja montada não traz visita sozinha. E desde 1º de janeiro de 2026, anunciar na Meta no Brasil ficou mais caro por um motivo que não aparece no Gerenciador de Anúncios: a Meta passou a repassar ao anunciante o PIS/Cofins de 9,25% e o ISS de 2,9% que antes ela absorvia, segundo a Central de Ajuda da Meta. Somados, são 12,15% do valor cobrado.</p>
+      <p>Na prática, pelos exemplos da própria Meta: com orçamento de R$ 100 no cartão, a cobrança vem R$ 113,83. Pagando antes, por Pix ou boleto pré-pago, R$ 100 depositados viram R$ 87,85 de anúncio — o imposto sai de dentro do depósito. Quem monta a conta do “negócio automático” usando só o número da tela erra o custo de aquisição em mais de um décimo, todo mês.</p>
+      <h2 id="rota-2-testar-barato-e-honesto">Rota 2: testar barato e honesto antes de gastar</h2>
+      <p>A segunda rota inverte a ordem da promessa: em vez de montar tudo e depois descobrir se alguém quer, você testa a demanda com o mínimo de custo fixo. Os passos:</p>
+      <p>1) <strong>Use o plano gratuito para validar, não para operar.</strong> O Começo da Nuvemshop é permanente e sem limite de produtos e vendas. Aceite o limite dele (1 layout, sem domínio próprio) durante o teste; se ninguém comprar, você não ficou preso a mensalidade.</p>
+      <p>2) <strong>Defina um teto de teste antes de anunciar.</strong> Por exemplo, um depósito único de R$ 100 no pré-pago — sabendo que viram R$ 87,85 de anúncio depois do imposto. Teto definido antes evita a armadilha de “só mais um pouco” sem critério.</p>
+      <p>3) <strong>Meça intenção de compra, não curtida.</strong> O que importa é quantas pessoas clicaram, chamaram no WhatsApp, entraram numa lista de espera ou pagaram. Curtida não paga DAS.</p>
+      <p>4) <strong>Não compre estoque para testar.</strong> Trabalhe com pré-venda honesta (com prazo de entrega declarado), produto digital seu ou encomenda. Se a demanda não aparecer, o prejuízo é o teto do teste, não uma prateleira parada.</p>
+      <p>5) <strong>Só formalize e pague plano quando houver venda repetida.</strong> Aí sim o custo fixo de R$ 161,05 entra na conta como custo de operação, com receita para cobrir — e não como aposta.</p>
+      <p>Essa rota é mais lenta que 30 minutos. É também a única em que o erro custa pouco.</p>
+      <h2 id="regras-que-a-promessa-ignora">Regras que a promessa ignora</h2>
+      <p><strong>Arrependimento de 7 dias.</strong> Pelo artigo 49 do Código de Defesa do Consumidor, quem compra fora do estabelecimento comercial — internet incluída — pode desistir em 7 dias a contar da assinatura ou do recebimento, e os valores pagos são devolvidos de imediato. Para quem vende, isso significa: parte do que entrou na primeira semana pode sair. Não gaste o dinheiro da venda antes desse prazo fechar.</p>
+      <p><strong>Promessa de renda não pode virar anúncio.</strong> As regras de publicidade da Meta proíbem ofertas de recompensa financeira irrealista por esforço mínimo ou pouco claro — é a política de práticas comerciais proibidas da empresa. Traduzindo: o mesmo texto que viraliza no vídeo (“negócio automático, renda dormindo”) tende a ser reprovado quando você tenta anunciá-lo. Se o seu plano de divulgação depende dessa promessa, o plano já nasce quebrado.</p>
+      <p><strong>Segurança do dinheiro.</strong> Desconfie de qualquer “automação” que peça sua senha de banco, de marketplace ou da conta de anúncios para “configurar tudo por você”. Plataforma legítima se configura na sua conta, com o seu login. E confira sempre o endereço oficial antes de pagar plano, domínio ou DAS: boleto falso em nome de órgãos e plataformas é golpe comum, e o próprio Registro.br avisa que não envia boleto pelo correio.</p>
+      <h2 id="vale-a-pena">Vale a pena?</h2>
+      <p>Montar loja com IA em 30 minutos vale como teste. Como negócio, a pergunta certa não é “em quanto tempo monta?”, e sim “quanto custa por mês, quanto sobra por venda e quantas vendas empatam a conta?”. Com os preços oficiais de hoje, a operação mínima formalizada passa de R$ 161 por mês antes do primeiro cliente, cada venda paga taxa, e cada R$ 100 de anúncio custa R$ 113,83 no cartão.</p>
+      <p>Quem faz essa conta antes pode até decidir montar — com os olhos abertos e um teto de teste. Quem acredita no “automático” descobre os itens um a um, na fatura.</p>
+      <h2 id="nota-de-verificacao">Nota de verificação</h2>
+      <p>Como foi verificado: conferi os preços e limites nas páginas oficiais da Nuvemshop (planos e taxas do Nuvem Pago), da Shopify (página de preços), do Registro.br (valor do domínio .com.br), da Receita Federal (valores do DAS-MEI em 2026) e o texto do Código de Defesa do Consumidor no Planalto, em 16 de dezembro de 2026. Os valores do imposto sobre anúncios da Meta (PIS/Cofins de 9,25% e ISS de 2,9% desde 1º de janeiro de 2026, com os exemplos de R$ 113,83 e R$ 87,85) são os informados pela Central de Ajuda da Meta; não abri uma conta de anúncios nem rodei campanha para testar. Também não montei uma loja nem fiz venda de teste aqui: as duas rotas foram verificadas nas páginas oficiais, não por operação nossa. A página de preços da Shopify exibiu valores em dólar na consulta, por isso não converti para reais. Preços, taxas e limites mudam; confira na página oficial antes de contratar. Este artigo é uma conta educacional, não uma recomendação financeira nem promessa de renda.</p>
+      <ArticleFooter
+        url="https://firmianos-ai.pages.dev/artigos/negocio-automatico-ia-30-minutos/"
+        title="Negócio automático com IA em 30 minutos: a conta que a promessa não mostra"
+        related={[
+          { href: '/artigos/livro-de-colorir-ia-amazon/', title: 'Livro de colorir com IA na Amazon: dá dinheiro mesmo?', cat: 'Ferramentas' },
+          { href: '/artigos/ia-criar-aplicativo-sem-saber-programar/', title: 'Pedi para a IA criar um aplicativo sem saber programar — funcionou?', cat: 'Ferramentas' },
+        ]}
+      />
+    </article>
+  </div>
+</BaseLayout>
