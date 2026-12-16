@@ -192,6 +192,66 @@ export const articles = [
     excerpt:
       'O truque do JSON copia o estilo de qualquer foto para a sua — mas o tutorial viral está desatualizado: o app do Gemini não gera mais vídeo de graça, e o caminho grátis hoje é o Google Flow.',
   },
+  {
+    slug: 'golpe-voz-clonada-whatsapp-pix',
+    title: 'Golpe da voz clonada no WhatsApp: a palavra-código que protege sua família do Pix falso',
+    description:
+      'Um áudio com a voz do seu filho pedindo Pix urgente pode ser clonado a partir de poucos segundos de gravação pública. A defesa custa zero: palavra-código combinada em família, ligação de volta para o número conhecido e os limites oficiais do Pix. Veja as duas rotas e o que fazer se já pagou.',
+    date: '2026-12-16',
+    category: 'Segurança',
+    updated: '2026-12-16',
+    minutes: 7,
+    excerpt:
+      'A voz conhecida não prova mais quem está falando: um clone instantâneo aceita amostras que somam 10 segundos. A defesa é grátis — palavra-código em família, ligação de volta e os limites oficiais do Pix.',
+  },
+  {
+    slug: 'synthid-marca-invisivel-fotos-ia',
+    title: 'Foto feita por IA? A marca invisível do SynthID e como conferir',
+    description:
+      'Muita foto de IA circula sem nenhum selo visível, mas parte dela carrega uma marca invisível dentro dos pixels: o SynthID, do Google. Desde outubro de 2026 o detector oficial está aberto a qualquer pessoa. Veja como conferir uma foto, o que o resultado prova — e o que ele não prova.',
+    date: '2026-12-16',
+    category: 'Ferramentas',
+    updated: '2026-12-16',
+    minutes: 7,
+    excerpt:
+      'A marca invisível do SynthID está dentro dos pixels de bilhões de fotos de IA, e desde outubro de 2026 qualquer pessoa pode procurá-la no detector oficial. Positivo pesa muito; negativo não prova foto real.',
+  },
+  {
+    slug: 'negocio-automatico-ia-30-minutos',
+    title: 'Negócio automático com IA em 30 minutos: a conta que a promessa não mostra',
+    description:
+      'Montar a loja em 30 minutos é a parte fácil. A conta que a promessa omite: plano pago, domínio, DAS do MEI, taxa por venda e imposto sobre o anúncio. Com preços oficiais, o custo fixo passa de R$ 161 por mês antes do primeiro cliente.',
+    date: '2026-12-16',
+    category: 'Dinheiro',
+    updated: '2026-12-16',
+    minutes: 7,
+    excerpt:
+      'A IA monta a loja em minutos, mas o mês seguinte cobra: plano, DAS, taxa por venda e imposto sobre o anúncio. A conta completa, com preços oficiais, e um jeito barato e honesto de testar antes de gastar.',
+  },
+  {
+    slug: 'agente-gemini-gratis',
+    title: 'Agente do Gemini grátis: chegou — mas ainda não no Brasil',
+    description:
+      'Em 14 de dezembro de 2026, o Google lançou o novo agente do Gemini de graça, numa conversa contínua que executa tarefas em segundo plano. O porém: a aba Agent estreou só nos Estados Unidos, Canadá, Austrália e Coreia do Sul. No Brasil, o que já dá para usar sem pagar é o Gemini Live com tarefas e as Tarefas no Gemini. Veja as duas rotas, os limites e quanto custam os planos.',
+    date: '2026-12-16',
+    category: 'Ferramentas',
+    updated: '2026-12-16',
+    minutes: 7,
+    excerpt:
+      'O novo agente do Gemini é grátis, mas a aba Agent estreou em só quatro países e o Brasil ficou de fora. O que já dá para usar aqui sem pagar é o Gemini Live com tarefas e as Tarefas no Gemini — pagar não destrava o resto.',
+  },
+  {
+    slug: 'anthropic-490-mil-usuarios',
+    title: 'Anthropic ouviu 490 mil usuários: país rico pede IA mais segura, país pobre pede IA mais barata',
+    description:
+      'A Anthropic publicou em 10 de dezembro de 2026 entrevistas com 490.074 usuários do Claude em 180 países. O pedido número um foi IA mais segura (32%), seguido de acesso melhor (27%) — e a ordem muda conforme a renda do país. Veja o método, os números e o que o estudo não prova.',
+    date: '2026-12-16',
+    category: 'Notícias',
+    updated: '2026-12-16',
+    minutes: 7,
+    excerpt:
+      '490.074 entrevistas, 180 países: 32% pediram IA mais segura e 27% acesso melhor — com a ordem invertendo conforme a renda do país. E 76% dos relatos sobre si diziam que a IA ajudou economicamente, contra 82% de relatos negativos sobre os outros.',
+  },
 ];
 
 export const categories = [...new Set(articles.map((a) => a.category))];

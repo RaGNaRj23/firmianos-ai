@@ -113,6 +113,41 @@ const items = [
     cat: 'Ferramentas',
     date: '2026-12-11',
   },
+  {
+    slug: 'golpe-voz-clonada-whatsapp-pix',
+    title: 'Golpe da voz clonada no WhatsApp: a palavra-código que protege sua família do Pix falso',
+    description: 'Um áudio com a voz do seu filho pedindo Pix urgente pode ser clonado a partir de poucos segundos de gravação pública. A defesa custa zero: palavra-código combinada em família, ligação de volta para o número conhecido e os limites oficiais do Pix. Veja as duas rotas e o que fazer se já pagou.',
+    cat: 'Segurança',
+    date: '2026-12-16',
+  },
+  {
+    slug: 'synthid-marca-invisivel-fotos-ia',
+    title: 'Foto feita por IA? A marca invisível do SynthID e como conferir',
+    description: 'Muita foto de IA circula sem nenhum selo visível, mas parte dela carrega uma marca invisível dentro dos pixels: o SynthID, do Google. Desde outubro de 2026 o detector oficial está aberto a qualquer pessoa. Veja como conferir uma foto, o que o resultado prova — e o que ele não prova.',
+    cat: 'Ferramentas',
+    date: '2026-12-16',
+  },
+  {
+    slug: 'negocio-automatico-ia-30-minutos',
+    title: 'Negócio automático com IA em 30 minutos: a conta que a promessa não mostra',
+    description: 'Montar a loja em 30 minutos é a parte fácil. A conta que a promessa omite: plano pago, domínio, DAS do MEI, taxa por venda e imposto sobre o anúncio. Com preços oficiais, o custo fixo passa de R$ 161 por mês antes do primeiro cliente.',
+    cat: 'Dinheiro',
+    date: '2026-12-16',
+  },
+  {
+    slug: 'agente-gemini-gratis',
+    title: 'Agente do Gemini grátis: chegou — mas ainda não no Brasil',
+    description: 'Em 14 de dezembro de 2026, o Google lançou o novo agente do Gemini de graça, numa conversa contínua que executa tarefas em segundo plano. O porém: a aba Agent estreou só nos Estados Unidos, Canadá, Austrália e Coreia do Sul. No Brasil, o que já dá para usar sem pagar é o Gemini Live com tarefas e as Tarefas no Gemini. Veja as duas rotas, os limites e quanto custam os planos.',
+    cat: 'Ferramentas',
+    date: '2026-12-16',
+  },
+  {
+    slug: 'anthropic-490-mil-usuarios',
+    title: 'Anthropic ouviu 490 mil usuários: país rico pede IA mais segura, país pobre pede IA mais barata',
+    description: 'A Anthropic publicou em 10 de dezembro de 2026 entrevistas com 490.074 usuários do Claude em 180 países. O pedido número um foi IA mais segura (32%), seguido de acesso melhor (27%) — e a ordem muda conforme a renda do país. Veja o método, os números e o que o estudo não prova.',
+    cat: 'Notícias',
+    date: '2026-12-16',
+  },
 ];
 
 const esc = (s) => s.replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;');

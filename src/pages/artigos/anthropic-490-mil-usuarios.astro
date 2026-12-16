@@ -1,0 +1,88 @@
+---
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import ArticleFooter from '../../components/ArticleFooter.astro';
+const schema = JSON.stringify({
+  '@context': 'https://schema.org',
+  '@type': 'Article',
+  headline: 'Anthropic ouviu 490 mil usuários: país rico pede IA mais segura, país pobre pede IA mais barata',
+  description: 'A Anthropic publicou em 10 de dezembro de 2026 entrevistas com 490.074 usuários do Claude em 180 países. O pedido número um foi IA mais segura (32%), seguido de acesso melhor (27%) — e a ordem muda conforme a renda do país. Veja o método, os números e o que o estudo não prova.',
+  author: { '@type': 'Organization', name: "Firmiano's AI" },
+  datePublished: '2026-12-16',
+  dateModified: '2026-12-16',
+  mainEntityOfPage: { '@type': 'WebPage', '@id': 'https://firmianos-ai.pages.dev/artigos/anthropic-490-mil-usuarios/' },
+  image: 'https://firmianos-ai.pages.dev/og-image.png',
+  publisher: { '@type': 'Organization', name: "Firmiano's AI", logo: { '@type': 'ImageObject', url: 'https://firmianos-ai.pages.dev/favicon.svg' } },
+});
+---
+
+<BaseLayout
+  title="Anthropic ouviu 490 mil usuários: país rico pede IA mais segura, país pobre pede IA mais barata — Firmiano's AI"
+  description="A Anthropic publicou em 10 de dezembro de 2026 entrevistas com 490.074 usuários do Claude em 180 países. O pedido número um foi IA mais segura (32%), seguido de acesso melhor (27%) — e a ordem muda conforme a renda do país. Veja o método, os números e o que o estudo não prova."
+  schema={schema}
+  current="/artigos/"
+>
+  <div class="wrap artigo-com-sumario">
+    <aside class="toc" aria-label="Neste artigo">
+      <p class="toc-title">Neste artigo</p>
+      <ol class="toc-lista">
+        <li><a href="#o-que-a-anthropic-fez">O que a Anthropic fez, exatamente</a></li>
+        <li><a href="#seguranca-ou-preco">Segurança ou preço: depende da renda do país</a></li>
+        <li><a href="#para-mim-ajudou-para-os-outros-atrapalhou">“Para mim ajudou, para os outros atrapalhou”</a></li>
+        <li><a href="#o-que-proteger-e-o-que-mudar">O que proteger e o que mudar</a></li>
+        <li><a href="#jeito-1-usar-onde-as-pessoas-relatam-ganho">Jeito 1: usar onde as pessoas relatam ganho</a></li>
+        <li><a href="#jeito-2-proteger-pensamento-e-dados">Jeito 2: proteger o pensamento e os dados</a></li>
+        <li><a href="#custo-e-privacidade">Custo e privacidade</a></li>
+        <li><a href="#o-que-o-estudo-nao-prova">O que o estudo não prova</a></li>
+        <li><a href="#nota-de-verificacao">Nota de verificação</a></li>
+      </ol>
+    </aside>
+    <article class="article">
+      <p class="meta">Notícias · 16 de dezembro de 2026 · Por Breno Firmiano · 7 min de leitura</p>
+      <h1>Anthropic ouviu 490 mil usuários: país rico pede IA mais segura, país pobre pede IA mais barata</h1>
+      <p class="lead">Em 10 de dezembro de 2026, o Anthropic Institute publicou “What half a million people want from AI” (“O que meio milhão de pessoas querem da IA”), com análise de 490.074 entrevistas em 180 países. Perguntadas sobre o que queriam da Anthropic, 32% pediram desenvolver IA de forma mais segura e 27% pediram acesso melhor — preço menor, mais recursos ou limite de uso maior. A ordem inverte conforme a renda: em países de renda mais alta, segurança vem primeiro; em países de renda mais baixa, incluindo a América Latina, acesso vem primeiro. É um retrato de quem já usa o Claude, não da população em geral — e essa diferença muda como ler cada número.</p>
+      <h2 id="o-que-a-anthropic-fez">O que a Anthropic fez, exatamente</h2>
+      <p>Não foi uma enquete de múltipla escolha. Entre 29 de setembro e 7 de outubro de 2026, quem usava o Claude viu um convite na tela para participar. A entrevista durava cerca de 15 minutos, era conduzida pelo Anthropic Interviewer — uma ferramenta que usa o próprio Claude para conversar — e tinha nove perguntas principais, com perguntas de aprofundamento adaptadas a cada resposta. As perguntas iam de “qual foi a última coisa para que você usou IA?” até “o que você não quer que a IA mude?” e “o que você quer que a Anthropic faça diferente?”.</p>
+      <p>Podiam participar usuários Free, Pro e Max do Claude.ai e do Claude Code com conta de pelo menos duas semanas. A análise usa as 490.074 entrevistas. Com permissão dos participantes, 187.098 transcrições foram publicadas para qualquer pessoa explorar ou baixar. A Anthropic diz acreditar que é o maior estudo qualitativo já feito — qualitativo aqui quer dizer respostas abertas, nas palavras das pessoas, em vez de caixinhas para marcar. Essa afirmação de tamanho é da própria empresa.</p>
+      <p>Para transformar conversa em número, o Claude agrupou respostas parecidas em categorias a partir de uma amostra de 19.100 entrevistas, a equipe editou essas categorias à mão, e depois o Claude etiquetou cada entrevista. A Anthropic conferiu só uma parte pequena dessas etiquetas e avisa que os números provavelmente têm algum ruído. Guarde isso: percentual aqui é leitura organizada de conversa, não contagem de votos.</p>
+      <h2 id="seguranca-ou-preco">Segurança ou preço: depende da renda do país</h2>
+      <p>No total, os pedidos à Anthropic foram: desenvolver IA de forma mais segura, 32%; melhorar o acesso, 27%; ajudar pessoas e a sociedade, 20%; melhorar as respostas do Claude, 13%; manter as coisas como estão, 10%; e acelerar o desenvolvimento tirando restrições, 7,4%. As pessoas podiam citar mais de uma coisa, então os percentuais não somam 100.</p>
+      <p>A divisão por renda é o achado mais limpo do relatório. Segurança foi a resposta dominante na América do Norte, Europa, Leste Asiático e Oceania. Acesso foi a dominante na África, América Latina, Oriente Médio e Ásia Central, do Sul e do Sudeste. Quanto maior a riqueza do país, mais os entrevistados pediram IA mais segura (correlação de 0,886 com o PIB por pessoa em idade de trabalho); quanto menor, mais disseram que a IA é cara demais (correlação de −0,894). Correlação perto de 1 ou de −1 indica uma relação forte entre as duas coisas medidas — não prova que uma cause a outra.</p>
+      <p>Segurança, nas respostas, incluía desenvolver com mais cuidado, desacelerar, ser mais transparente, bloquear mau uso e proteger privacidade. A preocupação mais citada nos países de renda alta foi a IA avançar mais rápido que o controle humano; cerca de 6% das pessoas nesses países pediram explicitamente uma desaceleração ou pausa. Já no Leste Asiático, 8,0% queriam acelerar o desenvolvimento contra 2,3% que queriam desacelerar ou pausar. Na América Latina e Caribe, foram 2,7% por acelerar e 2,0% por desacelerar.</p>
+      <p>Também houve acordo: IA mais segura ficou entre os três pedidos mais citados nas 12 regiões do estudo, e pelo menos um quinto das pessoas em cada região pediu acesso melhor. Não é um mundo dividido entre “medo” e “preço” — os dois pedidos aparecem juntos, com pesos diferentes.</p>
+      <h2 id="para-mim-ajudou-para-os-outros-atrapalhou">“Para mim ajudou, para os outros atrapalhou”</h2>
+      <p>Quando as pessoas contaram casos sobre a própria situação econômica, 76% dos 22.285 relatos diziam que a IA ajudou — construir um produto, fazer um trabalho que a pessoa pagaria outra para fazer, conseguir um emprego. Quando contaram casos sobre pessoas ao redor, o quadro virou: 82% dos 9.062 relatos diziam que a IA prejudicou alguém — perda de clientes, substituição no trabalho, erro caro da ferramenta.</p>
+      <p>A própria Anthropic oferece duas leituras possíveis, sem escolher uma: quem respondeu pode estar mesmo se saindo melhor que a média, ou notícia ruim sobre os outros pode ficar mais na memória que notícia boa. As duas cabem nos dados. O que não cabe é transformar “76% dos relatos sobre si” em “76% das pessoas ganharam dinheiro com IA” — relato contado numa entrevista não é a mesma coisa que renda medida.</p>
+      <p>Por ocupação de origem, quem vinha de trabalhos manuais e de serviços relatou ganho bem mais que perda: diferença de 79 pontos percentuais entre relatos positivos e negativos, em 10.585 relatos agrupados por ocupação. Educação, saúde, direito e ciência ficaram em +61. Software, TI e dados ficaram perto do empate, em +5. Artes, design e mídia ficaram em −14, e autônomos dessas áreas, em −39 — mais relatos de perda que de ganho, com perda de empregos e clientes citada no relatório. A ocupação foi inferida do que a pessoa contou na entrevista, então esse recorte também carrega margem de erro.</p>
+      <h2 id="o-que-proteger-e-o-que-mudar">O que proteger e o que mudar</h2>
+      <p>Perguntadas sobre o que não querem que a IA mude, as respostas mais comuns foram trabalho e empregos (12%), amizades e vida social (12%) e as artes (10%). Na América Latina, África, Oceania, Oriente Médio e boa parte da Ásia, trabalho veio primeiro; na América do Norte e Europa Ocidental, amizades; no Leste Asiático e Europa Oriental, as artes.</p>
+      <p>Sem ninguém perguntar diretamente, 215.038 pessoas mencionaram preocupação de depender demais da IA, e 62% delas disseram já ter visto isso acontecer consigo ou com outras pessoas. O medo mais concreto era perder a capacidade de pensar por conta própria.</p>
+      <p>Do outro lado, o que as pessoas mais querem que a IA ajude a mudar: educação e aprendizado (29%), trabalho e economia (29%) e governo e política (27%), seguidos de saúde (21%) e ciência e tecnologia (21%). Na América Latina, África, Sul da Ásia, Oriente Médio, Ásia Central e Europa Oriental, educação veio primeiro. Um aviso da própria Anthropic: a pergunta dava trabalho, escola, saúde e governo como exemplos, o que provavelmente puxou as respostas para essas áreas. A diferença entre regiões diz mais que o ranking geral.</p>
+      <p>Na educação, o contraste é direto: 74% dos relatos de estudantes sobre o próprio uso diziam que a IA ajudou; entre professores falando dos alunos, só 14% diziam que ajudou. Estudantes falando dos colegas ficaram em 34%, e pais falando dos filhos, em 62%. A mesma ferramenta, julgada de lugares diferentes, recebe notas muito diferentes.</p>
+      <h2 id="jeito-1-usar-onde-as-pessoas-relatam-ganho">Jeito 1: usar onde as pessoas relatam ganho</h2>
+      <p>Os relatos positivos se concentram em tarefas concretas: escrever, aprender e pesquisar, programar, preparar-se para emprego e fazer um trabalho que você pagaria outra pessoa para fazer. Dá para copiar esse padrão sem copiar a ilusão:</p>
+      <p>1) Escolha uma tarefa com resultado conferível: rascunhar um texto, resumir um documento que você tem em mãos, treinar respostas de entrevista, montar uma planilha simples. 2) Peça o rascunho à IA e revise contra a fonte — número, nome e prazo você confere fora da conversa. 3) Anote quanto tempo levou com IA e quanto levava sem. Se não economizou tempo nem melhorou o resultado, aquela tarefa não é boa para IA na sua rotina, por mais que funcione para os outros. 4) Repita só nas tarefas que passaram nesse teste.</p>
+      <p>Esse cuidado importa porque o estudo também mostra o outro lado dentro da mesma área: em software, por exemplo, dois terços das menções a revisão de código foram negativas. “IA ajuda no trabalho” é genérico demais; ajuda em tarefa específica, e atrapalha em outra.</p>
+      <h2 id="jeito-2-proteger-pensamento-e-dados">Jeito 2: proteger o pensamento e os dados</h2>
+      <p>O segundo jeito vem das preocupações mais citadas: depender demais e entregar dado pessoal. Na pergunta sobre o que decidiram não usar IA para fazer, a resposta mais comum foi não compartilhar dados pessoais. As razões principais para evitar ou ficar desconfortável foram não saber para onde o dado vai e duvidar da qualidade do resultado.</p>
+      <p>1) Faça sua lista de “não uso para isso”: senha, documento, dado de saúde, foto da família, informação do trabalho que não é sua para compartilhar. 2) Antes de pedir, tente pensar cinco minutos sozinho e anote suas ideias; depois peça à IA para criticar e completar, em vez de começar do zero por ela. 3) Para decisão importante, peça os argumentos contra a sua ideia também — e confira fato decisivo em fonte oficial. 4) Uma vez por semana, faça uma tarefa do seu jeito antigo, sem IA, para manter a habilidade que você não quer perder.</p>
+      <h2 id="custo-e-privacidade">Custo e privacidade</h2>
+      <p>O estudo não anuncia preço novo nem muda plano nenhum. O custo aparece como reclamação dos entrevistados: em países de renda mais baixa, gente pesando assinatura contra comida e aluguel; uma professora em Camarões disse que o plano mensal custava um quarto do salário dela. Acesso, no relatório, também inclui limite de uso e recursos que faltam — não só preço. Se você usa plano grátis e bate no limite, você está dentro do pedido de 27%, mesmo sem pagar nada.</p>
+      <p>Sobre privacidade do próprio estudo: tornar a entrevista pública era opcional. A Anthropic diz que não publicou nome nem e-mail da conta, avisou que alguém poderia ser reconhecido pelo que contou, mostrou exemplos de informação sensível para não compartilhar, deixou a pessoa reler a conversa antes de decidir e filtrou transcrições com contato, dado de terceiros identificáveis ou informação confidencial de empresa. Mesmo assim, a empresa reconhece que o aviso para não compartilhar dado sensível provavelmente fez certos temas aparecerem menos do que apareceriam em outro ambiente.</p>
+      <h2 id="o-que-o-estudo-nao-prova">O que o estudo não prova</h2>
+      <p>Ele não prova o que “o mundo” pensa sobre IA. Todo mundo entrevistado já usava Claude ou Claude Code e aceitou passar cerca de 15 minutos conversando com uma IA sobre IA. A Anthropic diz com todas as letras que esse grupo não é uma amostra representativa do público e que pode achar a IA mais útil que a média. Quem publicou a entrevista é um recorte ainda mais selecionado — embora a empresa tenha comparado os dois conjuntos e encontrado 97% das 315 etiquetas dentro de dois pontos percentuais entre o total e o público.</p>
+      <p>Ele também não prova efeito econômico medido: é o que as pessoas contaram sobre si, com ocupação inferida da conversa. Não prova que segurança seja mais importante que preço para quem nunca usou IA. E é uma foto de 29 de setembro a 7 de outubro de 2026; opinião muda.</p>
+      <p>Uma comparação que a Anthropic fez com o estudo anterior, de dezembro de 2025, mostra o Brasil com a maior mudança de positividade entre os 30 países com mais entrevistas naquela edição: de 71% para 81% de pessoas positivas sobre IA. A empresa avisa que as perguntas e os participantes mudaram entre as edições, então os resultados não são diretamente comparáveis. Serve como sinal, não como placar.</p>
+      <p>O valor do estudo está em outro lugar: 187.098 conversas públicas, com permissão, para qualquer pessoa conferir a leitura da empresa em vez de aceitar o resumo dela. Quando um número desse estudo aparecer solto por aí — “76% ganharam com IA”, “o mundo quer IA mais segura” — a pergunta certa é: relato de quem, em que pergunta, entre usuários de quê?</p>
+      <h2 id="nota-de-verificacao">Nota de verificação</h2>
+      <p>Como foi verificado: li o relatório oficial do Anthropic Institute, “What half a million people want from AI”, publicado em 10 de dezembro de 2026, e a página oficial de método e limitações do estudo (“About this study — Your thoughts on AI”), em 16 de dezembro de 2026. Todos os números deste artigo — 490.074 entrevistas, 180 países, 187.098 transcrições públicas, 32% e 27%, correlações de 0,886 e −0,894, 76% e 82% dos relatos econômicos, 215.038 menções a depender demais — vieram dessas duas fontes da Anthropic. Não entrevistei ninguém nem refiz a análise das transcrições aqui. As interpretações são da Anthropic quando atribuídas a ela; os dois jeitos práticos são aplicação nossa a partir dos achados, não recomendação da empresa.</p>
+      <ArticleFooter
+        url="https://firmianos-ai.pages.dev/artigos/anthropic-490-mil-usuarios/"
+        title="Anthropic ouviu 490 mil usuários: país rico pede IA mais segura, país pobre pede IA mais barata"
+        related={[
+          { href: '/artigos/como-usar-ia-no-trabalho/', title: 'Como usar IA no trabalho sem medo e sem exagero', cat: 'Trabalho' },
+          { href: '/artigos/ferramentas-gratuitas-ia-para-estudar/', title: 'Ferramentas gratuitas de IA para estudar (com rotina)', cat: 'Estudo' },
+        ]}
+      />
+    </article>
+  </div>
+</BaseLayout>
