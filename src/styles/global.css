@@ -584,6 +584,8 @@ section { padding: var(--space-7) 0; }
 .cat-ferramentas .card-thumb-letter { color: #1c1a16; }
 .cat-noticias .card-thumb-letter { color: #9c3848; }
 .cat-saude .card-thumb-letter { color: #3e6b5e; }
+.cat-dinheiro .card-thumb-letter { color: #7a6414; }
+.cat-seguranca .card-thumb-letter { color: #1f4e5f; }
 .card-destaque h3 { font-size: var(--text-3xl); }
 .card-destaque .card-thumb { flex-basis: 96px; width: 96px; height: 96px; }
 .card-destaque .card-thumb-letter { font-size: 48px; }
