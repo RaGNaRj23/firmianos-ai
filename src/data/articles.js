@@ -252,6 +252,54 @@ export const articles = [
     excerpt:
       '490.074 entrevistas, 180 países: 32% pediram IA mais segura e 27% acesso melhor — com a ordem invertendo conforme a renda do país. E 76% dos relatos sobre si diziam que a IA ajudou economicamente, contra 82% de relatos negativos sobre os outros.',
   },
+  {
+    slug: 'vender-com-avatar-ia',
+    title: 'Vender com avatar de IA: o que funciona e o que é golpe',
+    description:
+      'Toda semana aparece um vídeo prometendo comissão com personagem de IA vendendo produto. O método existe e as ferramentas são reais, mas um painel desse padrão cobria um ano, não um dia, e o custo das ferramentas não aparecia na tela.',
+    date: '2026-12-16',
+    category: 'Ferramentas',
+    updated: '2026-12-16',
+    minutes: 11,
+    excerpt:
+      'Avatar de IA apresenta produto sem você aparecer, mas o painel de comissão cobria um ano e as ferramentas cobram em dólar todo mês. A conta completa e as duas rotas para testar sem cair no curso.',
+  },
+  {
+    slug: 'skill-mais-baixada-do-mundo',
+    title: 'A skill mais baixada do mundo é uma que acha outras skills — e 1/3 delas tem falha de segurança',
+    description:
+      'Toda semana aparece um vídeo anunciando a skill de agente mais instalada do mundo. O ranking é real, com 4,84 milhões de instalações na skill que procura outras skills, mas um estudo da Snyk achou falha de segurança em 1/3 das skills analisadas.',
+    date: '2026-12-16',
+    category: 'Ferramentas',
+    updated: '2026-12-16',
+    minutes: 7,
+    excerpt:
+      'A find-skills passou de 4,84 milhões de instalações no skills.sh. O outro lado: estudo da Snyk achou falha de segurança em 1/3 das skills analisadas. Ranking ajuda a descobrir; quem protege é a leitura antes de instalar.',
+  },
+  {
+    slug: 'lembrete-whatsapp-vira-tarefa',
+    title: 'Lembrete no WhatsApp que vira tarefa sozinho: o truque do e-mail entre dois agentes',
+    description:
+      'Toda semana aparece um vídeo mostrando lembrete jogado no WhatsApp virando tarefa organizada de madrugada. A ponte de e-mail entre Muse e Claude funciona, mas o lado do Claude é pago e a caixa de entrada vira a fila.',
+    date: '2026-12-16',
+    category: 'Ferramentas',
+    updated: '2026-12-16',
+    minutes: 9,
+    excerpt:
+      'Recado jogado no WhatsApp virando tarefa organizada de madrugada: a ponte de e-mail entre Muse e Claude funciona, mas exige plano pago no Claude. Duas rotas, com e sem o segundo agente.',
+  },
+  {
+    slug: 'claude-shorts-753-dolares',
+    title: 'Claude + Shorts = US$ 753 por dia? A conta que o vídeo não mostra',
+    description:
+      'Toda semana aparece um vídeo prometendo US$ 753 por dia com shorts gerados por IA. A ferramenta é real, mas no nicho kids essa conta exige cerca de 25 milhões de views engajadas por dia, e o plano com direito comercial custa US$ 34 por mês.',
+    date: '2026-12-16',
+    category: 'Ferramentas',
+    updated: '2026-12-16',
+    minutes: 9,
+    excerpt:
+      'US$ 753 por dia com short kids exigiria cerca de 25 milhões de views por dia no RPM desse nicho. A ferramenta é real e o plano com direito comercial custa US$ 34 por mês — a conta é que não fecha para quem começa.',
+  },
 ];
 
 export const categories = [...new Set(articles.map((a) => a.category))];

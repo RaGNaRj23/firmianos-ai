@@ -1,0 +1,67 @@
+---
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import ArticleFooter from '../../components/ArticleFooter.astro';
+const schema = JSON.stringify({"@context": "https://schema.org", "@type": "Article", "headline": "A skill mais baixada do mundo é uma que acha outras skills — e 1/3 delas tem falha de segurança", "description": "Toda semana aparece um vídeo anunciando a skill de agente mais instalada do mundo. O ranking é real, com 4,84 milhões de instalações na skill que procura outras skills, mas um estudo da Snyk achou falha de segurança em 1/3 das skills analisadas.", "author": {"@type": "Organization", "name": "Firmiano's AI"}, "datePublished": "2026-12-16", "dateModified": "2026-12-16", "mainEntityOfPage": {"@type": "WebPage", "@id": "https://firmianos-ai.pages.dev/artigos/skill-mais-baixada-do-mundo/"}, "image": "https://firmianos-ai.pages.dev/og-image.png", "publisher": {"@type": "Organization", "name": "Firmiano's AI", "logo": {"@type": "ImageObject", "url": "https://firmianos-ai.pages.dev/favicon.svg"}}});
+---
+
+<BaseLayout
+  title="A skill mais baixada do mundo é uma que acha outras skills — e 1/3 delas tem falha de segurança — Firmiano's AI"
+  description="Toda semana aparece um vídeo anunciando a skill de agente mais instalada do mundo. O ranking é real, com 4,84 milhões de instalações na skill que procura outras skills, mas um estudo da Snyk achou falha de segurança em 1/3 das skills analisadas."
+  schema={schema}
+  current="/artigos/"
+>
+  <div class="wrap artigo-com-sumario">
+    <aside class="toc" aria-label="Neste artigo">
+      <p class="toc-title">Neste artigo</p>
+      <ol class="toc-lista">
+        <li><a href="#o-cenario-que-se-repete">O cenário que se repete</a></li>
+        <li><a href="#o-ranking-de-verdade">O ranking de verdade</a></li>
+        <li><a href="#o-alerta-da-snyk-com-o-contexto-que-falta">O alerta da Snyk, com o contexto que falta</a></li>
+        <li><a href="#rota-1-descobrir-com-a-find-skills-e-auditar-antes">Rota 1: descobrir com a find-skills e auditar antes</a></li>
+        <li><a href="#rota-2-fonte-oficial-ou-sua-propria-skill">Rota 2: fonte oficial ou sua própria skill</a></li>
+        <li><a href="#vale-a-pena">Vale a pena?</a></li>
+        <li><a href="#nota-de-verificacao">Nota de verificação</a></li>
+      </ol>
+    </aside>
+    <article class="article">
+      <p class="meta">Ferramentas · 16 de dezembro de 2026 · Por Breno Firmiano · 7 min de leitura</p>
+      <h1>A skill mais baixada do mundo é uma que acha outras skills — e 1/3 delas tem falha de segurança</h1>
+      <p class="lead">Toda semana aparece um vídeo anunciando um ranking novo de ferramenta de IA. Num padrão bem comum, a chamada é esta: a skill de agente mais instalada do mundo passou de 4 milhões de downloads, e ela serve para procurar outras skills. A gente foi conferir o ranking, o estudo de segurança citado nesse tipo de vídeo e a letra miúda da instalação. O ranking é real. O alerta também. Lista pronta de perfil nenhum protege o seu agente. Ler antes de instalar, sim.</p>
+      <h2 id="o-cenario-que-se-repete">O cenário que se repete</h2>
+      <p>O vídeo típico entra num diretório de skills, mostra as mais instaladas e faz suspense até revelar a primeira colocada. No caminho aparecem uma skill que faz o agente acessar o navegador, outra que cria e edita vídeo por código e outra que faz perguntas antes de começar um projeto. No topo fica a skill que procura outras skills: você descreve o que precisa e ela indica opções para o trabalho.</p>
+      <p>Depois do ranking vem o alerta de segurança. Um estudo analisou quase 4 mil skills e encontrou falha em mais de um terço delas, com dezenas de casos maliciosos de propósito, voltados a roubar chaves e senhas. O conselho final costuma ser conferir antes de instalar qualquer skill da internet. Até aqui, tudo bem. O problema começa quando, logo depois do alerta, aparece uma lista promovida como “100% segura”. Nenhuma lista merece esse selo sem auditoria item por item, data de revisão e critério público.</p>
+      <h2 id="o-ranking-de-verdade">O ranking de verdade</h2>
+      <p>O diretório em questão é o skills.sh, mantido pela Vercel. Ele conta instalações feitas pelo comando <code>npx skills</code>. Em 16 de dezembro de 2026, os números do ranking eram estes: find-skills com 4.838.123 instalações, agent-browser com 2.089.404, hyperframes-cli com 1.958.733 e grill-me com 1.726.634. Arredondando do jeito que vídeo gosta: 4,84 milhões, 2,09 milhões, 1,96 milhão e 1,73 milhão. Seis dias antes, em 10 de dezembro, a find-skills estava em 4.748.741.</p>
+      <p>A find-skills já vinha crescendo nos registros anteriores: 3,98 milhões em 22 de outubro, 4,26 milhões em 7 de novembro, 4,49 milhões em 23 de novembro, 4,73 milhões em 8 de dezembro e 4,84 milhões em 16 de dezembro de 2026. Portanto, a frase “passou de 4 milhões” estava certa. Os números exatos mostrados dentro de um mesmo vídeo podem ser de datas diferentes, porque instalação muda todo dia e captura de tela envelhece rápido.</p>
+      <p>Duas coisas o ranking não diz. Primeiro, instalação não é qualidade. O skills.sh conta por repositório, então um repositório com muitas skills pode encher várias linhas da lista. Nas notas da conferência de 10 e 11 de dezembro, um autor só tinha 20 skills acima de 750 mil instalações. Segundo, metade do top 10 era formada por 1 a 3 arquivos Markdown dizendo ao agente como se comportar. Isso não é defeito por si só. Muita skill útil é só instrução bem escrita. Mas ajuda a entender o risco: instalar skill é entregar instrução ao agente e, em alguns casos, entregar código para ele rodar.</p>
+      <p>Uma skill, no formato tratado aqui, é uma pasta com um arquivo <code>SKILL.md</code>, com nome e descrição no cabeçalho, e scripts opcionais ao lado. Se o arquivo manda o agente baixar algo, rodar comando, ler chave ou enviar dado para fora, a instalação vira uma decisão de segurança. O tamanho pequeno do arquivo não torna a decisão pequena.</p>
+      <h2 id="o-alerta-da-snyk-com-o-contexto-que-falta">O alerta da Snyk, com o contexto que falta</h2>
+      <p>O estudo citado nesse padrão de vídeo é o ToxicSkills, da Snyk, publicado em 5 de fevereiro de 2026. Ele analisou 3.984 skills. Dessas, 1.467, ou 36,82%, tinham pelo menos uma falha de segurança. Outras 534, ou 13,4%, tinham problema crítico. E 76 tinham payload malicioso confirmado por revisão humana, incluindo roubo de credencial, backdoor e exfiltração de dados. Oito ainda estavam no ar no dia da publicação.</p>
+      <p>O contexto que costuma ficar fora do vídeo é onde o problema estava concentrado. Quase tudo vinha do ClawHub, marketplace ligado ao OpenClaw, sem a mesma curadoria. No top 100 do skills.sh, os detectores de prompt injection e código malicioso da Snyk não acharam nada, segundo as notas da conferência. Um estudo maior depois, com 98.380 skills, confirmou 157 maliciosas, cerca de 0,16%.</p>
+      <p>Isso muda a conclusão prática. O risco maior está em skill aleatória, de registro sem curadoria, promessa exagerada e nenhum histórico. O topo do ranking, feito de fonte oficial e projeto grande, não é o mesmo ambiente. Também vale registrar o interesse de quem publica o estudo: a Snyk vende ferramenta de varredura de segurança. Isso não anula os dados, mas pede leitura com o mesmo cuidado que a gente aplica a vídeo que vende curso. Número bom continua precisando de contexto.</p>
+      <h2 id="rota-1-descobrir-com-a-find-skills-e-auditar-antes">Rota 1: descobrir com a find-skills e auditar antes</h2>
+      <p>Essa rota usa a própria find-skills do jeito que ela foi desenhada. Ela é uma skill da vercel-labs, com licença MIT nas notas conferidas, e o fluxo dela manda verificar qualidade antes de recomendar. Ela não deve instalar nada sozinha sem confirmação.</p>
+      <p>Os passos são estes:</p>
+      <ol><li>Instale a find-skills uma vez, com <code>npx skills add vercel-labs/skills --skill find-skills</code>.</li><li>Peça em linguagem comum o que você precisa, por exemplo: “como deixo meu site mais rápido?” ou “preciso editar vídeo por código”. O fluxo previsto é olhar primeiro o ranking do skills.sh e depois buscar com <code>npx skills find</code>.</li><li>Antes de aceitar recomendação, audite. Prefira skill com mais de 1.000 instalações. Trate menos de 100 instalações com cautela. Confira quem publica: fonte oficial como vercel-labs, anthropics e microsoft tende a ser mais confiável. Olhe as estrelas do repositório; menos de 100 pede ceticismo.</li><li>Leia o <code>SKILL.md</code> inteiro e os scripts que vêm junto. Procure link suspeito, comando escondido, pedido de chave, senha, token, acesso amplo a arquivo ou instrução para ignorar regra de segurança.</li><li>Só depois instale a escolhida, com <code>npx skills add &lt;dono/repo@skill&gt; -g -y</code>, trocando o trecho entre sinais pelo dono, repositório e nome reais da skill aprovada.</li></ol>
+      <p>Esse checklist não é enfeite. Ele repete a lógica da própria find-skills: entender a necessidade, olhar o ranking, buscar, verificar qualidade, apresentar opções e instalar só após confirmação. Quem pula a auditoria e instala direto pela promessa do vídeo é quem aumenta a chance de entrar nas estatísticas ruins.</p>
+      <h2 id="rota-2-fonte-oficial-ou-sua-propria-skill">Rota 2: fonte oficial ou sua própria skill</h2>
+      <p>Se você não quer depender de skill da comunidade, há um caminho mais fechado: usar só fonte oficial ou escrever a sua. As duas opções podem conviver. Fonte oficial resolve tarefa comum. Skill própria guarda o seu jeito de trabalhar.</p>
+      <p>Fonte oficial significa priorizar repositórios de empresas e projetos responsáveis pela ferramenta, como vercel-labs, anthropics e microsoft. A find-skills e a agent-browser, por exemplo, estavam nesse grupo nas notas conferidas. Isso reduz risco, mas não dispensa leitura. Atualização pode mudar instrução, script e permissão. Antes de aceitar versão nova em trabalho importante, vale reler o que mudou.</p>
+      <p>Escrever a sua começa com <code>npx skills init</code>, que cria a estrutura inicial. Depois você escreve no <code>SKILL.md</code> o processo que já testou: quando usar, que passos seguir, que arquivos ler, que comandos evitar, que resultado entregar e que erro nunca repetir. Uma skill sua não traz código de terceiro e ensina o agente exatamente o seu processo. O custo é tempo de escrever e manter. O ganho é controle: nada entra no agente sem você ler.</p>
+      <p>Aqui na Firmiano&#x27;s AI, a regra prática que a gente usa é parecida: open-source, histórico visível, auditoria antes, uma skill por vez e nada pago só pela promessa. Quando uma tarefa dá certo e se repete, ela pode virar skill reutilizável. Quando uma skill externa parece útil, ela passa pela leitura antes de virar parte do fluxo.</p>
+      <h2 id="vale-a-pena">Vale a pena?</h2>
+      <p>Vale usar a find-skills para descobrir, desde que a auditoria venha junto. Ela resolve um problema real: achar skill certa sem garimpar repositório por repositório. O topo do ranking tinha fonte oficial e projeto grande, e o estudo da Snyk mostra que o perigo se concentra em outro lugar.</p>
+      <p>Não vale instalar skill porque um vídeo chamou de “mais baixada”, nem confiar em lista “100% segura” sem critério. Instalação alta ajuda a priorizar leitura, não substitui leitura. Descubra pelo ranking, confira a fonte, leia instrução e script, instale uma por vez e teste em tarefa sem dado sensível antes de usar no trabalho de verdade.</p>
+      <h2 id="nota-de-verificacao">Nota de verificação</h2>
+      <p>A gente reconferiu em 16 de dezembro de 2026 os números de instalação do ranking do skills.sh, o fluxo descrito no <code>SKILL.md</code> da find-skills e os números do estudo ToxicSkills da Snyk, publicado em 5 de fevereiro de 2026. Limitação: na leitura de hoje, a página oficial do ranking não expôs as linhas com os totais exatos; as páginas oficiais da find-skills e da agent-browser mostravam os totais arredondados de 4,8 milhões e 2,1 milhões, e os números exatos citados acima são do retrato do ranking de 16 de dezembro de 2026, que muda ao longo do dia. Não instalamos as skills citadas para este artigo. As duas rotas foram verificadas na documentação e nas notas de conferência, não por teste de instalação nosso. Números de instalação mudam todo dia; confira no skills.sh e leia o repositório antes de decidir.</p>
+      <ArticleFooter
+        url="https://firmianos-ai.pages.dev/artigos/skill-mais-baixada-do-mundo/"
+        title="A skill mais baixada do mundo é uma que acha outras skills — e 1/3 delas tem falha de segurança"
+        related={[
+          { href: '/artigos/criar-jogos-com-ia-79-skills/', title: "Criar jogos com IA: 79 skills gratuitas", cat: 'Ferramentas' },
+          { href: '/artigos/golpe-voz-clonada-whatsapp-pix/', title: "Golpe da voz clonada no WhatsApp: a palavra-código que protege sua família do Pix falso", cat: 'Segurança' },
+        ]}
+      />
+    </article>
+  </div>
+</BaseLayout>
