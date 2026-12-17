@@ -148,6 +148,34 @@ const items = [
     cat: 'Notícias',
     date: '2026-12-16',
   },
+  {
+    slug: 'vender-com-avatar-ia',
+    title: 'Vender com avatar de IA: o que funciona e o que é golpe',
+    description: 'Toda semana aparece um vídeo prometendo comissão com personagem de IA vendendo produto. O método existe e as ferramentas são reais, mas um painel desse padrão cobria um ano, não um dia, e o custo das ferramentas não aparecia na tela.',
+    cat: 'Ferramentas',
+    date: '2026-12-16',
+  },
+  {
+    slug: 'skill-mais-baixada-do-mundo',
+    title: 'A skill mais baixada do mundo é uma que acha outras skills — e 1/3 delas tem falha de segurança',
+    description: 'Toda semana aparece um vídeo anunciando a skill de agente mais instalada do mundo. O ranking é real, com 4,84 milhões de instalações na skill que procura outras skills, mas um estudo da Snyk achou falha de segurança em 1/3 das skills analisadas.',
+    cat: 'Ferramentas',
+    date: '2026-12-16',
+  },
+  {
+    slug: 'lembrete-whatsapp-vira-tarefa',
+    title: 'Lembrete no WhatsApp que vira tarefa sozinho: o truque do e-mail entre dois agentes',
+    description: 'Toda semana aparece um vídeo mostrando lembrete jogado no WhatsApp virando tarefa organizada de madrugada. A ponte de e-mail entre Muse e Claude funciona, mas o lado do Claude é pago e a caixa de entrada vira a fila.',
+    cat: 'Ferramentas',
+    date: '2026-12-16',
+  },
+  {
+    slug: 'claude-shorts-753-dolares',
+    title: 'Claude + Shorts = US$ 753 por dia? A conta que o vídeo não mostra',
+    description: 'Toda semana aparece um vídeo prometendo US$ 753 por dia com shorts gerados por IA. A ferramenta é real, mas no nicho kids essa conta exige cerca de 25 milhões de views engajadas por dia, e o plano com direito comercial custa US$ 34 por mês.',
+    cat: 'Ferramentas',
+    date: '2026-12-16',
+  },
 ];
 
 const esc = (s) => s.replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;');

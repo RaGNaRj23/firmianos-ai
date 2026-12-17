@@ -4,6 +4,10 @@
 
 ## Sobre
 
+- [Vender com avatar de IA: o que funciona e o que é golpe](https://firmianos-ai.pages.dev/artigos/vender-com-avatar-ia/): Avatar de IA apresenta produto sem você aparecer, mas o painel de comissão cobria um ano e as ferramentas cobram em dólar todo mês. A conta completa e as duas rotas para testar sem cair no curso.
+- [A skill mais baixada do mundo é uma que acha outras skills — e 1/3 delas tem falha de segurança](https://firmianos-ai.pages.dev/artigos/skill-mais-baixada-do-mundo/): A find-skills passou de 4,84 milhões de instalações no skills.sh. O outro lado: estudo da Snyk achou falha de segurança em 1/3 das skills analisadas. Ranking ajuda a descobrir; quem protege é a leitura antes de instalar.
+- [Lembrete no WhatsApp que vira tarefa sozinho: o truque do e-mail entre dois agentes](https://firmianos-ai.pages.dev/artigos/lembrete-whatsapp-vira-tarefa/): Recado jogado no WhatsApp virando tarefa organizada de madrugada: a ponte de e-mail entre Muse e Claude funciona, mas exige plano pago no Claude. Duas rotas, com e sem o segundo agente.
+- [Claude + Shorts = US$ 753 por dia? A conta que o vídeo não mostra](https://firmianos-ai.pages.dev/artigos/claude-shorts-753-dolares/): US$ 753 por dia com short kids exigiria cerca de 25 milhões de views por dia no RPM desse nicho. A ferramenta é real e o plano com direito comercial custa US$ 34 por mês — a conta é que não fecha para quem começa.
 - [Sobre a Firmiano's AI](https://firmianos-ai.pages.dev/sobre/): o projeto explica IA de um jeito prático, em português e sem jargão, para trabalho, emprego e estudos.
 - [Todos os artigos](https://firmianos-ai.pages.dev/artigos/): índice completo, do mais recente ao mais antigo, com filtro por categoria.
 - [Checklist: antes de acreditar num vídeo de IA](https://firmianos-ai.pages.dev/checklist/): as 7 checagens que a Firmiano's AI faz em qualquer promessa viral sobre IA — vídeo inteiro, fonte original, preço oficial, a conta que o vídeo não faz, rota grátis, quem lucra e letra miúda. É o material gratuito de boas-vindas da newsletter.
